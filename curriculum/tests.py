@@ -335,6 +335,13 @@ class ChapterTests(TestCase):
             self.assertContains(r, "data-setx-open")
             self.assertContains(r, "js/settings.js")
 
+    def test_public_home_has_no_tools(self):
+        self.client.logout()
+        r = self.client.get(reverse("home"))
+        self.assertNotContains(r, "data-trx-open")
+        self.assertNotContains(r, "data-setx-open")
+        self.assertNotContains(r, "js/translator.js")
+
     def test_chapter_page_shows_songs(self):
         r = self.client.get(reverse("chapter", args=["B01"]))
         self.assertContains(r, "Canciones del capítulo")
