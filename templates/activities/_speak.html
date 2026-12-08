@@ -1,0 +1,8 @@
+{# Botón «Pronunciar»: escucha al alumno y da una nota de 0 a 100 (static/js/pronounce.js). Uso: include con text=… #}
+<div class="speak" data-speak data-text="{{ text }}">
+  <button type="button" class="speak-btn" data-speak-start aria-label="Pronunciar en voz alta y recibir una nota: {{ text }}">
+    <span aria-hidden="true">🎤</span> <span data-speak-label>Pronunciar</span>
+  </button>
+  <span class="speak-best-tag small" data-speak-best hidden></span>
+  <div class="speak-result" data-speak-result hidden aria-live="polite"></div>
+</div>

@@ -24,7 +24,7 @@
 <section class="card card-accent goals-card">
   <h2>Metas de hoy</h2>
   <ol class="goals">{% for o in data.objectives %}<li>{{ o.text }}</li>{% endfor %}</ol>
-  {% if phrase_en %}<p class="phrase"><span class="muted small">Frase del día:</span> <strong lang="en">{{ phrase_en }}</strong> {% include "activities/_tts.html" with text=phrase_en label="" %}<br><span class="muted small">{{ phrase_es }}</span></p>{% endif %}
+  {% if phrase_en %}<p class="phrase"><span class="muted small">Frase del día:</span> <strong lang="en">{{ phrase_en }}</strong> {% include "activities/_tts.html" with text=phrase_en label="" %}{% include "activities/_speak.html" with text=phrase_en %}<br><span class="muted small">{{ phrase_es }}</span></p>{% endif %}
 </section>
 
 <h2 class="section-title">Tu día, paso a paso</h2>

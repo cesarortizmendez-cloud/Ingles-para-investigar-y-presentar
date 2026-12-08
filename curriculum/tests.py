@@ -402,3 +402,33 @@ class Base20Tests(TestCase):
         self.assertContains(r, "Tu camino al plan de 40 días")
         self.assertEqual(r.content.decode().count("<path "), 20)
         self.assertContains(r, reverse("program_day", args=["base20", 1]))
+
+
+@override_settings(**STATIC)
+class PronunciationTests(TestCase):
+    """Botón «Pronunciar» con nota 0–100 en palabras, oraciones, ejemplos de gramática y frase del día."""
+
+    @classmethod
+    def setUpTestData(cls):
+        import_directory()
+        cls.user = get_user_model().objects.create_user("pia", password="clave-segura-321")
+
+    def test_speak_buttons_on_word_cards(self):
+        self.client.login(username="pia", password="clave-segura-321")
+        pkg = ContentPackage.objects.get(code="B01", is_current=True)
+        lsn = pkg.data["lessons"][0]
+        html = self.client.get(reverse("lesson", args=["B01", lsn["id"]])).content.decode()
+        self.assertIn("js/pronounce.js", html)
+        self.assertIn('data-speak data-text="hello"', html)
+        self.assertIn('data-speak data-text="Hello, I am Tomás."', html)
+        self.assertIn("¿Cómo funciona la nota de pronunciación?", html)
+        self.assertGreaterEqual(html.count("data-speak-start"), 24)   # 12 palabras + 12 oraciones
+
+    def test_phrase_of_day_and_grammar_examples(self):
+        self.client.login(username="pia", password="clave-segura-321")
+        html = self.client.get(reverse("program_day", args=["base20", 1])).content.decode()
+        self.assertIn("data-speak-start", html)
+        pkg = ContentPackage.objects.get(code="B01", is_current=True)
+        gram = next(l for l in pkg.data["lessons"] if l["kind"] == "gramatica")
+        html = self.client.get(reverse("lesson", args=["B01", gram["id"]])).content.decode()
+        self.assertIn('data-speak data-text="I am Tomás. I&#x27;m from Chile."', html)

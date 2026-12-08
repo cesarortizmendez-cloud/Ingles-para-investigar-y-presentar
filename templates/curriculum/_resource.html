@@ -5,6 +5,13 @@
   {% if r.type == "wordlist" %}
     <details class="wordlist-wrap" open>
       <summary class="small">Lista de estudio · escucha, repite en voz alta y luego <strong>ciérrala</strong> para practicar sin mirar</summary>
+      <details class="speak-help small"><summary>🎤 ¿Cómo funciona la nota de pronunciación?</summary>
+        <p>Toca <strong>🎤 Pronunciar</strong>, di la palabra o la oración en voz alta y espera la nota de 0 a 100. Un reconocedor de voz en inglés
+        intenta entenderte: las palabras en <span class="pw pw-ok">verde</span> se entendieron bien, las <span class="pw pw-near">amarillas</span> se parecían
+        y las <span class="pw pw-miss">rojas</span> no se entendieron. Mide qué tan claro se entiende lo que dices, no cada sonido por separado.</p>
+        <p>Funciona en Chrome, Edge y Safari; la primera vez pide permiso para usar el micrófono. Tu voz la procesa el servicio de voz del navegador
+        y no se guarda en la app.</p>
+      </details>
       <ol class="wordlist">
         {% for w in r.words %}
         <li class="word-card">
@@ -12,10 +19,12 @@
             <strong lang="en" class="word-form">{{ w.form }}</strong>
             {% include "activities/_tts.html" with text=w.form label="" %}
           </div>
+          {% include "activities/_speak.html" with text=w.form %}
           <div class="word-es">{{ w.meaning_es }}</div>
           <p lang="en" class="word-ex">{{ w.example }}</p>
           <div class="word-tools">
             {% include "activities/_tts.html" with text=w.example label="Oración" %}
+            {% include "activities/_speak.html" with text=w.example %}
             <details class="small"><summary>Traducción</summary>{{ w.example_es }}</details>
           </div>
         </li>
@@ -37,6 +46,7 @@
       <ul class="examples">
         {% for ex in r.examples %}
         <li><span lang="en">{{ ex.0 }}</span> {% include "activities/_tts.html" with text=ex.0 label="" %}
+          {% include "activities/_speak.html" with text=ex.0 %}
           <div class="muted small">{{ ex.1 }}</div></li>
         {% endfor %}
       </ul>
