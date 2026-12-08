@@ -743,6 +743,9 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
 .song-sing { background: var(--green-soft); border-radius: 12px; padding: 14px 16px; }
 .song-sing-title { font-weight: 700; margin: 0 0 8px; }
 .small-btn { padding: 6px 14px; font-size: .9rem; }
+.lyrics-btn { background: var(--blue); width: 100%; text-align: center; font-size: 1.02rem; }
+.lyrics-howto { margin: 4px 0 8px; padding-left: 20px; }
+.lyrics-howto li { margin: 3px 0; }
 .song-guide h4 { margin: 14px 0 4px; }
 .song-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 2px 16px; padding-left: 18px; margin: 0 0 10px; }
 .song-lines { padding-left: 22px; }

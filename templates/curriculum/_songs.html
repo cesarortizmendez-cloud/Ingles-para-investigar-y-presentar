@@ -21,14 +21,19 @@
             <span class="yt-btn" aria-hidden="true">▶</span>
           </button>
         </div>
-        <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Ver en YouTube ↗</a> <span class="muted">· subtítulos en inglés activados (botón CC)</span></p>
+        <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Ver en YouTube ↗</a> </p>
         <p><strong>Gramática:</strong> {{ s.grammar }}</p>
         <p><strong>🎧 Tarea:</strong> {{ s.task }}</p>
       </div>
       <aside class="song-side" aria-label="Letra y palabras de «{{ s.title }}»">
         <h4>Letra</h4>
-        <p class="small">Mira la letra en inglés en los <strong>subtítulos del video</strong>. La letra completa con traducción al español está en Musixmatch, que tiene la licencia de la letra:</p>
-        <p><a class="button ghost small-btn" href="{{ s.lyrics_url }}" target="_blank" rel="noopener">Letra y traducción ↗</a></p>
+        <p><a class="button lyrics-btn" href="{{ s.lyrics_url }}" target="_blank" rel="noopener" data-lyrics-side>📄 Abrir la letra al lado</a></p>
+        <ol class="lyrics-howto small">
+          <li>Se abre una ventana a la derecha de tu pantalla con la letra oficial (Musixmatch).</li>
+          <li>Elige la canción y, en la letra, activa la <strong>traducción al español</strong>: verás cada línea en inglés con su traducción.</li>
+          <li>Dale ▶ al video aquí y sigue la letra en la ventana.</li>
+        </ol>
+        <p class="small muted">Los subtítulos del video también muestran la letra en inglés cuando el video los trae (botón CC).</p>
         <h4>Palabras que vas a escuchar</h4>
         <table class="song-pairs">
           <thead><tr><th scope="col">English</th><th scope="col">Español</th></tr></thead>

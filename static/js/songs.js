@@ -101,6 +101,20 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
     }).catch(function () { plainIframe(box); });
   }
 
+  // Letra con licencia (Musixmatch no permite mostrarse dentro de otras páginas): se abre en una ventana
+  // alta pegada al borde derecho de la pantalla, para ver el video y la letra al mismo tiempo.
+  document.querySelectorAll("[data-lyrics-side]").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (window.innerWidth < 900) return;                 // celular: pestaña normal
+      var w = Math.max(420, Math.min(620, Math.round(screen.availWidth * 0.36)));
+      var h = screen.availHeight - 40;
+      var left = (screen.availLeft || 0) + screen.availWidth - w;
+      var win = window.open(a.href, "letra-cancion",
+        "popup=yes,width=" + w + ",height=" + h + ",left=" + left + ",top=" + (screen.availTop || 0));
+      if (win) { e.preventDefault(); try { win.focus(); } catch (err) { /* nada */ } }
+    });
+  });
+
   document.querySelectorAll("[data-yt]").forEach(function (box) {
     var btn = box.querySelector(".yt-play");
     if (btn) btn.addEventListener("click", function () { play(box); });
