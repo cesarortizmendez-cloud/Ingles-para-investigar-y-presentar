@@ -9,7 +9,7 @@ from django.shortcuts import render
 from django.templatetags.static import static
 from django.views.decorators.cache import cache_control
 
-APP_VERSION = "v20"
+APP_VERSION = "v21"
 
 
 @cache_control(max_age=3600, public=True)
@@ -60,7 +60,7 @@ const PRECACHE = __PRECACHE__;
 const OFFLINE = "/sin-conexion/";
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -74,7 +74,15 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   if (url.pathname.startsWith("/voz/") || url.pathname.startsWith("/admin/")) return;  // audio y admin: siempre red
-  if (url.pathname.startsWith("/static/")) {              // estáticos: caché primero
+  if (url.pathname.startsWith("/static/") && /[.](css|js)$/.test(url.pathname)) {   // estilos y código: red primero
+    e.respondWith(fetch(req).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(req, copy));
+      return res;
+    }).catch(() => caches.match(req)));
+    return;
+  }
+  if (url.pathname.startsWith("/static/")) {              // imágenes y otros estáticos: caché primero
     e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {
       const copy = res.clone();
       caches.open(CACHE).then((c) => c.put(req, copy));
