@@ -220,11 +220,11 @@ CLASSIC = {
         "call=llamar; say=decir; holiday=día festivo; spring=primavera; New Year's Day=Año Nuevo; mean=querer decir",
         "Pasado regular con -ed: called. Para expresar propósito: «called to say» = llamé para decir.",
         "Anota las fiestas o fechas que se mencionan."),
-    "Someone Like You": (
-        "Adele (2011): encontrar a la persona que amaste con otra vida, y desearle lo mejor.",
-        "settled down=asentado; married=casado; find=encontrar; someone=alguien; regrets=arrepentimientos; remember=recordar",
-        "Pasado irregular: find → found, hear → heard.",
-        "Escucha la primera estrofa: ¿qué noticia ha oído la cantante?"),
+    "Help!": (
+        "The Beatles (1965): alguien que antes no necesitaba a nadie ahora reconoce que necesita ayuda.",
+        "help=ayuda; younger=más joven; needed=necesitaba; changed=cambió; feel=sentir; open up=abrirse",
+        "Pasado regular con -ed: need → needed, change → changed. Y el comparativo young → younger.",
+        "Anota los verbos en pasado terminados en -ed que escuches."),
     "Love Story": (
         "Taylor Swift (2008): una versión moderna de Romeo y Julieta con final feliz.",
         "young=joven; balcony=balcón; party=fiesta; father=padre; ring=anillo; princess=princesa",
@@ -422,11 +422,11 @@ CLASSIC = {
         "science=ciencia; numbers=números; questions=preguntas; puzzles=rompecabezas; start=comienzo; apart=separados",
         "Artículos con sustantivos generales: science, numbers (sin «the»). The scientist (uno concreto).",
         "Anota las palabras de ciencia que escuches."),
-    "The Logical Song": (
-        "Supertramp (1979): de niño todo era mágico; la escuela le enseñó a ser lógico… ¿y quién es él ahora?",
-        "logical=lógico; sensible=sensato; responsible=responsable; practical=práctico; clinical=clínico; intellectual=intelectual",
-        "Adjetivos en -al e -ible: logical, practical, sensible, responsible.",
-        "Anota los adjetivos terminados en -al."),
+    "Hey Jude": (
+        "Paul McCartney con The Beatles (1968): consejos a un amigo para que se anime; termina con un coro larguísimo.",
+        "afraid=asustado; better=mejor; begin=comenzar; carry=cargar; world=mundo; shoulders=hombros",
+        "Aconsejar con prudencia, como al presentar resultados: «You could…», «You might…», «Don't be afraid to…».",
+        "Escucha el final: ¿cuántos minutos dura el coro de «na, na, na»?"),
     "She Blinded Me with Science": (
         "Thomas Dolby (1982): una parodia sobre un científico deslumbrado por una colega.",
         "science=ciencia; blinded=cegó; technology=tecnología; laboratory=laboratorio; lesson=lección; Doctor=doctor",

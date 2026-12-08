@@ -724,6 +724,25 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
 .yt-btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 72px; height: 50px; border-radius: 14px;
   background: #E62117; color: #fff; font-size: 1.6rem; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
 .yt-play:focus-visible { outline: 3px solid var(--green-bright); outline-offset: -3px; }
+.song-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+@media (max-width: 860px) { .song-grid { grid-template-columns: 1fr; } }
+.song-side { border-left: 3px solid var(--line); padding-left: 18px; }
+@media (max-width: 860px) { .song-side { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 10px; } }
+.song-side h4 { margin: 0 0 6px; }
+.song-side h4 + p { margin-top: 0; }
+.song-side table + h4, .song-side p + h4 { margin-top: 16px; }
+.song-pairs { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.song-pairs th { text-align: left; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); border-bottom: 2px solid var(--line); padding: 4px 8px 4px 0; }
+.song-pairs td { vertical-align: top; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line); width: 50%; }
+.song-pairs td + td, .song-pairs th + th { padding-left: 10px; border-left: 1px solid var(--line); color: var(--muted); }
+.lyr-line { display: flex; gap: 6px; align-items: flex-start; }
+.song-lyrics td .tts { flex: none; padding: 0; background: none; border: 0; box-shadow: none; }
+.song-lyrics td .tts button { width: 26px; height: 26px; min-width: 26px; padding: 0; font-size: .7rem; border-radius: 50%; display: grid; place-items: center; line-height: 1; }
+.song-lyrics td .tts select, .song-lyrics td .tts [data-action=pause] { display: none; }
+.song-sing .badge { display: none; }
+.song-sing { background: var(--green-soft); border-radius: 12px; padding: 14px 16px; }
+.song-sing-title { font-weight: 700; margin: 0 0 8px; }
+.small-btn { padding: 6px 14px; font-size: .9rem; }
 .song-guide h4 { margin: 14px 0 4px; }
 .song-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 2px 16px; padding-left: 18px; margin: 0 0 10px; }
 .song-lines { padding-left: 22px; }

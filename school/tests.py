@@ -193,5 +193,5 @@ class VideoCheckPanelTests(TestCase):
         r = self.client.get(reverse("panel_videos"))
         self.assertEqual(r.status_code, 200)
         self.assertEqual(r.content.decode().count("data-vc "), 109)
-        self.assertContains(r, 'data-id="BDfRcL1ytzc"')
+        self.assertContains(r, 'data-id="rblYSKz_VnI"')
         self.assertContains(r, "Comenzar la revisión")

@@ -24,10 +24,14 @@ def load() -> dict:
         for s in songs:
             if s["kind"] == "clasico":
                 s["watch_url"] = f"https://www.youtube.com/watch?v={s['youtube']}"
-                s["embed_url"] = f"https://www.youtube-nocookie.com/embed/{s['youtube']}?autoplay=1&rel=0"
+                s["embed_url"] = (f"https://www.youtube-nocookie.com/embed/{s['youtube']}"
+                                  "?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=en&hl=es")
+                # Letra y traducción con licencia (Musixmatch): la app no reproduce letras con derechos de autor.
+                s["lyrics_url"] = "https://www.musixmatch.com/search?query=" + quote_plus(f"{s['title']} {s['artist']}")
                 s["thumb_url"] = f"https://i.ytimg.com/vi/{s['youtube']}/hqdefault.jpg"
             else:
                 s["watch_url"] = "https://www.youtube.com/results?search_query=" + quote_plus(s["search"])
+                s["turns"] = [{"text": l["en"]} for l in s["lines"]]
                 gaps = {c["line"]: c for c in s["cloze"]}
                 s["cloze_rows"] = [gaps[i] for i in sorted(gaps)]
     return data.get("chapters", {})

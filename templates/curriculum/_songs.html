@@ -13,28 +13,52 @@
     <p>{{ s.about }}</p>
 
     {% if s.kind == 'clasico' %}
-    <div class="yt-facade" data-yt data-id="{{ s.youtube }}" data-watch="{{ s.watch_url }}" data-embed="{{ s.embed_url }}">
-      <button type="button" class="yt-play" aria-label="Reproducir el video de «{{ s.title }}» aquí mismo">
-        <img src="{{ s.thumb_url }}" alt="" loading="lazy" width="480" height="360">
-        <span class="yt-btn" aria-hidden="true">▶</span>
-      </button>
-    </div>
-    <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Ver en YouTube ↗</a> <span class="muted">· el video se carga solo cuando lo pides</span></p>
-    <div class="song-guide">
-      <h4>Palabras que vas a escuchar</h4>
-      <ul class="song-words">{% for w in s.words %}<li><strong lang="en">{{ w.en }}</strong> <span class="muted">— {{ w.es }}</span></li>{% endfor %}</ul>
-      <p><strong>Gramática:</strong> {{ s.grammar }}</p>
-      <p><strong>🎧 Tarea:</strong> {{ s.task }}</p>
-      <p class="small muted">Busca la letra oficial en el mismo video (subtítulos) o en un sitio con licencia, por ejemplo la app de música que uses.</p>
+    <div class="song-grid">
+      <div class="song-media">
+        <div class="yt-facade" data-yt data-id="{{ s.youtube }}" data-watch="{{ s.watch_url }}" data-embed="{{ s.embed_url }}">
+          <button type="button" class="yt-play" aria-label="Reproducir el video de «{{ s.title }}» aquí mismo">
+            <img src="{{ s.thumb_url }}" alt="" loading="lazy" width="480" height="360">
+            <span class="yt-btn" aria-hidden="true">▶</span>
+          </button>
+        </div>
+        <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Ver en YouTube ↗</a> <span class="muted">· subtítulos en inglés activados (botón CC)</span></p>
+        <p><strong>Gramática:</strong> {{ s.grammar }}</p>
+        <p><strong>🎧 Tarea:</strong> {{ s.task }}</p>
+      </div>
+      <aside class="song-side" aria-label="Letra y palabras de «{{ s.title }}»">
+        <h4>Letra</h4>
+        <p class="small">Mira la letra en inglés en los <strong>subtítulos del video</strong>. La letra completa con traducción al español está en Musixmatch, que tiene la licencia de la letra:</p>
+        <p><a class="button ghost small-btn" href="{{ s.lyrics_url }}" target="_blank" rel="noopener">Letra y traducción ↗</a></p>
+        <h4>Palabras que vas a escuchar</h4>
+        <table class="song-pairs">
+          <thead><tr><th scope="col">English</th><th scope="col">Español</th></tr></thead>
+          <tbody>{% for w in s.words %}<tr><td lang="en"><strong>{{ w.en }}</strong></td><td>{{ w.es }}</td></tr>{% endfor %}</tbody>
+        </table>
+      </aside>
     </div>
     {% else %}
-    <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Buscar versiones en YouTube ↗</a> <span class="muted">· o escucha cada línea con la voz de la app</span></p>
-    <ol class="song-lines">
-      {% for l in s.lines %}
-      <li><span class="en" lang="en">{{ l.en }}</span> {% include "activities/_tts.html" with text=l.en label="" %}<br><span class="es muted small">{{ l.es }}</span></li>
-      {% endfor %}
-    </ol>
-    <p><strong>Gramática:</strong> {{ s.grammar }}</p>
+    <div class="song-grid">
+      <div class="song-media">
+        <div class="song-sing">
+          <p class="song-sing-title">🎤 Escucha la canción completa</p>
+          {% include "activities/_tts.html" with text=s.title turns=s.turns label="Toda la letra" %}
+          <p class="small muted">La voz de la app lee la letra completa, línea por línea. Baja la velocidad para seguirla mejor.</p>
+        </div>
+        <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Buscar versiones cantadas en YouTube ↗</a></p>
+        <p><strong>Gramática:</strong> {{ s.grammar }}</p>
+      </div>
+      <aside class="song-side" aria-label="Letra de «{{ s.title }}» en inglés y español">
+        <h4>Letra</h4>
+        <table class="song-pairs song-lyrics">
+          <thead><tr><th scope="col">English</th><th scope="col">Español</th></tr></thead>
+          <tbody>
+          {% for l in s.lines %}
+            <tr><td lang="en"><span class="lyr-line">{% include "activities/_tts.html" with text=l.en label="" %}<span>{{ l.en }}</span></span></td><td>{{ l.es }}</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </aside>
+    </div>
     <details class="song-cloze" data-cloze>
       <summary><strong>✍️ Completa la canción</strong> <span class="muted small">({{ s.cloze_rows|length }} palabras)</span></summary>
       <ol>

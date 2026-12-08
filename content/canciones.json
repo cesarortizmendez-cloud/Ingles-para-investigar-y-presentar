@@ -6,7 +6,7 @@
     "kind": "clasico",
     "title": "Hello, Goodbye",
     "artist": "The Beatles",
-    "youtube": "BDfRcL1ytzc",
+    "youtube": "rblYSKz_VnI",
     "about": "Canción de The Beatles (1967) construida casi entera con opuestos: sí/no, alto/bajo, hola/adiós.",
     "grammar": "Opuestos básicos: yes/no, stop/go, high/low, hello/goodbye. Aprende las palabras en parejas.",
     "task": "Anota cada par de opuestos que reconozcas. ¿Cuántos encuentras?",
@@ -2525,36 +2525,36 @@
    },
    {
     "kind": "clasico",
-    "title": "Someone Like You",
-    "artist": "Adele",
-    "youtube": "He2XpqNliFM",
-    "about": "Adele (2011): encontrar a la persona que amaste con otra vida, y desearle lo mejor.",
-    "grammar": "Pasado irregular: find → found, hear → heard.",
-    "task": "Escucha la primera estrofa: ¿qué noticia ha oído la cantante?",
+    "title": "Help!",
+    "artist": "The Beatles",
+    "youtube": "2Q_ZzBGPdqE",
+    "about": "The Beatles (1965): alguien que antes no necesitaba a nadie ahora reconoce que necesita ayuda.",
+    "grammar": "Pasado regular con -ed: need → needed, change → changed. Y el comparativo young → younger.",
+    "task": "Anota los verbos en pasado terminados en -ed que escuches.",
     "words": [
      {
-      "en": "settled down",
-      "es": "asentado"
+      "en": "help",
+      "es": "ayuda"
      },
      {
-      "en": "married",
-      "es": "casado"
+      "en": "younger",
+      "es": "más joven"
      },
      {
-      "en": "find",
-      "es": "encontrar"
+      "en": "needed",
+      "es": "necesitaba"
      },
      {
-      "en": "someone",
-      "es": "alguien"
+      "en": "changed",
+      "es": "cambió"
      },
      {
-      "en": "regrets",
-      "es": "arrepentimientos"
+      "en": "feel",
+      "es": "sentir"
      },
      {
-      "en": "remember",
-      "es": "recordar"
+      "en": "open up",
+      "es": "abrirse"
      }
     ]
    }
@@ -3140,7 +3140,7 @@
     "kind": "clasico",
     "title": "Torn",
     "artist": "Natalie Imbruglia",
-    "youtube": "VV1XWJN3nJo",
+    "youtube": "UOJkzcJigGI",
     "about": "Natalie Imbruglia (1997): una relación que parecía perfecta y terminó; ella está destrozada.",
     "grammar": "Participio irregular: tear → tore → torn. Pasiva: «I'm torn» = estoy destrozada.",
     "task": "Escucha el coro y anota los adjetivos de sentimientos.",
@@ -3463,7 +3463,7 @@
     "kind": "clasico",
     "title": "Fix You",
     "artist": "Coldplay",
-    "youtube": "9eTdU9Iu9EM",
+    "youtube": "AEp08vVYreg",
     "about": "Coldplay (2005): cuando todo sale mal, alguien promete intentar ayudarte a sanar.",
     "grammar": "Pasiva en el sentido de «ser ayudado»: you will be guided = serás guiado/a.",
     "task": "Escucha el coro: ¿qué guiarán las luces?",
@@ -3860,7 +3860,7 @@
     "kind": "clasico",
     "title": "The Sound of Silence",
     "artist": "Simon & Garfunkel",
-    "youtube": "4fWyzwo1xg0",
+    "youtube": "NAEppFUWLfc",
     "about": "Simon & Garfunkel (1964): un sueño en el que la gente habla sin hablar y escucha sin oír.",
     "grammar": "Artículos: «the sound of silence» (the + sustantivo concreto; silence sin artículo, en general).",
     "task": "Escucha la primera línea: ¿a quién saluda el cantante?",
@@ -3965,36 +3965,36 @@
    },
    {
     "kind": "clasico",
-    "title": "The Logical Song",
-    "artist": "Supertramp",
-    "youtube": "kln_bIndDJg",
-    "about": "Supertramp (1979): de niño todo era mágico; la escuela le enseñó a ser lógico… ¿y quién es él ahora?",
-    "grammar": "Adjetivos en -al e -ible: logical, practical, sensible, responsible.",
-    "task": "Anota los adjetivos terminados en -al.",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "youtube": "A_MjCqQoLLA",
+    "about": "Paul McCartney con The Beatles (1968): consejos a un amigo para que se anime; termina con un coro larguísimo.",
+    "grammar": "Aconsejar con prudencia, como al presentar resultados: «You could…», «You might…», «Don't be afraid to…».",
+    "task": "Escucha el final: ¿cuántos minutos dura el coro de «na, na, na»?",
     "words": [
      {
-      "en": "logical",
-      "es": "lógico"
+      "en": "afraid",
+      "es": "asustado"
      },
      {
-      "en": "sensible",
-      "es": "sensato"
+      "en": "better",
+      "es": "mejor"
      },
      {
-      "en": "responsible",
-      "es": "responsable"
+      "en": "begin",
+      "es": "comenzar"
      },
      {
-      "en": "practical",
-      "es": "práctico"
+      "en": "carry",
+      "es": "cargar"
      },
      {
-      "en": "clinical",
-      "es": "clínico"
+      "en": "world",
+      "es": "mundo"
      },
      {
-      "en": "intellectual",
-      "es": "intelectual"
+      "en": "shoulders",
+      "es": "hombros"
      }
     ]
    }

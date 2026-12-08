@@ -1,5 +1,7 @@
 # id de YouTube verificado con búsqueda web (canal oficial / Provided to YouTube)
-Hello, Goodbye|The Beatles|BDfRcL1ytzc
+# y probado el 2026-12-08 desde https://inglesgratis.vercel.app con la API del reproductor: los 109 se reproducen
+# dentro de la app (sin error 150). Adele (XL) y Supertramp (UMG) bloquean todas sus versiones: no usar.
+Hello, Goodbye|The Beatles|rblYSKz_VnI
 ABC|The Jackson 5|niXNQ5dEcEA
 Englishman in New York|Sting|d27gTrPPAyk
 We Are Family|Sister Sledge|uyGY2NfYpeE
@@ -39,7 +41,7 @@ Since U Been Gone|Kelly Clarkson|p0BiGek2bKA
 My Way|Frank Sinatra|Qp6D71kQRhA
 Born This Way|Lady Gaga|wV1FrqwZyKw
 Rome Wasn't Built in a Day|Morcheeba|FLGJXbl6g8o
-Torn|Natalie Imbruglia|VV1XWJN3nJo
+Torn|Natalie Imbruglia|UOJkzcJigGI
 It Must Have Been Love|Roxette|k2C5TjS2sh4
 Hallelujah|Jeff Buckley|y8AWFf7EAc4
 We Will Rock You|Queen|-tJYN-eG1zk
@@ -49,7 +51,7 @@ Could You Be Loved|Bob Marley & The Wailers|1ti2YCFgCoI
 Losing My Religion|R.E.M.|xwtdhWltSIg
 Ain't No Mountain High Enough|Marvin Gaye & Tammi Terrell|eu2gAqn4I2A
 All You Need Is Love|The Beatles|_7xMfIp-irg
-The Sound of Silence|Simon & Garfunkel|4fWyzwo1xg0
+The Sound of Silence|Simon & Garfunkel|NAEppFUWLfc
 The Scientist|Coldplay|RB-RcX5DS5A
 She Blinded Me with Science|Thomas Dolby|V83JR2IoI8k
 You're the One That I Want|John Travolta & Olivia Newton-John|e__Pp4FxsjU
@@ -74,7 +76,7 @@ Let It Be|The Beatles|CGj85pVzRJs
 Do You Believe in Magic|The Lovin' Spoonful|JnbfuAcCqpY
 Seasons of Love|Original Broadway Cast of Rent|1xGUTW3C3gE
 Stronger (What Doesn't Kill You)|Kelly Clarkson|Xn676-fLq7I
-Someone Like You|Adele|He2XpqNliFM
+Help!|The Beatles|2Q_ZzBGPdqE
 Yellow|Coldplay|yKNxeF4KMsY
 Did You Ever Have to Make Up Your Mind?|The Lovin' Spoonful|txTEhgReZUA
 While My Guitar Gently Weeps|The Beatles|bI8P6ZSHSvE
@@ -87,13 +89,13 @@ Broken Wings|Mr. Mister|nKhN1t_7PEY
 Should I Stay or Should I Go|The Clash|xMaE6toi4mk
 I've Just Seen a Face|The Beatles|m8LbJfC0SYM
 Under Pressure|Queen & David Bowie|a01QQZyl-_I
-Fix You|Coldplay|9eTdU9Iu9EM
+Fix You|Coldplay|AEp08vVYreg
 Que Sera, Sera (Whatever Will Be, Will Be)|Doris Day|r1C69fzfGBM
 Maybe I'm Amazed|Paul McCartney|cdDPR8GzXy8
 Bohemian Rhapsody|Queen|fJ9rUzIMcZQ
 Higher Love|Steve Winwood|k9olaIio3l8
 A Hard Day's Night|The Beatles|zx2TFk0vh1I
-The Logical Song|Supertramp|kln_bIndDJg
+Hey Jude|The Beatles|A_MjCqQoLLA
 Space Oddity|David Bowie|iYYRH4apXDo
 The Man Who Sold the World|David Bowie|u3MX-rUtS6M
 Bitter Sweet Symphony|The Verve|1lyu1KKwC74

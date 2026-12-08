@@ -89,7 +89,7 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
         videoId: box.dataset.id,
         width: "100%",
         height: "100%",
-        playerVars: { autoplay: 1, rel: 0, playsinline: 1, origin: location.origin },
+        playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: 1, cc_lang_pref: "en", hl: "es", origin: location.origin },
         events: {
           onReady: function (e) { try { e.target.playVideo(); } catch (err) { /* nada */ } },
           onError: function (e) {
