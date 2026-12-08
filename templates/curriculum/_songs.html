@@ -15,18 +15,40 @@
     {% if s.kind == 'clasico' %}
     <div class="song-grid">
       <div class="song-media">
-        <div class="yt-facade" data-yt data-id="{{ s.youtube }}" data-watch="{{ s.watch_url }}" data-embed="{{ s.embed_url }}">
+        <div class="yt-facade" data-yt data-id="{{ s.youtube }}" data-main="{{ s.youtube }}"{% if s.lyric_video %} data-lyric="{{ s.lyric_video }}"{% endif %} data-captions="{{ s.captions }}" data-watch="{{ s.watch_url }}" data-embed="{{ s.embed_url }}">
           <button type="button" class="yt-play" aria-label="Reproducir el video de «{{ s.title }}» aquí mismo">
             <img src="{{ s.thumb_url }}" alt="" loading="lazy" width="480" height="360">
             <span class="yt-btn" aria-hidden="true">▶</span>
           </button>
         </div>
-        <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Ver en YouTube ↗</a> </p>
+        <div class="song-tools" data-song-tools>
+          {% if s.lyric_video %}
+          <div class="seg" role="group" aria-label="Qué video ver">
+            <span class="seg-label">Video:</span>
+            <button type="button" class="seg-btn on" data-video="main" aria-pressed="true">Oficial</button>
+            <button type="button" class="seg-btn" data-video="lyric" aria-pressed="false">🎤 Con la letra en pantalla</button>
+          </div>
+          {% elif s.lyrics_in_video %}
+          <p class="seg-note">🎤 Este video oficial trae <strong>la letra en pantalla</strong>.</p>
+          {% endif %}
+          {% if s.has_captions %}
+          <div class="seg" role="group" aria-label="Subtítulos con la letra">
+            <span class="seg-label">Letra en subtítulos:</span>
+            <button type="button" class="seg-btn on" data-cc="en" aria-pressed="true">Inglés</button>
+            <button type="button" class="seg-btn" data-cc="es" aria-pressed="false">Español</button>
+            <button type="button" class="seg-btn" data-cc="off" aria-pressed="false">Sin</button>
+          </div>
+          <p class="seg-note small muted">{% if s.captions == 'M' %}Subtítulos oficiales del video; el español es la traducción automática de YouTube.{% else %}Subtítulos automáticos de YouTube: pueden tener errores.{% endif %}</p>
+          {% elif not s.lyrics_in_video and not s.lyric_video %}
+          <p class="seg-note small muted">Este video no trae subtítulos: usa «Abrir la letra al lado».</p>
+          {% endif %}
+        </div>
+        <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Ver en YouTube ↗</a></p>
         <p><strong>Gramática:</strong> {{ s.grammar }}</p>
         <p><strong>🎧 Tarea:</strong> {{ s.task }}</p>
       </div>
       <aside class="song-side" aria-label="Letra y palabras de «{{ s.title }}»">
-        <h4>Letra</h4>
+        <h4>Letra completa con traducción</h4>
         <p><a class="button lyrics-btn" href="{{ s.lyrics_url }}" target="_blank" rel="noopener" data-lyrics-side>📄 Abrir la letra al lado</a></p>
         <ol class="lyrics-howto small">
           <li>Se abre una ventana a la derecha de tu pantalla con la letra oficial (Musixmatch).</li>

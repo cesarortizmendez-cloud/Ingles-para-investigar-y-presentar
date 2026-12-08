@@ -1,0 +1,8 @@
+# Videos oficiales CON LA LETRA EN PANTALLA (canal del artista o del sello), probados el 2026-12-08
+# desde https://inglesgratis.vercel.app: se reproducen dentro de la app. Formato: Título|Artista|id
+Money, Money, Money|ABBA|Zqcf1r1zBxc
+Love Story|Taylor Swift|aXzVF3XeS8M
+We Are the Champions|Queen|tTYJryNgLH8
+I Heard It Through the Grapevine|Marvin Gaye|cXWHpbpNdHE
+We Are Family|Sister Sledge|rcrvVuaQtgw
+The Man Who Sold the World|David Bowie|u3MX-rUtS6M

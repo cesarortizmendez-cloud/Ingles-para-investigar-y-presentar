@@ -5,12 +5,12 @@ Hello, Goodbye|The Beatles|rblYSKz_VnI
 ABC|The Jackson 5|niXNQ5dEcEA
 Englishman in New York|Sting|d27gTrPPAyk
 We Are Family|Sister Sledge|uyGY2NfYpeE
-Hello|Lionel Richie|1VjdWmvJDSA
+Hello|Lionel Richie|mHONNcZbwDY
 Friday I'm in Love|The Cure|mGgMZpGYiy8
 She Works Hard for the Money|Donna Summer|N8EkGUm9q_A
 Banana Pancakes|Jack Johnson|Q68fvnJimn8
 Here Comes the Sun|The Beatles|KQetemT1sWc
-Eight Days a Week|The Beatles|XTfmuDjwQTw
+Eight Days a Week|The Beatles|kle2xHhRHg4
 Downtown|Petula Clark|cieS-GgnV7Q
 Money, Money, Money|ABBA|LFol5te5uC8
 Leaving on a Jet Plane|Peter, Paul and Mary|3yD0yQXfeac
@@ -37,8 +37,8 @@ Love Story|Taylor Swift|8xg3vE8Ie_E
 Oops!... I Did It Again|Britney Spears|CduA0TULnow
 Somebody That I Used to Know|Gotye feat. Kimbra|8UVNT4wvIGY
 I Still Haven't Found What I'm Looking For|U2|e3-5YC_oHjE
-Since U Been Gone|Kelly Clarkson|p0BiGek2bKA
-My Way|Frank Sinatra|Qp6D71kQRhA
+Since U Been Gone|Kelly Clarkson|R7UrFYvl5TE
+My Way|Frank Sinatra|w019MzRosmk
 Born This Way|Lady Gaga|wV1FrqwZyKw
 Rome Wasn't Built in a Day|Morcheeba|FLGJXbl6g8o
 Torn|Natalie Imbruglia|UOJkzcJigGI
@@ -61,7 +61,7 @@ If You Leave Me Now|Chicago|-9_d-sFhmRM
 If I Had $1000000|Barenaked Ladies|aynCgnbbgbM
 Penny Lane|The Beatles|S-rB0pHI9fU
 Imagine|John Lennon|YkgkThdzX-8
-Don't Stop Believin'|Journey|1k8craCGpgs
+Don't Stop Believin'|Journey|VcjzHMhBtf0
 The Climb|Miley Cyrus|NG2zyeVRcbs
 Tell Me Why|The Beatles|GVub1QCUCGc
 Somebody Told Me|The Killers|Y5fBdpreJiU
@@ -79,8 +79,8 @@ Stronger (What Doesn't Kill You)|Kelly Clarkson|Xn676-fLq7I
 Help!|The Beatles|2Q_ZzBGPdqE
 Yellow|Coldplay|yKNxeF4KMsY
 Did You Ever Have to Make Up Your Mind?|The Lovin' Spoonful|txTEhgReZUA
-While My Guitar Gently Weeps|The Beatles|bI8P6ZSHSvE
-Have You Ever Seen the Rain|Creedence Clearwater Revival|JKES3yfnD9U
+While My Guitar Gently Weeps|The Beatles|VJDJs9dumZI
+Have You Ever Seen the Rain|Creedence Clearwater Revival|u1V8YRJnr4Q
 We've Only Just Begun|Carpenters|uaqoQr-aCtQ
 The Long and Winding Road|The Beatles|fR4HjTH_fTM
 Born to Run|Bruce Springsteen|IxuThNgl3YA
@@ -89,23 +89,23 @@ Broken Wings|Mr. Mister|nKhN1t_7PEY
 Should I Stay or Should I Go|The Clash|xMaE6toi4mk
 I've Just Seen a Face|The Beatles|m8LbJfC0SYM
 Under Pressure|Queen & David Bowie|a01QQZyl-_I
-Fix You|Coldplay|AEp08vVYreg
+Fix You|Coldplay|k4V3Mo61fJM
 Que Sera, Sera (Whatever Will Be, Will Be)|Doris Day|r1C69fzfGBM
 Maybe I'm Amazed|Paul McCartney|cdDPR8GzXy8
 Bohemian Rhapsody|Queen|fJ9rUzIMcZQ
 Higher Love|Steve Winwood|k9olaIio3l8
-A Hard Day's Night|The Beatles|zx2TFk0vh1I
+A Hard Day's Night|The Beatles|Yjyj8qnqkYI
 Hey Jude|The Beatles|A_MjCqQoLLA
 Space Oddity|David Bowie|iYYRH4apXDo
 The Man Who Sold the World|David Bowie|u3MX-rUtS6M
 Bitter Sweet Symphony|The Verve|1lyu1KKwC74
 Rolling in the Deep|Adele|rYEDA3JcQqw
 If You Love Somebody Set Them Free|Sting|LSGl3d4KOMk
-Can't Buy Me Love|The Beatles|h3WJiqc_bEs
+Can't Buy Me Love|The Beatles|srwxJUXPHvE
 If I Were a Boy|Beyoncé|AWpsOqh8q0M
 Big Yellow Taxi|Joni Mitchell|2595abcvh2M
 Man in the Mirror|Michael Jackson|PivWY9wn5ps
-Let's Get It Started|The Black Eyed Peas|Q3AWa9s7cic
+Let's Get It Started|The Black Eyed Peas|IKqV7DB8Iwg
 Up Where We Belong|Joe Cocker & Jennifer Warnes|u10VCNKy4qQ
 Why Does It Always Rain on Me?|Travis|PXatLOWjr-k
 I Heard It Through the Grapevine|Marvin Gaye|kAPj9oP4q_w

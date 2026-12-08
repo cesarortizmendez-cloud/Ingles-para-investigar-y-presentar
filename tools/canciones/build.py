@@ -101,6 +101,27 @@ def load_verified() -> dict[tuple[str, str], str]:
     return out
 
 
+def load_captions() -> dict[str, str]:
+    """{id: "M" | "A" | "N"} — subtítulos escritos por el sello, solo automáticos o ninguno (subtitulos.txt)."""
+    out = {}
+    for raw in (HERE / "subtitulos.txt").read_text(encoding="utf-8").splitlines():
+        if raw.strip() and not raw.startswith("#"):
+            vid, cat, *_ = raw.split("|")
+            assert cat in ("M", "A", "N"), raw
+            out[vid] = cat
+    return out
+
+
+def load_lyric_videos() -> dict[tuple[str, str], str]:
+    out = {}
+    for raw in (HERE / "videos_con_letra.txt").read_text(encoding="utf-8").splitlines():
+        if raw.strip() and not raw.startswith("#"):
+            title, artist, vid = raw.split("|")
+            assert ID_RE.match(vid), raw
+            out[(title, artist)] = vid
+    return out
+
+
 def cloze(lines: list[tuple[str, str]], blanks: list[str]) -> list[dict]:
     items, used = [], set()
     for word in blanks:
@@ -120,6 +141,8 @@ def cloze(lines: list[tuple[str, str]], blanks: list[str]) -> list[dict]:
 
 def build() -> dict:
     verified = load_verified()
+    captions = load_captions()
+    lyric_videos = load_lyric_videos()
     levels = json.loads((ROOT / "content" / "niveles.json").read_text(encoding="utf-8"))["levels"]
     chapters = [c for lv in levels for c in lv["chapters"]]
     missing = [c for c in chapters if c not in PLAN]
@@ -150,10 +173,16 @@ def build() -> dict:
                 if vid in seen_videos:
                     raise SystemExit(f"{code}: video repetido {vid} (ya en {seen_videos[vid]})")
                 seen_videos[vid] = code
+                if vid not in captions:
+                    raise SystemExit(f"{code}: «{title}» sin revisión de subtítulos en subtitulos.txt")
+                lyric = lyric_videos.get((title, artist))
                 about, words, grammar, task = CLASSIC[GUIDE_KEY.get(item, title)]
                 pairs = [w.split("=", 1) for w in words.split(";")]
                 songs.append({
                     "kind": "clasico", "title": title, "artist": artist, "youtube": vid,
+                    "captions": captions[vid],
+                    "lyric_video": lyric if lyric and lyric != vid else None,
+                    "lyrics_in_video": lyric == vid,
                     "about": about, "grammar": grammar, "task": task,
                     "words": [{"en": en.strip(), "es": es.strip()} for en, es in pairs],
                 })

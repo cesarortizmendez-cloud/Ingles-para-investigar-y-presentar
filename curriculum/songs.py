@@ -29,6 +29,7 @@ def load() -> dict:
                 # Letra y traducción con licencia (Musixmatch): la app no reproduce letras con derechos de autor.
                 s["lyrics_url"] = "https://www.musixmatch.com/search?query=" + quote_plus(f"{s['title']} {s['artist']}")
                 s["thumb_url"] = f"https://i.ytimg.com/vi/{s['youtube']}/hqdefault.jpg"
+                s["has_captions"] = s.get("captions") in ("M", "A")
             else:
                 s["watch_url"] = "https://www.youtube.com/results?search_query=" + quote_plus(s["search"])
                 s["turns"] = [{"text": l["en"]} for l in s["lines"]]

@@ -79,19 +79,57 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
     box.classList.add("playing");
   }
 
+  // ---- Subtítulos con la letra: inglés (pista del video), español (traducción de YouTube) o sin ----
+  function applyCaptions(player, mode) {
+    try {
+      if (mode === "off") { player.unloadModule("captions"); return; }
+      player.loadModule("captions");
+      var list = player.getOption("captions", "tracklist") || [];
+      if (!list.length) return;                               // el módulo aún no carga: se reintenta
+      var pick = function (code) { return list.filter(function (t) { return (t.languageCode || "").indexOf(code) === 0; })[0]; };
+      var en = pick("en"), es = pick("es");
+      if (mode === "en") {
+        if (en) player.setOption("captions", "track", en);
+        else {
+          var tl = (player.getOption("captions", "translationLanguages") || []).filter(function (l) { return l.languageCode === "en"; })[0];
+          player.setOption("captions", "track", tl ? Object.assign({}, list[0], { translationLanguage: tl }) : list[0]);
+        }
+      } else if (mode === "es") {
+        if (es) player.setOption("captions", "track", es);
+        else {
+          var tes = (player.getOption("captions", "translationLanguages") || []).filter(function (l) { return l.languageCode === "es"; })[0];
+          if (tes) player.setOption("captions", "track", Object.assign({}, en || list[0], { translationLanguage: tes }));
+        }
+      }
+    } catch (e) { /* el reproductor puede no estar listo */ }
+  }
+
+  function setPressed(group, sel, value, attr) {
+    group.querySelectorAll(sel).forEach(function (b) {
+      var on = b.getAttribute(attr) === value;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
   function play(box) {
     var holder = document.createElement("div");
     box.replaceChildren(holder);
     box.classList.add("playing");
+    var hasCc = box.dataset.captions === "M" || box.dataset.captions === "A";
     loadApi().then(function (YT) {
-      new YT.Player(holder, {
+      box._player = new YT.Player(holder, {
         host: "https://www.youtube-nocookie.com",
         videoId: box.dataset.id,
         width: "100%",
         height: "100%",
-        playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: 1, cc_lang_pref: "en", hl: "es", origin: location.origin },
+        playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: hasCc ? 1 : 0, cc_lang_pref: "en", hl: "es", origin: location.origin },
         events: {
           onReady: function (e) { try { e.target.playVideo(); } catch (err) { /* nada */ } },
+          onApiChange: function () { if (box._cc && box._cc !== "en") applyCaptions(box._player, box._cc); },
+          onStateChange: function (e) {
+            if (e.data === 1 && box._cc && !box._ccApplied) { box._ccApplied = true; setTimeout(function () { applyCaptions(box._player, box._cc); }, 600); }
+          },
           onError: function (e) {
             // 2 = ID inválido · 5 = error HTML5 · 100 = no existe/privado · 101/150/153 = no permite incrustar
             if (e.data !== 5) blocked(box, e.data);
@@ -100,6 +138,34 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
       });
     }).catch(function () { plainIframe(box); });
   }
+
+  document.querySelectorAll("[data-song-tools]").forEach(function (tools) {
+    var box = tools.parentNode.querySelector("[data-yt]");
+    if (!box) return;
+    box._cc = "en";
+    tools.querySelectorAll("[data-cc]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        box._cc = b.dataset.cc;
+        setPressed(tools, "[data-cc]", box._cc, "data-cc");
+        if (box._player && box._player.getOption) { box._ccApplied = true; applyCaptions(box._player, box._cc); }
+        else { box._ccApplied = false; play(box); }
+      });
+    });
+    tools.querySelectorAll("[data-video]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var want = b.dataset.video === "lyric" ? box.dataset.lyric : box.dataset.main;
+        setPressed(tools, "[data-video]", b.dataset.video, "data-video");
+        box.dataset.id = want;
+        box.dataset.watch = "https://www.youtube.com/watch?v=" + want;
+        box.dataset.embed = box.dataset.embed.replace(/embed\/[A-Za-z0-9_-]{11}/, "embed/" + want);
+        box._ccApplied = false;
+        if (box._player && box._player.loadVideoById) {
+          try { box._player.loadVideoById(want); return; } catch (e) { /* se recrea abajo */ }
+        }
+        play(box);
+      });
+    });
+  });
 
   // Letra con licencia (Musixmatch no permite mostrarse dentro de otras páginas): se abre en una ventana
   // alta pegada al borde derecho de la pantalla, para ver el video y la letra al mismo tiempo.
@@ -117,7 +183,7 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
 
   document.querySelectorAll("[data-yt]").forEach(function (box) {
     var btn = box.querySelector(".yt-play");
-    if (btn) btn.addEventListener("click", function () { play(box); });
+    if (btn) btn.addEventListener("click", function () { box._ccApplied = false; play(box); });
   });
 
   function norm(s) {

@@ -316,6 +316,7 @@ class ChapterTests(TestCase):
                     self.assertIn(s["youtube"], verified, s["title"])
                     videos.append(s["youtube"])
                     self.assertTrue(s["words"] and s["grammar"] and s["task"])
+                    self.assertIn(s["captions"], ("M", "A", "N"))
                 else:
                     self.assertTrue(all(l["en"] and l["es"] for l in s["lines"]), s["title"])
                     for c in s["cloze"]:
@@ -338,6 +339,11 @@ class ChapterTests(TestCase):
         self.assertContains(r, 'data-answer="sleeping"')
         self.assertContains(r, "js/songs.js")
         self.assertNotContains(r, "<iframe")   # el video se carga solo al hacer clic
+        self.assertContains(r, "Letra en subtítulos:")
+        self.assertContains(r, 'data-cc="es"')
+        r = self.client.get(reverse("chapter", args=["B12"]))   # ABBA: video oficial con la letra en pantalla
+        self.assertContains(r, 'data-lyric="Zqcf1r1zBxc"')
+        self.assertContains(r, "Con la letra en pantalla")
         r = self.client.get(reverse("chapter", args=["D40"]))
         self.assertContains(r, "We Are the Champions")
         self.assertContains(r, "Hall of Fame")
