@@ -60,12 +60,32 @@ def record_outcome(user, attempt, activity: dict) -> ReviewItem:
     return apply_outcome(item, correct, attempt.helped)
 
 
+def hidden_chapters(user) -> set[str]:
+    """Capítulos que aún no tocan: posteriores al capítulo actual del alumno y no aprobados.
+
+    Si el alumno solo revisó un capítulo más adelante, sus tarjetas quedan guardadas pero no aparecen en el
+    repaso hasta que llegue a ese capítulo (o lo apruebe)."""
+    from curriculum import course_map
+    ov = course_map.overview(user)
+    nxt = ov.get("next")
+    if not nxt:
+        return set()
+    return {c["code"] for lv in ov["levels"] for c in lv["chapters"] if c["n"] > nxt["n"] and c["state"] != "aprobado"}
+
+
+def _visible(user, qs, hidden=None):
+    hidden = hidden_chapters(user) if hidden is None else hidden
+    return qs.exclude(chapter_code__in=hidden) if hidden else qs
+
+
 def today_plan(user):
-    """Ítems de hoy (máx. REVIEW_DAILY_CAP) y redistribución del exceso sin acumular deuda."""
+    """Ítems de hoy (máx. REVIEW_DAILY_CAP) y redistribución del exceso sin acumular deuda.
+    Solo de capítulos hasta el actual del alumno (ver hidden_chapters)."""
     today = timezone.localdate()
     cap = getattr(settings, "REVIEW_DAILY_CAP", scheduler.DEFAULT_DAILY_CAP)
-    rows = {i.key: i for i in ReviewItem.objects.filter(user=user, due__lte=today)}
-    future = (ReviewItem.objects.filter(user=user, due__gt=today, due__lte=today + timedelta(days=60))
+    hidden = hidden_chapters(user)
+    rows = {i.key: i for i in _visible(user, ReviewItem.objects.filter(user=user, due__lte=today), hidden)}
+    future = (_visible(user, ReviewItem.objects.filter(user=user, due__gt=today, due__lte=today + timedelta(days=60)), hidden)
               .values("due").annotate(n=Count("id")))
     load = {r["due"]: r["n"] for r in future}
     items = [scheduler.Item(k, r.due, r.stage, r.blocking) for k, r in rows.items()]
@@ -76,12 +96,13 @@ def today_plan(user):
 
 
 def due_count(user) -> int:
-    return ReviewItem.objects.filter(user=user, due__lte=timezone.localdate()).count()
+    return _visible(user, ReviewItem.objects.filter(user=user, due__lte=timezone.localdate())).count()
 
 
 def next_due(user) -> dict | None:
     """Próxima fecha con repasos (después de hoy) y cuántos ítems vencen ese día."""
-    first = ReviewItem.objects.filter(user=user, due__gt=timezone.localdate()).order_by("due").first()
+    hidden = hidden_chapters(user)
+    first = _visible(user, ReviewItem.objects.filter(user=user, due__gt=timezone.localdate()), hidden).order_by("due").first()
     if not first:
         return None
-    return {"date": first.due, "n": ReviewItem.objects.filter(user=user, due=first.due).count()}
+    return {"date": first.due, "n": _visible(user, ReviewItem.objects.filter(user=user, due=first.due), hidden).count()}

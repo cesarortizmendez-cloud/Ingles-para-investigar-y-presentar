@@ -182,10 +182,27 @@ class VerticalSliceTests(TestCase):
         self.assertEqual(lx.stage, 1)
         self.assertEqual(lx.due, timezone.localdate() + timedelta(days=3))
 
-    def test_review_answer_json_is_educational(self):
+    def test_review_hides_chapters_ahead_of_current(self):
+        from unittest import mock
+        from review.services import due_count
+        # el alumno está en el capítulo 1 y solo revisó el C11 (más adelante): sus tarjetas esperan
         self.post_activity(self.c11, "C11.2.a1", {"num_rel": "15", "num_pp": "0.5"})
         ReviewItem.objects.filter(user=self.user).update(due=timezone.localdate())
+        self.assertTrue(ReviewItem.objects.filter(user=self.user, chapter_code="C11").exists())
         r = self.client.get(reverse("review"))
+        self.assertNotContains(r, "data-rv-card")
+        self.assertEqual(due_count(self.user), 0)
+        # cuando llega a ese capítulo, aparecen
+        with mock.patch("review.services.hidden_chapters", return_value=set()):
+            self.assertContains(self.client.get(reverse("review")), "data-rv-card")
+            self.assertGreater(due_count(self.user), 0)
+
+    def test_review_answer_json_is_educational(self):
+        from unittest import mock
+        self.post_activity(self.c11, "C11.2.a1", {"num_rel": "15", "num_pp": "0.5"})
+        ReviewItem.objects.filter(user=self.user).update(due=timezone.localdate())
+        with mock.patch("review.services.hidden_chapters", return_value=set()):
+            r = self.client.get(reverse("review"))
         self.assertContains(r, "data-rv-card")
         self.assertContains(r, "js/review.js")
         lx = ReviewItem.objects.get(user=self.user, key="lexis:C11-LX01")
