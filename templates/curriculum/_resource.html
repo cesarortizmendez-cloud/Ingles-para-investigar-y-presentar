@@ -12,7 +12,16 @@
         <p>Funciona en Chrome, Edge y Safari; la primera vez pide permiso para usar el micrófono. Tu voz la procesa el servicio de voz del navegador
         y no se guarda en la app.</p>
       </details>
-      <ol class="wordlist">
+      {% if pron_state and pron_state.on %}
+      <div class="wl-progress" data-wl-progress>
+        <div class="wl-bar" aria-hidden="true"><span data-wl-bar></span></div>
+        <p class="wl-line"><span><strong data-wl-done>0</strong> de <span data-wl-total>{{ r.words|length }}</span> palabras listas
+          <span class="muted small">(nota ≥ <span data-pron-thr>{{ pron_state.threshold }}</span>)</span></span>
+          <button type="button" class="button small" data-wl-next>Ir a la siguiente pendiente ↓</button>
+          <span class="wl-all" data-wl-all hidden>🎉 ¡Vocabulario listo!</span></p>
+      </div>
+      {% endif %}
+      <ol class="wordlist{% if pron_state and pron_state.on %} pron-tracked{% endif %}">
         {% for w in r.words %}
         <li class="word-card">
           <div class="word-head">

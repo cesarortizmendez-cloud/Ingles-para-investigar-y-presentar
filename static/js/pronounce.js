@@ -218,6 +218,7 @@
   function pronStatus(box) {
     var el = box.querySelector("[data-pron-status]");
     if (!el || !PRON) return;
+    setTimeout(refreshList, 0);
     var best = PRON.best[box.dataset.text];
     el.hidden = false;
     if (!PRON.on) { el.className = "pron-status small"; el.textContent = "Modo sin micrófono: no se exige."; return; }
@@ -230,6 +231,44 @@
                                     : "Pronúnciala con " + PRON.threshold + " o más para que cuente";
     }
   }
+  // Tarjetas listas en verde + contador y botón «siguiente pendiente» (menos búsqueda visual)
+  function isDone(text) { return !!(PRON && PRON.on && PRON.best[text] != null && PRON.best[text] >= PRON.threshold); }
+  function refreshList() {
+    if (!PRON || !PRON.on) return;
+    document.querySelectorAll(".wordlist.pron-tracked").forEach(function (ol) {
+      var cards = Array.prototype.slice.call(ol.querySelectorAll(".word-card"));
+      var done = 0;
+      cards.forEach(function (c) {
+        var b = c.querySelector("[data-speak][data-chapter]");
+        var ok = b && isDone(b.dataset.text);
+        c.classList.toggle("is-done", !!ok);
+        if (ok) done++;
+      });
+      var wrap = ol.closest(".wordlist-wrap"), head = wrap && wrap.querySelector("[data-wl-progress]");
+      if (!head) return;
+      head.querySelector("[data-wl-done]").textContent = done;
+      head.querySelector("[data-wl-total]").textContent = cards.length;
+      head.querySelector("[data-wl-bar]").style.width = (cards.length ? Math.round(100 * done / cards.length) : 0) + "%";
+      var all = done === cards.length && cards.length > 0;
+      head.classList.toggle("complete", all);
+      head.querySelector("[data-wl-next]").hidden = all;
+      head.querySelector("[data-wl-all]").hidden = !all;
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest && e.target.closest("[data-wl-next]");
+    if (!btn) return;
+    var wrap = btn.closest(".wordlist-wrap");
+    var next = wrap && wrap.querySelector(".wordlist.pron-tracked .word-card:not(.is-done)");
+    if (!next) return;
+    document.querySelectorAll(".word-card.is-next").forEach(function (c) { c.classList.remove("is-next"); });
+    next.classList.add("is-next");
+    next.scrollIntoView({ behavior: "smooth", block: "center" });
+    var mic = next.querySelector("[data-speak][data-chapter] [data-speak-start]");
+    if (mic) setTimeout(function () { mic.focus({ preventScroll: true }); }, 400);
+    setTimeout(function () { next.classList.remove("is-next"); }, 2600);
+  });
+
   function sendScore(box, score) {
     if (!PRON || !box.dataset.chapter) return;
     var prev = PRON.best[box.dataset.text];

@@ -973,3 +973,19 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
 .pron-status.ok { background: var(--green-soft); color: var(--green); }
 .pron-status.todo { background: #FFF4DB; color: #8A5A00; }
 .pron-rule { background: #EEF3FB; border: 1px solid #D5E1F3; border-radius: 12px; padding: 8px 12px; }
+
+/* ---------- Vocabulario: estado de cada palabra a simple vista ---------- */
+.wl-progress { position: sticky; top: calc(var(--topbar-h, 64px) + 4px); z-index: 4; background: #fff; border: 1px solid var(--line);
+  border-radius: 12px; padding: 8px 12px; margin: 0 0 12px; box-shadow: var(--shadow-sm); }
+.wl-bar { height: 8px; border-radius: 999px; background: #E3EAF5; overflow: hidden; }
+.wl-bar span { display: block; height: 100%; width: 0; background: var(--green-bright); transition: width .4s ease; }
+.wl-line { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 6px 0 0; }
+.wl-progress.complete { border-color: #9FD9BF; background: #F0FAF4; }
+.wl-all { font-weight: 700; color: var(--green); }
+.wordlist.pron-tracked .word-card { border-top-color: #C9D6EA; position: relative; transition: background .3s, border-color .3s; }
+.wordlist.pron-tracked .word-card.is-done { background: #EEF9F2; border-color: #9FD9BF; border-top-color: var(--green-bright); }
+.wordlist.pron-tracked .word-card.is-done::before { content: "✓ Lista"; position: absolute; top: -11px; left: 12px; background: var(--green);
+  color: #fff; font-size: .72rem; font-weight: 800; padding: 1px 9px; border-radius: 999px; letter-spacing: .02em; }
+.wordlist.pron-tracked .word-card.is-done .word-form { color: var(--green); }
+.word-card.is-next { box-shadow: 0 0 0 3px var(--blue), var(--shadow); }
+@media (max-width: 600px) { .wl-line .button { width: 100%; } }
