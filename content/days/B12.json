@@ -1,7 +1,7 @@
 {
  "id": "B12",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "De compras: precios, tallas y pagar",
  "day": 12,
@@ -300,6 +300,216 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B12",
+    "idea": "<strong>How much</strong> pregunta cantidad de algo incontable (y precios); <strong>how many</strong>, cantidad de cosas contables. <strong>Can</strong> expresa capacidad, posibilidad y permiso, y nunca cambia: I can, she can.",
+    "sections": [
+     {
+      "title": "How much y how many",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Pregunta",
+         "Se usa con",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>How many</strong> + plural",
+          "contables",
+          "How many people are there? How many bags do you have?"
+         ],
+         [
+          "<strong>How much</strong> + singular",
+          "incontables",
+          "How much water do we need? How much time do you have?"
+         ],
+         [
+          "<strong>How much is / are…?</strong>",
+          "precios",
+          "How much is this shirt? How much are the tickets?"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "En respuestas: <strong>a lot / many</strong> (contables) y <strong>a lot / much</strong> (incontables); en negativas: not many, not much."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "How much does it cost? It costs twenty dollars.",
+          "es": "¿Cuánto cuesta? Cuesta veinte dólares."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Can: forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Forma",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "sujeto + <strong>can</strong> + verbo",
+          "She can speak French."
+         ],
+         [
+          "Negativa",
+          "<strong>can't</strong> (cannot) + verbo",
+          "I can't swim."
+         ],
+         [
+          "Pregunta",
+          "<strong>Can</strong> + sujeto + verbo?",
+          "Can you help me?"
+         ],
+         [
+          "Respuesta corta",
+          "Yes, I can. / No, I can't.",
+          ""
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Can <strong>no</strong> lleva -s, ni «to» después, ni do en preguntas: She can <strong>drive</strong> (no «she cans to drive»)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Can: tres usos",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Capacidad (saber / poder hacer)",
+          "en": "I can read English, but I can't speak it well.",
+          "es": "Sé leer inglés, pero no lo hablo bien."
+         },
+         {
+          "case": "Posibilidad",
+          "en": "You can pay by card here.",
+          "es": "Aquí se puede pagar con tarjeta."
+         },
+         {
+          "case": "Pedir permiso",
+          "en": "Can I try it on?",
+          "es": "¿Me lo puedo probar?"
+         },
+         {
+          "case": "Pedir un favor",
+          "en": "Can you repeat that, please?",
+          "es": "¿Puede repetir eso, por favor?"
+         }
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "«Saber» + actividad se dice con can: «¿Sabes nadar?» → <strong>Can you swim?</strong> (no «Do you know swim?»)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso en una tienda",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "How much are these shoes?",
+          "es": "¿Cuánto cuestan estos zapatos?"
+         },
+         {
+          "en": "Can I pay in cash?",
+          "es": "¿Puedo pagar en efectivo?"
+         },
+         {
+          "en": "Can I have a receipt, please?",
+          "es": "¿Me da una boleta, por favor?"
+         },
+         {
+          "en": "I'll take it.",
+          "es": "Me lo llevo."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "How many money do you have?",
+          "good": "How much money do you have?",
+          "why": "Money es incontable."
+         },
+         {
+          "bad": "How much people?",
+          "good": "How many people?",
+          "why": "People es plural contable."
+         },
+         {
+          "bad": "She cans swim.",
+          "good": "She can swim.",
+          "why": "Can nunca lleva -s."
+         },
+         {
+          "bad": "I can to help you.",
+          "good": "I can help you.",
+          "why": "Después de can no va «to»."
+         },
+         {
+          "bad": "Do you can come?",
+          "good": "Can you come?",
+          "why": "Can hace la pregunta solo, sin do."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "¿much o many? «How ___ sugar?» / «How ___ eggs?»",
+          "a": "How <strong>much</strong> sugar · How <strong>many</strong> eggs."
+         },
+         {
+          "q": "«¿Puedo abrir la ventana?»",
+          "a": "<strong>Can I open the window?</strong>"
+         },
+         {
+          "q": "«Mi hijo no sabe manejar.»",
+          "a": "<strong>My son can't drive.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -993,6 +1203,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

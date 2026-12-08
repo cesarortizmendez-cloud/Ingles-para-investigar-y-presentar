@@ -1,7 +1,7 @@
 {
  "id": "B19",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Preguntar bien: wh- y una consulta médica",
  "day": 19,
@@ -300,6 +300,244 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B19",
+    "idea": "Casi todas las preguntas siguen el mismo orden: <strong>palabra interrogativa + auxiliar + sujeto + verbo</strong>. El auxiliar depende del tiempo: do/does (presente), did (pasado), is/are, can, will…",
+    "sections": [
+     {
+      "title": "La fórmula QASI",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Q (palabra)",
+         "A (auxiliar)",
+         "S (sujeto)",
+         "I (infinitivo / verbo)",
+         "resto"
+        ],
+        "rows": [
+         [
+          "Where",
+          "<strong>do</strong>",
+          "you",
+          "live?",
+          ""
+         ],
+         [
+          "When",
+          "<strong>did</strong>",
+          "they",
+          "arrive?",
+          ""
+         ],
+         [
+          "What",
+          "<strong>is</strong>",
+          "she",
+          "doing?",
+          ""
+         ],
+         [
+          "How",
+          "<strong>can</strong>",
+          "I",
+          "help",
+          "you?"
+         ],
+         [
+          "Why",
+          "<strong>will</strong>",
+          "it",
+          "take",
+          "so long?"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Si no hay palabra interrogativa (preguntas de sí/no), empiezas directo por el auxiliar: <strong>Do</strong> you live here? <strong>Can</strong> you help me?"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Las palabras interrogativas",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Palabra",
+         "Pregunta por…",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>what</strong>",
+          "qué, cuál (en general)",
+          "What do you do?"
+         ],
+         [
+          "<strong>which</strong>",
+          "cuál (entre opciones)",
+          "Which bus goes downtown?"
+         ],
+         [
+          "<strong>who</strong>",
+          "quién",
+          "Who is your manager?"
+         ],
+         [
+          "<strong>where</strong>",
+          "dónde",
+          "Where did you study?"
+         ],
+         [
+          "<strong>when</strong>",
+          "cuándo",
+          "When does the class start?"
+         ],
+         [
+          "<strong>why</strong>",
+          "por qué (respuesta: because…)",
+          "Why are you late?"
+         ],
+         [
+          "<strong>how</strong>",
+          "cómo",
+          "How do you spell it?"
+         ],
+         [
+          "<strong>how much / how many</strong>",
+          "cuánto(s)",
+          "How many students are there?"
+         ],
+         [
+          "<strong>how often</strong>",
+          "con qué frecuencia",
+          "How often do you travel?"
+         ],
+         [
+          "<strong>how long</strong>",
+          "cuánto tiempo",
+          "How long did it take?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Cuando who o what es el sujeto",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Si la palabra interrogativa <strong>es quien hace la acción</strong>, no hay auxiliar y el verbo va normal:"
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Who called you?",
+          "es": "¿Quién te llamó? (alguien llamó)"
+         },
+         {
+          "en": "Who did you call?",
+          "es": "¿A quién llamaste? (tú llamaste a alguien)"
+         },
+         {
+          "en": "What happened?",
+          "es": "¿Qué pasó?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Conocer a alguien",
+          "en": "Where do you work? What do you do there?",
+          "es": "¿Dónde trabajas? ¿Qué haces ahí?"
+         },
+         {
+          "case": "Pedir información de un viaje",
+          "en": "What time does the train leave?",
+          "es": "¿A qué hora sale el tren?"
+         },
+         {
+          "case": "Entender un problema",
+          "en": "What happened? When did it start?",
+          "es": "¿Qué pasó? ¿Cuándo empezó?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Where you live?",
+          "good": "Where do you live?",
+          "why": "Falta el auxiliar do."
+         },
+         {
+          "bad": "What time the class starts?",
+          "good": "What time does the class start?",
+          "why": "Falta does; el verbo pierde la -s."
+         },
+         {
+          "bad": "Why you are late?",
+          "good": "Why are you late?",
+          "why": "El auxiliar va antes del sujeto."
+         },
+         {
+          "bad": "Who did call you?",
+          "good": "Who called you?",
+          "why": "Si who es el sujeto, no lleva did."
+         },
+         {
+          "bad": "How many time?",
+          "good": "How much time? / How long?",
+          "why": "Time (tiempo) es incontable."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Pregunta por el dato en negrita: «She works <strong>in a hospital</strong>.»",
+          "a": "<strong>Where does she work?</strong>"
+         },
+         {
+          "q": "Pregunta por el dato: «They arrived <strong>at 9</strong>.»",
+          "a": "<strong>What time did they arrive?</strong> (o When did they arrive?)"
+         },
+         {
+          "q": "«¿Quién escribió el informe?»",
+          "a": "<strong>Who wrote the report?</strong> (sin did)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -977,6 +1215,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

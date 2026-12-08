@@ -1,0 +1,245 @@
+#! Nivel B1 · capítulos C01, D08–D13
+
+@@ C01
+idea: Una buena presentación profesional combina **presente simple** (lo estable: cargo, institución, área) y **presente continuo** (lo actual: el proyecto de ahora), con las **preposiciones** correctas: work **as** (cargo), **at** (institución), **in** (área o ciudad), **on** (proyecto).
+## La estructura de una presentación profesional
+h: Paso | Qué dices | Ejemplo
+t: 1. Nombre | quién eres | Hi, I'm Carla Pérez.
+t: 2. Cargo e institución | presente simple + as / at | I work as a lecturer at the University of Santiago.
+t: 3. Área | presente simple + in | I specialise in logistics.
+t: 4. Proyecto actual | presente continuo + on | I'm currently working on a simulation model for ports.
+t: 5. Interés o propósito | interested in / looking for | I'm interested in meeting people who work with port data.
+## Las preposiciones que más se confunden
+h: Expresión | Uso | Ejemplo
+t: work **as** | cargo o rol | I work as a project engineer.
+t: work **at / for** | institución (at) o empleador (for) | She works at INIA. He works for a mining company.
+t: **in** | área, departamento, ciudad, país | I work in quality control. Our office is in Concepción.
+t: work **on** | proyecto o tarea concreta | We're working on a new dashboard.
+t: focus **on** | centrarse en | My research focuses on supply chains.
+t: interested **in** | interesado en | I'm interested in simulation.
+t: responsible **for** | a cargo de | I'm responsible for safety training.
+t: specialise **in** | especializarse en | She specialises in hydraulics.
+## Presente simple + presente continuo
+p: El presente simple da el marco estable; el continuo muestra lo que estás haciendo ahora. Juntos suenan naturales y profesionales.
+e: I teach operations research and I'm currently supervising three theses. = Enseño investigación de operaciones y actualmente dirijo tres tesis.
+e: Our group develops sensors for agriculture. This year we're testing them in the field. = Nuestro grupo desarrolla sensores agrícolas. Este año los estamos probando en terreno.
+## Casos de uso
+u: En un congreso = I'm a researcher at the University of Bío-Bío and I work on timber structures. = Soy investigador de la U. del Bío-Bío y trabajo en estructuras de madera.
+u: En una reunión con una empresa = I'm responsible for the maintenance team at the plant. = Estoy a cargo del equipo de mantenimiento de la planta.
+u: En un correo = I am writing to introduce myself. I am a civil engineer working in water management. = Le escribo para presentarme. Soy ingeniero civil y trabajo en gestión hídrica.
+## Errores típicos de hispanohablantes
+x: I work like a teacher. => I work as a teacher. = Para el cargo: as. «Like» significa «al modo de».
+x: I work in the University of Chile. => I work at the University of Chile. = Institución: at.
+x: My research focuses in energy. => My research focuses on energy. = Focus on.
+x: I'm interested on robotics. => I'm interested in robotics. = Interested in.
+x: Actually I'm working on a model. => Currently I'm working on a model. = Actually = en realidad.
+## Compruébalo tú
+q: «Trabajo como analista en una empresa minera.» => **I work as an analyst at a mining company.** (o for)
+q: «Mi investigación se centra en el agua.» => **My research focuses on water.**
+q: «Actualmente estoy escribiendo un artículo.» => **I'm currently writing a paper.**
+
+@@ D08
+idea: El **pasado simple** cuenta acciones **terminadas** en un momento del pasado. Los verbos regulares agregan **-ed**, igual para todas las personas. La **-ed** tiene tres pronunciaciones y casi nunca se pronuncia como una sílaba extra.
+## Cuándo se usa
+u: Un hecho con fecha = We started the project in 2023. = Empezamos el proyecto en 2023.
+u: Pasos de un método (en un informe) = We collected the samples and analysed them in the lab. = Recogimos las muestras y las analizamos en el laboratorio.
+u: Una historia = The company opened a new plant and hired fifty workers. = La empresa abrió una planta y contrató a cincuenta trabajadores.
+p: Expresiones típicas: **yesterday, last week/year, in 2024, two years ago, when I was a student, at that time**.
+## La ortografía de -ed
+h: Verbo | Regla | Ejemplos
+t: la mayoría | + ed | collect → collected, test → tested
+t: termina en -e | + d | decide → decided, use → used
+t: consonante + y | y → ied | study → studied, apply → applied
+t: vocal + y | + ed | stay → stayed, play → played
+t: 1 sílaba (o sílaba final acentuada) C-V-C | duplica | stop → stopped, plan → planned, prefer → preferred
+## La pronunciación de -ed (lo más importante)
+h: Sonido | Cuándo | Ejemplos
+t: /t/ | después de sonidos sordos: p, k, f, s, sh, ch | worked /workt/, stopped, washed, increased
+t: /d/ | después de sonidos sonoros y vocales | used /juzd/, called, designed, studied
+t: /ɪd/ (sílaba extra) | **solo** después de t o d | tested /tes-tid/, needed, decided, collected
+n: Error muy frecuente: decir «work-ed» o «us-ed» con sílaba extra. Solo agregas sílaba si el verbo termina en sonido **t** o **d**.
+## Errores típicos de hispanohablantes
+x: I work there in 2019. => I worked there in 2019. = Hecho terminado con fecha: pasado.
+x: We studyed the data. => We studied the data. = Consonante + y → ied.
+x: (pronunciar) «ask-ed» con dos sílabas => «askt», una sílaba. = Solo t/d finales agregan sílaba.
+x: We stoped the test. => We stopped the test. = Se duplica la consonante.
+## Compruébalo tú
+q: ¿Cuáles tienen sílaba extra? worked, started, needed, used => **started** y **needed** (terminan en t/d).
+q: Pasa al pasado: «We analyse and compare the results.» => **We analysed and compared the results.**
+q: «Hace dos años mejoramos el proceso.» => **We improved the process two years ago.**
+
+@@ D09
+idea: Muchos verbos frecuentes son **irregulares**: no usan -ed, tienen una forma propia (find → **found**). La forma es igual para todas las personas. Se aprenden mejor en grupos y dentro de oraciones típicas.
+## Los irregulares más útiles en el trabajo
+h: Base | Pasado | Ejemplo
+t: find | **found** | We found a clear pattern.
+t: make | **made** | We made three changes.
+t: take | **took** | The test took two hours.
+t: give | **gave** | The supplier gave us a discount.
+t: get | **got** | We got good results.
+t: write | **wrote** | I wrote the final report.
+t: send | **sent** | She sent the data on Monday.
+t: build | **built** | They built a prototype.
+t: choose | **chose** | We chose a smaller sample.
+t: begin | **began** | The project began in May.
+t: show | **showed** (regular) | The results showed an increase.
+t: lead | **led** | The change led to lower costs.
+t: spend | **spent** | We spent six months on it.
+t: run | **ran** | We ran the simulation twice.
+t: keep | **kept** | We kept the samples at 4 °C.
+## Aprenderlos por grupos de sonido
+h: Patrón | Ejemplos
+t: Igual en las tres formas | cut–cut, put–put, set–set, cost–cost, read–read (pero se pronuncia «red»)
+t: -ought / -aught | buy–bought, think–thought, bring–brought, teach–taught
+t: -d → -t | send–sent, spend–spent, build–built, lend–lent
+t: i → a | begin–began, run–ran, sit–sat, drink–drank
+t: -ew | know–knew, grow–grew, draw–drew, fly–flew
+## Casos de uso
+u: Contar cómo hiciste un estudio = We chose two sawmills, took 40 samples and found significant differences. = Elegimos dos aserraderos, tomamos 40 muestras y encontramos diferencias significativas.
+u: Informar a tu jefe = I sent the quote and they made an offer. = Envié la cotización y ellos hicieron una oferta.
+u: Contar tu trayectoria = I began my career in a small company and then led a team of ten. = Empecé mi carrera en una empresa pequeña y después dirigí un equipo de diez.
+## Errores típicos de hispanohablantes
+x: We finded a problem. => We found a problem. = Find es irregular.
+x: She writed the report. => She wrote the report. = Write → wrote.
+x: The test taked two hours. => The test took two hours. = Take → took.
+x: I thinked about it. => I thought about it. = Think → thought.
+x: We maked a mistake. => We made a mistake. = Make → made.
+## Compruébalo tú
+q: Pasado de: bring, choose, lead => **brought, chose, led**.
+q: «Construimos un prototipo y lo enviamos al cliente.» => **We built a prototype and sent it to the client.**
+q: ¿Cómo se pronuncia «read» en pasado? => Como «**red**», aunque se escribe igual.
+
+@@ D10
+idea: En pasado, preguntas y negativas usan **did / didn't** + verbo en **forma base**. El pasado se marca **una sola vez**, en did; el verbo principal vuelve a su forma de diccionario.
+## La tabla completa
+h: | Forma | Ejemplo
+t: Afirmativa | sujeto + verbo en pasado | We used a survey.
+t: Negativa | sujeto + **didn't** + verbo base | We didn't use a survey.
+t: Pregunta sí/no | **Did** + sujeto + verbo base? | Did you use a survey?
+t: Respuesta corta | Yes, we did. / No, we didn't. |
+t: Pregunta Wh- | Wh- + **did** + sujeto + verbo base? | Why did you use a survey?
+## Preguntas útiles sobre un estudio o un proyecto
+e: Why did you choose this method? = ¿Por qué eligió este método?
+e: How long did the experiment take? = ¿Cuánto duró el experimento?
+e: How many people did you interview? = ¿A cuántas personas entrevistaron?
+e: Did you find any differences? = ¿Encontraron alguna diferencia?
+e: What did you expect? = ¿Qué esperaban?
+## Excepciones importantes
+h: Caso | Regla | Ejemplo
+t: To be en pasado | no usa did | Were you at the meeting? It wasn't easy.
+t: Can en pasado | could / couldn't, sin did | We couldn't access the data.
+t: Who / what como sujeto | sin did | Who wrote this? What happened?
+## Casos de uso
+u: Responder preguntas tras una presentación = We didn't measure humidity, but it's a good point. = No medimos la humedad, pero es un buen punto.
+u: Reportar un problema = The client didn't receive the invoice. = El cliente no recibió la factura.
+u: Revisar el trabajo de un equipo = Did you check the calibration before the test? = ¿Revisaste la calibración antes de la prueba?
+## Errores típicos de hispanohablantes
+x: Did you used a survey? => Did you use a survey? = Después de did: forma base.
+x: We didn't expected this. => We didn't expect this. = Después de didn't: forma base.
+x: Why you chose this method? => Why did you choose this method? = Falta did.
+x: Did you were there? => Were you there? = To be no usa did.
+x: Who did write the code? => Who wrote the code? = Who es el sujeto: sin did.
+## Compruébalo tú
+q: Pregunta por el dato: «It took **three weeks**.» => **How long did it take?**
+q: Niega: «They found errors.» => **They didn't find any errors.**
+q: «¿Qué pasó con el servidor?» => **What happened to the server?** (sin did)
+
+@@ D11
+idea: El **pasado continuo** (**was/were + -ing**) describe algo que **estaba en curso** en un momento del pasado. Combinado con el pasado simple, cuenta una acción larga **interrumpida** por otra corta.
+## Cómo se forma
+h: | I / he / she / it | you / we / they
+t: Afirmativa | was working | were working
+t: Negativa | wasn't working | weren't working
+t: Pregunta | Was she working? | Were they working?
+## Cuándo se usa
+u: Acción en curso en un momento = At 10 a.m. we were collecting data. = A las 10 estábamos recogiendo datos.
+u: Acción interrumpida = We were testing the model when the power went off. = Estábamos probando el modelo cuando se cortó la luz.
+u: Dos acciones al mismo tiempo = While I was writing the report, my colleague was checking the figures. = Mientras yo escribía el informe, mi colega revisaba las cifras.
+u: Ambiente o escena = It was raining and the machines were running. = Llovía y las máquinas estaban funcionando.
+## When y while
+h: Conector | Va con… | Ejemplo
+t: **when** | la acción corta (pasado simple) | We were working **when the alarm rang**.
+t: **while** | la acción larga (pasado continuo) | **While we were working**, the alarm rang.
+p: Si la oración empieza con when o while, se pone **coma** después de esa parte: «When the alarm rang, we were working.»
+## Pasado simple frente a pasado continuo
+h: Pasado simple | Pasado continuo
+t: acción completa, terminada | acción en desarrollo, sin terminar
+t: I wrote the report yesterday. (lo terminé) | I was writing the report at 9. (estaba en eso)
+t: secuencia: I arrived, checked the data and left. | fondo de la escena: It was raining.
+## Errores típicos de hispanohablantes
+x: We were test the model. => We were testing the model. = Falta el -ing.
+x: When I was arriving, they left. => When I arrived, they were leaving. = La acción corta va en pasado simple.
+x: While the alarm rang, we worked. => While we were working, the alarm rang. = While va con la acción larga.
+x: I was knowing the answer. => I knew the answer. = Know es verbo de estado.
+## Compruébalo tú
+q: Une: «I was driving» / «you called» => **I was driving when you called.** (o While I was driving, you called.)
+q: «¿Qué estabas haciendo a las 8?» => **What were you doing at 8?**
+q: ¿Cuál es la acción larga? «The system crashed while we were updating it.» => **we were updating it** (pasado continuo).
+
+@@ D12
+idea: El **present perfect** (**have/has + participio**) conecta el pasado con el presente: experiencias, resultados **hasta ahora** y cambios recientes. No se usa con una fecha terminada (yesterday, in 2020).
+## Cómo se forma
+h: | I / you / we / they | he / she / it
+t: Afirmativa | have ('ve) worked | has ('s) worked
+t: Negativa | haven't worked | hasn't worked
+t: Pregunta | Have you worked…? | Has she worked…?
+p: El **participio** de los regulares es igual al pasado (worked, collected). Los irregulares tienen tercera forma: be–was–**been**, do–did–**done**, write–wrote–**written**, find–found–**found**, see–saw–**seen**, take–took–**taken**, go–went–**gone**.
+## Cuándo se usa
+u: Experiencia (sin decir cuándo) = I have worked in logistics and in mining. = He trabajado en logística y en minería.
+u: Resultados hasta ahora = So far we have collected 300 samples. = Hasta ahora hemos recogido 300 muestras.
+u: Cambio con efecto en el presente = The company has reduced its emissions. = La empresa ha reducido sus emisiones.
+u: Algo reciente = I've just sent you the file. = Acabo de enviarte el archivo.
+u: Algo que sigue (con for/since) = We have used this method for five years. = Usamos este método hace cinco años (y seguimos).
+## Palabras que lo acompañan
+h: Palabra | Significado | Ejemplo
+t: **ever** | alguna vez (preguntas) | Have you ever used SAP?
+t: **never** | nunca | I have never been to Japan.
+t: **already** | ya | We have already finished the tests.
+t: **yet** | todavía (negativa) / ya (pregunta), al final | We haven't received it yet. Have you finished yet?
+t: **just** | recién, acabar de | She has just arrived.
+t: **so far / to date** | hasta ahora | To date, no studies have examined this.
+n: En los papers, el present perfect es típico en la introducción: «Several studies **have shown** that…»
+## Errores típicos de hispanohablantes
+x: I have worked there in 2018. => I worked there in 2018. = Con fecha terminada: pasado simple.
+x: She have finished. => She has finished. = He/she/it → has.
+x: Have you ever went to Brazil? => Have you ever been to Brazil? = Participio de go en este sentido: been.
+x: We have wrote the paper. => We have written the paper. = Participio de write: written.
+x: I already have finished. => I have already finished. = Already va entre have y el participio.
+## Compruébalo tú
+q: «Nunca he usado este software.» => **I have never used this software.**
+q: «¿Ya enviaste el informe?» => **Have you sent the report yet?**
+q: ¿Por qué no «I have visited Lima last year»? => Porque **last year** es un momento terminado: **I visited Lima last year.**
+
+@@ D13
+idea: **Pasado simple** = hecho terminado en un momento concreto (**in 2015, two years ago**). **Present perfect** = algo que empezó antes y **sigue**, o un resultado sin fecha. **For** mide duración, **since** marca el punto de inicio, **ago** cuenta hacia atrás desde hoy.
+## La diferencia clave
+h: Pasado simple | Present perfect
+t: I joined the company in 2015. (hecho con fecha) | I have worked here since 2015. (y sigo trabajando aquí)
+t: I lived in Lima for two years. (ya no vivo ahí) | I have lived in Lima for two years. (todavía vivo ahí)
+t: Did you finish the report yesterday? | Have you finished the report? (¿está listo ahora?)
+t: Palabras: yesterday, last…, in 2020, ago, when… | Palabras: for, since, so far, already, yet, ever, never
+## For, since y ago
+h: Palabra | Qué indica | Tiempo verbal | Ejemplo
+t: **for** | duración (cuánto tiempo) | ambos | for ten years, for three months
+t: **since** | punto de inicio (desde cuándo) | present perfect | since 2015, since March, since I was a student
+t: **ago** | hace (contando desde hoy), va al final | pasado simple | ten years ago, two days ago
+## «Hace» en español: tres traducciones
+e: Trabajo aquí hace diez años. = I have worked here for ten years.
+e: Llegué hace diez años. = I arrived ten years ago.
+e: No lo veo desde marzo. = I haven't seen him since March.
+e: ¿Hace cuánto trabajas aquí? = How long have you worked here?
+n: Para traducir «hace»: si la acción **sigue** → present perfect + **for**; si **terminó** → pasado simple + **ago**.
+## Casos de uso
+u: Entrevista de trabajo = I have worked in quality control for six years. Before that, I worked in a lab. = Llevo seis años en control de calidad. Antes trabajé en un laboratorio.
+u: Informe de avance = Since January we have reduced waste by 12%. = Desde enero hemos reducido los desechos en un 12 %.
+u: Contar el origen = The plant opened twenty years ago. = La planta abrió hace veinte años.
+## Errores típicos de hispanohablantes
+x: I work here since 2015. => I have worked here since 2015. = Acción que sigue + since: present perfect.
+x: I have worked here since ten years. => I have worked here for ten years. = Duración: for.
+x: I arrived since two years. => I arrived two years ago. = Hace + tiempo terminado: ago.
+x: How long do you work here? => How long have you worked here? = Duración hasta hoy: present perfect.
+x: I have finished it ago two days. => I finished it two days ago. = Ago va al final y con pasado simple.
+## Compruébalo tú
+q: «Conozco a Ana hace cinco años.» => **I have known Ana for five years.**
+q: «Terminé la tesis hace un año.» => **I finished my thesis a year ago.**
+q: ¿for o since? «___ 2019», «___ six months», «___ last week» => **since** 2019 · **for** six months · **since** last week.

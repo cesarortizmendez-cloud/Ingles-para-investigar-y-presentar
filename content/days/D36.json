@@ -1,7 +1,7 @@
 {
  "id": "D36",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Organizar una presentación: frases de señalización",
  "day": 36,
@@ -296,6 +296,197 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D36",
+    "idea": "En una presentación oral el público no puede «volver atrás». Por eso se usan <strong>frases de señalización</strong> que anuncian, ordenan y conectan: abrir, mostrar la estructura, pasar de una parte a otra, señalar diapositivas y cerrar.",
+    "sections": [
+     {
+      "title": "Las cinco funciones",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Función",
+         "Frases"
+        ],
+        "rows": [
+         [
+          "<strong>Abrir</strong>",
+          "Good morning, everyone. My name is… · Today I'm going to talk about… · The aim of this talk is to…"
+         ],
+         [
+          "<strong>Mostrar la estructura</strong>",
+          "My talk has three parts. · First, I'll… Then I'll… Finally, I'll…"
+         ],
+         [
+          "<strong>Pasar a otra parte</strong>",
+          "Now let's move on to… · Let me turn to… · This brings me to… · So much for…, now…"
+         ],
+         [
+          "<strong>Señalar</strong>",
+          "As you can see on this slide, … · Let's look at Figure 2. · Here you can see…"
+         ],
+         [
+          "<strong>Cerrar</strong>",
+          "To sum up, … · The key message is… · Thank you for your attention. · I'm happy to take questions."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "La gramática detrás de las frases",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Estructura",
+         "Uso",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>I'm going to</strong> + verbo",
+          "anunciar lo que harás",
+          "I'm going to present our results."
+         ],
+         [
+          "<strong>I'll</strong> + verbo",
+          "anunciar pasos",
+          "First, I'll explain the method."
+         ],
+         [
+          "<strong>Let me</strong> + verbo",
+          "transición amable",
+          "Let me show you the data. Let me explain why."
+         ],
+         [
+          "<strong>Let's</strong> + verbo",
+          "incluir al público",
+          "Let's look at the next slide."
+         ],
+         [
+          "imperativo suave",
+          "dirigir la atención",
+          "Notice the peak in July."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Enumerar y ordenar",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Para…",
+         "Palabras"
+        ],
+        "rows": [
+         [
+          "secuencia",
+          "first (of all), second, then, next, after that, finally"
+         ],
+         [
+          "agregar",
+          "in addition, also, moreover"
+         ],
+         [
+          "ejemplificar",
+          "for example, for instance, such as"
+         ],
+         [
+          "reformular",
+          "in other words, that is to say"
+         ],
+         [
+          "destacar",
+          "the most important point is…, I'd like to stress that…"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Inicio completo",
+          "en": "Good morning. I'm Ana Torres from the University of Talca. Today I'm going to talk about energy use in sawmills.",
+          "es": "Buenos días. Soy Ana Torres, de la U. de Talca. Hoy voy a hablar del consumo de energía en aserraderos."
+         },
+         {
+          "case": "Transición",
+          "en": "That's all for the method. Now let's move on to the results.",
+          "es": "Eso es todo sobre el método. Ahora pasemos a los resultados."
+         },
+         {
+          "case": "Cierre",
+          "en": "To sum up, the new schedule saved 15% of energy. Thank you. I'm happy to take questions.",
+          "es": "En resumen, el nuevo horario ahorró un 15 % de energía. Gracias. Con gusto respondo preguntas."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I'm going to talk you about…",
+          "good": "I'm going to talk to you about… / I'm going to talk about…",
+          "why": "Talk to someone about something."
+         },
+         {
+          "bad": "In this slide we can see…",
+          "good": "On this slide you can see…",
+          "why": "Con slide: on."
+         },
+         {
+          "bad": "Let me to explain.",
+          "good": "Let me explain.",
+          "why": "Después de let me, sin «to»."
+         },
+         {
+          "bad": "Thank you for your attention, any question?",
+          "good": "Thank you for your attention. Are there any questions?",
+          "why": "Pregunta completa y en plural."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Anuncia la estructura en tres partes.",
+          "a": "<strong>My talk has three parts. First, I'll…, then I'll… and finally I'll…</strong>"
+         },
+         {
+          "q": "Pasa a las conclusiones.",
+          "a": "<strong>This brings me to my conclusions.</strong> / <strong>Let me turn to my conclusions.</strong>"
+         },
+         {
+          "q": "Señala un gráfico.",
+          "a": "<strong>As you can see on this slide, …</strong> / <strong>Let's look at Figure 2.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -899,6 +1090,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

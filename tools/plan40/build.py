@@ -23,6 +23,12 @@ import importlib  # noqa: E402
 
 import meta  # noqa: E402
 
+import importlib.util as _ilu  # noqa: E402
+
+_gspec = _ilu.spec_from_file_location("gramatica_guia", ROOT / "tools" / "gramatica" / "guia.py")
+_guides = _ilu.module_from_spec(_gspec)
+_gspec.loader.exec_module(_guides)
+
 WEEKS = []
 for _i in range(1, 7):
     try:
@@ -39,7 +45,7 @@ ALTS = {"analyse": ["analyze"], "analyses": ["analyzes"], "analysed": ["analyzed
 def accepts(form):
     return [form] + ALTS.get(form.lower(), [])
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 PROV = {"author": "Equipo editorial del curso (Claude, revisión pendiente)", "license": "Original del proyecto",
         "year": 2026, "adaptation": "texto didáctico original; personajes y datos ficticios"}
 QUALITY = {"authors": ["Claude (redacción inicial)"], "reviewed_by": "", "license": "Original del proyecto",
@@ -47,7 +53,9 @@ QUALITY = {"authors": ["Claude (redacción inicial)"], "reviewed_by": "", "licen
                                                {"version": "1.1.0", "date": "2026-12-07",
                                                 "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."},
                                                {"version": "1.2.0", "date": "2026-12-08",
-                                                "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."}]}
+                                                "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."},
+                {"version": "1.3.0", "date": "2026-12-08",
+                 "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."}]}
 MINUTES = {"vocabulario": 25, "gramatica": 25, "escucha": 15, "lectura": 20, "habla": 15, "escritura": 10}
 
 
@@ -168,6 +176,9 @@ def block_vocab(code, vocab, rng):
 def block_grammar(code, g):
     res = {"id": f"{code}-RG", "type": "capsule", "title": g["title"], "explain": g["explain"], "form": g["form"],
            "examples": g["examples"], "tip": g.get("tip", ""), "fictional_data": True, "provenance": PROV}
+    guide = _guides.load(code)  # guía desplegable de tools/gramatica/guias
+    if guide:
+        res["guide"] = guide
     acts = []
     half = len(g["cloze"]) // 2
     for k, chunk in enumerate((g["cloze"][:half], g["cloze"][half:]), start=1):

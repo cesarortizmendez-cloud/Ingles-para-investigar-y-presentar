@@ -1,7 +1,7 @@
 {
  "id": "D30",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Contrastar ideas: however, although, while, whereas",
  "day": 30,
@@ -296,6 +296,179 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D30",
+    "idea": "Los conectores de <strong>contraste</strong> se eligen según <strong>qué viene después</strong>: una oración nueva (<strong>However,</strong>), una oración dentro de la misma (<strong>although, whereas</strong>) o solo un sustantivo (<strong>despite, unlike</strong>). Cada grupo tiene su propia puntuación.",
+    "sections": [
+     {
+      "title": "Tres grupos, tres estructuras",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Grupo",
+         "Conectores",
+         "Estructura",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Entre dos oraciones",
+          "However, Nevertheless, In contrast, On the other hand,",
+          "Oración. <strong>However,</strong> oración.",
+          "The sample was small. <strong>However,</strong> the results were clear."
+         ],
+         [
+          "Dentro de una oración",
+          "although, even though, while, whereas",
+          "<strong>Although</strong> + oración, oración.",
+          "<strong>Although</strong> the sample was small, the results were clear."
+         ],
+         [
+          "Con sustantivo o -ing",
+          "despite, in spite of, unlike",
+          "<strong>Despite</strong> + sustantivo, oración.",
+          "<strong>Despite</strong> the small sample, the results were clear."
+         ],
+         [
+          "Simple y neutro",
+          "but",
+          "oración, <strong>but</strong> oración.",
+          "The sample was small, but the results were clear."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "La puntuación",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Conector",
+         "Puntuación correcta"
+        ],
+        "rows": [
+         [
+          "However",
+          "Punto (o punto y coma) antes, coma después: …small. However, the… / …small; however, the…"
+         ],
+         [
+          "although / whereas",
+          "Coma entre las dos partes si el conector va al inicio: Although X, Y. · Y, whereas X."
+         ],
+         [
+          "despite",
+          "Coma después del grupo si va al inicio: Despite X, Y."
+         ],
+         [
+          "but",
+          "Coma antes si une dos oraciones largas: X, but Y."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Error grave: unir dos oraciones con una coma y «however»: «The sample was small, however the results were clear» es incorrecto en inglés formal."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Significados finos",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Conector",
+         "Matiz"
+        ],
+        "rows": [
+         [
+          "however",
+          "contraste general (el más usado)"
+         ],
+         [
+          "nevertheless / nonetheless",
+          "«aun así», a pesar de lo anterior"
+         ],
+         [
+          "in contrast / whereas",
+          "comparación de dos cosas distintas: Line A…, whereas Line B…"
+         ],
+         [
+          "on the other hand",
+          "otra cara del mismo asunto (suele seguir a «on the one hand»)"
+         ],
+         [
+          "unlike",
+          "a diferencia de (+ sustantivo): Unlike previous studies, we…"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Despite the sample was small, …",
+          "good": "Although the sample was small, … / Despite the small sample, …",
+          "why": "Despite va con sustantivo, no con oración."
+         },
+         {
+          "bad": "Despite of the cost, …",
+          "good": "Despite the cost, … / In spite of the cost, …",
+          "why": "«Despite of» no existe."
+         },
+         {
+          "bad": "The test failed, however we continued.",
+          "good": "The test failed. However, we continued.",
+          "why": "However une oraciones separadas."
+         },
+         {
+          "bad": "Although it was expensive, but we bought it.",
+          "good": "Although it was expensive, we bought it.",
+          "why": "No se usan although y but juntos."
+         },
+         {
+          "bad": "In the other hand",
+          "good": "On the other hand",
+          "why": "Expresión fija con on."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Une con although: «The cost was high. The client accepted.»",
+          "a": "<strong>Although the cost was high, the client accepted.</strong>"
+         },
+         {
+          "q": "Reescribe con despite: «Although it rained, the test continued.»",
+          "a": "<strong>Despite the rain, the test continued.</strong>"
+         },
+         {
+          "q": "Corrige la puntuación: «Prices rose, however demand stayed stable.»",
+          "a": "<strong>Prices rose. However, demand stayed stable.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -894,6 +1067,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

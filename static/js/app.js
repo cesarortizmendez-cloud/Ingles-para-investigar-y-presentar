@@ -321,3 +321,13 @@
     count();
   });
 })();
+
+/* Guía de gramática: abrir o cerrar todas las partes de una vez */
+document.addEventListener("click", function (ev) {
+  var btn = ev.target.closest && ev.target.closest("[data-guide-all]");
+  if (!btn) return;
+  var guide = btn.closest("[data-guide]");
+  if (!guide) return;
+  var open = btn.getAttribute("data-guide-all") === "open";
+  guide.querySelectorAll(".guide-part").forEach(function (d) { d.open = open; });
+});

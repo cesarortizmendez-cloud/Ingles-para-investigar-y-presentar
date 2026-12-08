@@ -1,7 +1,7 @@
 {
  "id": "D34",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Grupos nominales: cómo leer «energy use reduction strategy»",
  "day": 34,
@@ -296,6 +296,233 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D34",
+    "idea": "En inglés el <strong>sustantivo principal va al final</strong> de un grupo nominal y lo que va antes lo describe: <strong>energy use</strong> = uso de energía. Los textos técnicos encadenan sustantivos y usan <strong>nominalización</strong> (reduce → reduction) para sonar precisos y formales.",
+    "sections": [
+     {
+      "title": "Cómo leer un grupo nominal",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Lee <strong>de derecha a izquierda</strong>: la última palabra es «de qué se habla»; las anteriores la describen."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Inglés",
+         "Núcleo (al final)",
+         "Español"
+        ],
+        "rows": [
+         [
+          "energy use",
+          "use",
+          "uso de energía"
+         ],
+         [
+          "energy use reduction",
+          "reduction",
+          "reducción del uso de energía"
+         ],
+         [
+          "energy use reduction strategy",
+          "strategy",
+          "estrategia de reducción del uso de energía"
+         ],
+         [
+          "night-shift workers",
+          "workers",
+          "trabajadores del turno de noche"
+         ],
+         [
+          "water treatment plant design",
+          "design",
+          "diseño de plantas de tratamiento de agua"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Si te pierdes en un grupo largo, busca el <strong>último sustantivo</strong>: ese es el tema."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Reglas de los grupos nominales",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Regla",
+         "Ejemplo correcto",
+         "Incorrecto"
+        ],
+        "rows": [
+         [
+          "Los sustantivos que modifican van en singular",
+          "a cost reduction, a ten-year plan",
+          "costs reduction, ten-years plan"
+         ],
+         [
+          "Los adjetivos compuestos llevan guion",
+          "a low-cost solution, a two-hour test",
+          "a low cost solution (menos claro)"
+         ],
+         [
+          "Más de 3–4 sustantivos seguidos es difícil de leer",
+          "the strategy for reducing energy use in plants",
+          "the plant energy use reduction strategy"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Nominalización: de verbo a sustantivo",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Verbo",
+         "Sustantivo",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "reduce",
+          "reduction",
+          "a reduction in costs"
+         ],
+         [
+          "improve",
+          "improvement",
+          "an improvement in safety"
+         ],
+         [
+          "measure",
+          "measurement",
+          "measurements of temperature"
+         ],
+         [
+          "analyse",
+          "analysis",
+          "an analysis of the data"
+         ],
+         [
+          "implement",
+          "implementation",
+          "the implementation of the system"
+         ],
+         [
+          "decide",
+          "decision",
+          "the decision to expand"
+         ],
+         [
+          "fail",
+          "failure",
+          "a pump failure"
+         ],
+         [
+          "increase / decrease",
+          "increase / decrease (igual)",
+          "an increase in demand"
+         ]
+        ]
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "(verbal) We reduced costs because we improved maintenance.",
+          "es": "Redujimos costos porque mejoramos la mantención."
+         },
+         {
+          "en": "(nominal) The cost reduction was due to improved maintenance.",
+          "es": "La reducción de costos se debió a una mejor mantención."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Títulos de papers",
+          "en": "Energy use reduction in small sawmills: a case study",
+          "es": "Reducción del consumo energético en aserraderos pequeños: un estudio de caso"
+         },
+         {
+          "case": "Resúmenes ejecutivos",
+          "en": "Implementation of the new system led to a 12% improvement in delivery times.",
+          "es": "La implementación del nuevo sistema llevó a una mejora del 12 % en los plazos de entrega."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "the use of energy reduction (para «reducción del uso de energía»)",
+          "good": "energy use reduction / the reduction of energy use",
+          "why": "El núcleo va al final."
+         },
+         {
+          "bad": "a costs reduction",
+          "good": "a cost reduction",
+          "why": "El sustantivo modificador va en singular."
+         },
+         {
+          "bad": "a ten years plan",
+          "good": "a ten-year plan",
+          "why": "Adjetivo compuesto: guion y singular."
+         },
+         {
+          "bad": "the improvement of the safety",
+          "good": "the improvement in safety",
+          "why": "Improvement/increase/reduction + in."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Traduce: «quality control system»",
+          "a": "<strong>sistema de control de calidad</strong> (núcleo: system)."
+         },
+         {
+          "q": "Nominaliza: «We analysed the samples.»",
+          "a": "<strong>The analysis of the samples…</strong>"
+         },
+         {
+          "q": "Corrige: «a two hours meeting»",
+          "a": "<strong>a two-hour meeting</strong>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -899,6 +1126,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

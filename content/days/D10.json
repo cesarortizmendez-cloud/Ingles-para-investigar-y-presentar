@@ -1,7 +1,7 @@
 {
  "id": "D10",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Preguntar y negar en pasado",
  "day": 10,
@@ -296,6 +296,194 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D10",
+    "idea": "En pasado, preguntas y negativas usan <strong>did / didn't</strong> + verbo en <strong>forma base</strong>. El pasado se marca <strong>una sola vez</strong>, en did; el verbo principal vuelve a su forma de diccionario.",
+    "sections": [
+     {
+      "title": "La tabla completa",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Forma",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "sujeto + verbo en pasado",
+          "We used a survey."
+         ],
+         [
+          "Negativa",
+          "sujeto + <strong>didn't</strong> + verbo base",
+          "We didn't use a survey."
+         ],
+         [
+          "Pregunta sí/no",
+          "<strong>Did</strong> + sujeto + verbo base?",
+          "Did you use a survey?"
+         ],
+         [
+          "Respuesta corta",
+          "Yes, we did. / No, we didn't.",
+          ""
+         ],
+         [
+          "Pregunta Wh-",
+          "Wh- + <strong>did</strong> + sujeto + verbo base?",
+          "Why did you use a survey?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Preguntas útiles sobre un estudio o un proyecto",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Why did you choose this method?",
+          "es": "¿Por qué eligió este método?"
+         },
+         {
+          "en": "How long did the experiment take?",
+          "es": "¿Cuánto duró el experimento?"
+         },
+         {
+          "en": "How many people did you interview?",
+          "es": "¿A cuántas personas entrevistaron?"
+         },
+         {
+          "en": "Did you find any differences?",
+          "es": "¿Encontraron alguna diferencia?"
+         },
+         {
+          "en": "What did you expect?",
+          "es": "¿Qué esperaban?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Excepciones importantes",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Caso",
+         "Regla",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "To be en pasado",
+          "no usa did",
+          "Were you at the meeting? It wasn't easy."
+         ],
+         [
+          "Can en pasado",
+          "could / couldn't, sin did",
+          "We couldn't access the data."
+         ],
+         [
+          "Who / what como sujeto",
+          "sin did",
+          "Who wrote this? What happened?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Responder preguntas tras una presentación",
+          "en": "We didn't measure humidity, but it's a good point.",
+          "es": "No medimos la humedad, pero es un buen punto."
+         },
+         {
+          "case": "Reportar un problema",
+          "en": "The client didn't receive the invoice.",
+          "es": "El cliente no recibió la factura."
+         },
+         {
+          "case": "Revisar el trabajo de un equipo",
+          "en": "Did you check the calibration before the test?",
+          "es": "¿Revisaste la calibración antes de la prueba?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Did you used a survey?",
+          "good": "Did you use a survey?",
+          "why": "Después de did: forma base."
+         },
+         {
+          "bad": "We didn't expected this.",
+          "good": "We didn't expect this.",
+          "why": "Después de didn't: forma base."
+         },
+         {
+          "bad": "Why you chose this method?",
+          "good": "Why did you choose this method?",
+          "why": "Falta did."
+         },
+         {
+          "bad": "Did you were there?",
+          "good": "Were you there?",
+          "why": "To be no usa did."
+         },
+         {
+          "bad": "Who did write the code?",
+          "good": "Who wrote the code?",
+          "why": "Who es el sujeto: sin did."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Pregunta por el dato: «It took <strong>three weeks</strong>.»",
+          "a": "<strong>How long did it take?</strong>"
+         },
+         {
+          "q": "Niega: «They found errors.»",
+          "a": "<strong>They didn't find any errors.</strong>"
+         },
+         {
+          "q": "«¿Qué pasó con el servidor?»",
+          "a": "<strong>What happened to the server?</strong> (sin did)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -955,6 +1143,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

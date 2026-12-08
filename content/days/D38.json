@@ -1,7 +1,7 @@
 {
  "id": "D38",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Responder preguntas: aclarar, ganar tiempo y reconocer límites",
  "day": 38,
@@ -300,6 +300,211 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D38",
+    "idea": "En la ronda de preguntas hay cuatro situaciones: <strong>no entendiste</strong>, <strong>necesitas tiempo</strong>, <strong>no sabes o está fuera de tu estudio</strong>, y <strong>respondes</strong>. Para cada una hay frases fijas. Regla de oro: <strong>nunca inventes un dato</strong>; reconocer un límite es profesional.",
+    "sections": [
+     {
+      "title": "No entendiste",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Frase",
+         "Español"
+        ],
+        "rows": [
+         [
+          "Sorry, could you repeat the question?",
+          "Disculpe, ¿podría repetir la pregunta?"
+         ],
+         [
+          "Could you speak a bit more slowly, please?",
+          "¿Podría hablar un poco más despacio?"
+         ],
+         [
+          "Do you mean…?",
+          "¿Se refiere a…?"
+         ],
+         [
+          "If I understand correctly, you're asking about…",
+          "Si entiendo bien, pregunta por…"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Necesitas tiempo para pensar",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Frase",
+         "Español"
+        ],
+        "rows": [
+         [
+          "That's a good question.",
+          "Es una buena pregunta."
+         ],
+         [
+          "Let me think about that for a moment.",
+          "Déjeme pensarlo un momento."
+         ],
+         [
+          "That's an interesting point.",
+          "Es un punto interesante."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "No sabes o está fuera del estudio",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Frase",
+         "Español"
+        ],
+        "rows": [
+         [
+          "I'm not sure, but I can check and get back to you.",
+          "No estoy seguro, pero puedo revisarlo y responderle."
+         ],
+         [
+          "We didn't measure that in this study.",
+          "No medimos eso en este estudio."
+         ],
+         [
+          "That's beyond the scope of this study.",
+          "Eso está fuera del alcance de este estudio."
+         ],
+         [
+          "That would be an interesting point for future work.",
+          "Sería un punto interesante para trabajo futuro."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Responder",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Frase",
+         "Uso"
+        ],
+        "rows": [
+         [
+          "In our case, …",
+          "limitar la respuesta a tu contexto"
+         ],
+         [
+          "As far as I know, …",
+          "hasta donde sé"
+         ],
+         [
+          "Our data suggest that…",
+          "responder con cautela"
+         ],
+         [
+          "As I mentioned in the results, …",
+          "remitir a lo ya presentado"
+         ],
+         [
+          "Does that answer your question?",
+          "cerrar la respuesta"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "La gramática de las preguntas indirectas",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Cuando repites o reformulas una pregunta dentro de una oración, <strong>el orden vuelve a ser afirmativo</strong> (sujeto + verbo) y desaparece do/did:"
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Why did you choose sawmills? → You're asking why we chose sawmills.",
+          "es": "Me pregunta por qué elegimos aserraderos."
+         },
+         {
+          "en": "Where is the data? → Could you tell me where the data is?",
+          "es": "¿Podría decirme dónde están los datos?"
+         },
+         {
+          "en": "Does it work at night? → I'm not sure whether it works at night.",
+          "es": "No estoy seguro de si funciona de noche."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Can you repeat?",
+          "good": "Could you repeat the question, please?",
+          "why": "Más completo y cortés."
+         },
+         {
+          "bad": "You're asking why did we choose…",
+          "good": "You're asking why we chose…",
+          "why": "Pregunta indirecta: orden afirmativo, sin did."
+         },
+         {
+          "bad": "I don't know. (y silencio)",
+          "good": "I'm not sure, but I can check and get back to you.",
+          "why": "Ofrece una salida profesional."
+         },
+         {
+          "bad": "Is out of the scope.",
+          "good": "That's beyond the scope of this study.",
+          "why": "Falta el sujeto; frase fija."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "No escuchaste bien. ¿Qué dices?",
+          "a": "<strong>Sorry, could you repeat the question?</strong>"
+         },
+         {
+          "q": "Te preguntan algo que no mediste.",
+          "a": "<strong>We didn't measure that in this study, but it's an interesting point for future work.</strong>"
+         },
+         {
+          "q": "Reformula: «How did you select the sample?»",
+          "a": "<strong>You're asking how we selected the sample.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -921,6 +1126,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "id": "D23",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Hablar con cautela: may, might, could",
  "day": 23,
@@ -296,6 +296,215 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D23",
+    "idea": "<strong>May, might y could</strong> + verbo base dicen que algo es <strong>posible, no seguro</strong>. Son esenciales para hablar de resultados con honestidad: «The schedule <strong>may</strong> reduce costs» promete menos que «The schedule reduces costs».",
+    "sections": [
+     {
+      "title": "Forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Modal",
+         "Ejemplo",
+         "Certeza aproximada"
+        ],
+        "rows": [
+         [
+          "<strong>will</strong>",
+          "It will reduce costs.",
+          "segura (muy fuerte)"
+         ],
+         [
+          "<strong>should</strong>",
+          "It should reduce costs.",
+          "esperable, lo normal"
+         ],
+         [
+          "<strong>may</strong>",
+          "It may reduce costs.",
+          "posible (≈ 50 %)"
+         ],
+         [
+          "<strong>could</strong>",
+          "It could reduce costs.",
+          "posible, hipotético"
+         ],
+         [
+          "<strong>might</strong>",
+          "It might reduce costs.",
+          "posible, más incierto"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Los modales nunca llevan -s, ni «to», ni do: «It <strong>may reduce</strong>» (no «It mays reduce», «It may to reduce»)."
+       }
+      ]
+     },
+     {
+      "title": "Negativa y pasado",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Forma",
+         "Significado",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>may not / might not</strong>",
+          "posiblemente no",
+          "The effect may not be significant."
+         ],
+         [
+          "<strong>cannot / can't</strong>",
+          "imposible, seguro que no",
+          "It can't be the sensor; we replaced it."
+         ],
+         [
+          "<strong>may / might / could have + participio</strong>",
+          "posibilidad en el pasado",
+          "The error may have been caused by the heat."
+         ],
+         [
+          "<strong>couldn't have + participio</strong>",
+          "imposible en el pasado",
+          "It couldn't have happened at night."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "<strong>could not</strong> (couldn't) no es la negación de la posibilidad «could»: significa «no pudo / no podría». Para «quizás no» usa <strong>may not / might not</strong>."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Interpretar resultados",
+          "en": "This difference may be due to seasonal effects.",
+          "es": "Esta diferencia puede deberse a efectos estacionales."
+         },
+         {
+          "case": "Explicar una causa del pasado",
+          "en": "The failure might have been caused by corrosion.",
+          "es": "La falla podría haber sido causada por corrosión."
+         },
+         {
+          "case": "Proponer opciones",
+          "en": "We could use a smaller sample.",
+          "es": "Podríamos usar una muestra más pequeña."
+         },
+         {
+          "case": "Advertir un riesgo",
+          "en": "Delays could increase the final cost.",
+          "es": "Los retrasos podrían aumentar el costo final."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Otras formas de expresar posibilidad",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Expresión",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "It is possible that…",
+          "It is possible that the data contain errors."
+         ],
+         [
+          "perhaps / maybe (al inicio)",
+          "Perhaps the sample was too small."
+         ],
+         [
+          "possibly / probably (antes del verbo)",
+          "This is possibly the main reason."
+         ],
+         [
+          "There is a chance that…",
+          "There is a chance that the supplier will be late."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "It may to reduce costs.",
+          "good": "It may reduce costs.",
+          "why": "Después del modal, sin «to»."
+         },
+         {
+          "bad": "It mays work.",
+          "good": "It may work.",
+          "why": "Los modales no llevan -s."
+         },
+         {
+          "bad": "Maybe it reduces costs (en un paper)",
+          "good": "It may reduce costs.",
+          "why": "Más formal y preciso."
+         },
+         {
+          "bad": "It may caused the error.",
+          "good": "It may have caused the error.",
+          "why": "Para el pasado: may have + participio."
+         },
+         {
+          "bad": "Can be that…",
+          "good": "It may be that… / It is possible that…",
+          "why": "Falta el sujeto; «can be» no expresa esta posibilidad."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Suaviza: «The new layout reduces accidents.»",
+          "a": "<strong>The new layout may reduce accidents.</strong>"
+         },
+         {
+          "q": "«El error pudo haberse debido a la humedad.»",
+          "a": "<strong>The error may have been due to humidity.</strong>"
+         },
+         {
+          "q": "¿Qué diferencia hay entre «It can't be true» y «It may not be true»?",
+          "a": "<strong>can't</strong> = imposible (seguro que no); <strong>may not</strong> = quizás no."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -916,6 +1125,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

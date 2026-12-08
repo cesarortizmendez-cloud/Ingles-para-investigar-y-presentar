@@ -1,7 +1,7 @@
 {
  "id": "B09",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Tiempo libre, gustos y el clima",
  "day": 9,
@@ -300,6 +300,234 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B09",
+    "idea": "Los <strong>adverbios de frecuencia</strong> (always, usually, sometimes, never…) van <strong>antes del verbo principal</strong> pero <strong>después de to be</strong>. Para gustos se usa <strong>like / love / hate + verbo-ing</strong>.",
+    "sections": [
+     {
+      "title": "La escala de frecuencia",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Adverbio",
+         "Español",
+         "Frecuencia aproximada"
+        ],
+        "rows": [
+         [
+          "<strong>always</strong>",
+          "siempre",
+          "100 %"
+         ],
+         [
+          "<strong>usually</strong>",
+          "normalmente",
+          "80 %"
+         ],
+         [
+          "<strong>often</strong>",
+          "a menudo",
+          "60 %"
+         ],
+         [
+          "<strong>sometimes</strong>",
+          "a veces",
+          "40 %"
+         ],
+         [
+          "<strong>rarely / seldom</strong>",
+          "rara vez",
+          "10 %"
+         ],
+         [
+          "<strong>never</strong>",
+          "nunca",
+          "0 %"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Dónde va el adverbio",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Caso",
+         "Posición",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "verbo normal",
+          "<strong>antes</strong> del verbo",
+          "I <strong>usually</strong> take the bus."
+         ],
+         [
+          "verbo to be",
+          "<strong>después</strong> de am/is/are",
+          "She is <strong>always</strong> on time."
+         ],
+         [
+          "con auxiliar",
+          "entre auxiliar y verbo",
+          "I don't <strong>often</strong> cook. · Do you <strong>ever</strong> work late?"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Las expresiones largas van <strong>al final</strong>: every day, once a week, twice a month, three times a year."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "I go to the gym three times a week.",
+          "es": "Voy al gimnasio tres veces por semana."
+         }
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "<strong>Never</strong> ya es negativo: «I never drink coffee» (no «I don't never…»)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Gustos: like, love, hate + -ing",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Verbo",
+         "Español",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>love</strong>",
+          "me encanta",
+          "I love reading."
+         ],
+         [
+          "<strong>like / enjoy</strong>",
+          "me gusta / disfruto",
+          "I like cooking. She enjoys swimming."
+         ],
+         [
+          "<strong>don't mind</strong>",
+          "no me molesta",
+          "I don't mind waiting."
+         ],
+         [
+          "<strong>don't like</strong>",
+          "no me gusta",
+          "I don't like driving at night."
+         ],
+         [
+          "<strong>hate</strong>",
+          "odio, detesto",
+          "He hates getting up early."
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Después de estos verbos, la actividad va con <strong>-ing</strong>. Ojo: en inglés la persona que siente el gusto es el <strong>sujeto</strong>: «Me gusta» = <strong>I like</strong>."
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Describir tu semana",
+          "en": "I usually work from home on Fridays.",
+          "es": "Normalmente trabajo desde casa los viernes."
+         },
+         {
+          "case": "Hablar de tiempo libre",
+          "en": "I love hiking, but I never go alone.",
+          "es": "Me encanta hacer senderismo, pero nunca voy solo."
+         },
+         {
+          "case": "Preguntar por hábitos",
+          "en": "How often do you go to the cinema?",
+          "es": "¿Con qué frecuencia vas al cine?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I take always the bus.",
+          "good": "I always take the bus.",
+          "why": "El adverbio va antes del verbo principal."
+         },
+         {
+          "bad": "She always is late.",
+          "good": "She is always late.",
+          "why": "Con to be, después del verbo."
+         },
+         {
+          "bad": "Me like football.",
+          "good": "I like football.",
+          "why": "El sujeto es I."
+         },
+         {
+          "bad": "I like swim.",
+          "good": "I like swimming.",
+          "why": "Después de like/love/hate: -ing."
+         },
+         {
+          "bad": "I don't never eat meat.",
+          "good": "I never eat meat.",
+          "why": "No se usan dos negaciones."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Ordena: «late / is / he / never»",
+          "a": "<strong>He is never late.</strong>"
+         },
+         {
+          "q": "Ordena: «coffee / I / drink / sometimes»",
+          "a": "<strong>I sometimes drink coffee.</strong>"
+         },
+         {
+          "q": "¿Cómo dices «A ella le encanta cocinar»?",
+          "a": "<strong>She loves cooking.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -951,6 +1179,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

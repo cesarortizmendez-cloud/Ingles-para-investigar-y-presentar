@@ -1,7 +1,7 @@
 {
  "id": "D39",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Citar a otros: according to, X found that, X argues",
  "day": 39,
@@ -296,6 +296,196 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D39",
+    "idea": "Para citar a otros autores se usan <strong>verbos de reporte</strong>: <strong>pasado simple</strong> para un resultado concreto de un estudio (Smith et al. <strong>found</strong> that…) y <strong>presente simple</strong> para opiniones o posturas vigentes (Garcia <strong>argues</strong> that…). Después de estos verbos va <strong>that + oración</strong>.",
+    "sections": [
+     {
+      "title": "Qué tiempo verbal usar",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Lo que reportas",
+         "Tiempo",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "un resultado concreto de un estudio",
+          "pasado simple",
+          "Smith et al. (2023) <strong>found</strong> that energy use fell by 10%."
+         ],
+         [
+          "una opinión, teoría o postura vigente",
+          "presente simple",
+          "Garcia (2021) <strong>argues</strong> that small plants are more efficient."
+         ],
+         [
+          "el estado del conocimiento",
+          "present perfect",
+          "Several studies <strong>have shown</strong> that…"
+         ],
+         [
+          "una fuente general",
+          "According to…",
+          "<strong>According to</strong> the International Energy Agency, …"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Verbos de reporte según su fuerza",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Neutros",
+         "Fuertes",
+         "Prudentes",
+         "Críticos"
+        ],
+        "rows": [
+         [
+          "report, state, describe, note",
+          "show, demonstrate, establish",
+          "suggest, propose, indicate",
+          "argue, claim, question"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "<strong>Claim</strong> puede sonar a que dudas de lo que dice el autor; <strong>argue</strong> muestra una postura razonada; <strong>report</strong> y <strong>state</strong> son neutrales."
+       }
+      ]
+     },
+     {
+      "title": "Comparar con tu trabajo",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Relación",
+         "Frase"
+        ],
+        "rows": [
+         [
+          "coincide",
+          "Our results are in line with / consistent with Smith et al. (2023)."
+         ],
+         [
+          "confirma",
+          "This confirms the findings of…"
+         ],
+         [
+          "difiere",
+          "Unlike Garcia (2021), we found… · In contrast to previous studies, …"
+         ],
+         [
+          "amplía",
+          "This study extends the work of… to…"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Detalles de formato",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Caso",
+         "Regla",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "1 autor",
+          "apellido",
+          "Silva (2022)"
+         ],
+         [
+          "2 autores",
+          "ambos con and",
+          "Silva and Rojas (2022)"
+         ],
+         [
+          "3 o más",
+          "et al. (con punto)",
+          "Silva et al. (2022)"
+         ],
+         [
+          "cita entre paréntesis al final",
+          "(autor, año)",
+          "…is common (Silva et al., 2022)."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Smith et al. (2023) found an increase of the energy use.",
+          "good": "Smith et al. (2023) found that energy use increased.",
+          "why": "Found + that + oración (o «an increase in energy use»)."
+         },
+         {
+          "bad": "According to Silva, he says that…",
+          "good": "According to Silva, … / Silva says that…",
+          "why": "No se combinan according to y say."
+         },
+         {
+          "bad": "Garcia (2021) argue that…",
+          "good": "Garcia (2021) argues that…",
+          "why": "Un autor: -s."
+         },
+         {
+          "bad": "Smith et all.",
+          "good": "Smith et al.",
+          "why": "«et al.» con punto y una sola l."
+         },
+         {
+          "bad": "Our results are in line to Smith.",
+          "good": "Our results are in line with Smith.",
+          "why": "In line with."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Reporta un resultado: «Rojas (2020) encontró que el ruido reduce la concentración.»",
+          "a": "<strong>Rojas (2020) found that noise reduced concentration.</strong>"
+         },
+         {
+          "q": "Postura vigente: «López sostiene que la normativa es insuficiente.»",
+          "a": "<strong>López argues that the regulations are insufficient.</strong>"
+         },
+         {
+          "q": "Compara: «A diferencia de Silva (2022), no encontramos diferencias.»",
+          "a": "<strong>Unlike Silva (2022), we found no differences.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -892,6 +1082,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

@@ -1,0 +1,356 @@
+#! Nivel B2 · capítulos D29–D34 y D36–D39
+
+@@ D29
+idea: Las **oraciones relativas** agregan información sobre un sustantivo: **who** (personas), **which / that** (cosas), **where** (lugares), **whose** (posesión, «cuyo»). Las **comas** cambian el significado: sin comas la información **define**; con comas solo **agrega**.
+## Los pronombres relativos
+h: Pronombre | Se refiere a | Ejemplo
+t: **who** | personas | The operators **who** work at night are tired.
+t: **which** | cosas, animales | The tool, **which** is free, is easy to use.
+t: **that** | personas o cosas (solo sin comas) | The tool **that** we built is free.
+t: **where** | lugares | The plant **where** I work is in Talca.
+t: **whose** | posesión (cuyo/a) | The company **whose** data we used is in Lima.
+t: **when** | momentos | 2020 was the year **when** everything changed.
+## Con comas o sin comas
+h: | Especificativa (sin comas) | Explicativa (con comas)
+t: Función | dice **de cuál** hablamos; es esencial | agrega un dato extra; se puede quitar
+t: Ejemplo | Machines **that are old** use more energy. (solo las viejas) | The machines, **which are old**, use more energy. (todas son viejas)
+t: ¿that? | sí | **no**: después de coma nunca va that
+t: ¿se puede omitir el pronombre? | sí, si no es sujeto: The tool (that) we built… | no
+n: La coma cambia el significado: «The students **who passed** got a certificate» (solo los que aprobaron) frente a «The students, **who passed**, got a certificate» (todos aprobaron).
+## Preposición + which / whom
+p: En registro formal la preposición puede ir antes del pronombre:
+e: The method on which this study is based… = El método en el que se basa este estudio…
+e: The people with whom we worked… = Las personas con quienes trabajamos…
+e: (más natural al hablar) The method this study is based on… = El método en el que se basa este estudio…
+## Casos de uso
+u: Definir en un paper = Small sawmills, which process less than 10,000 m³ a year, were selected. = Se seleccionaron aserraderos pequeños, que procesan menos de 10.000 m³ al año.
+u: Especificar = Participants who did not complete the survey were excluded. = Se excluyó a los participantes que no completaron la encuesta.
+u: Presentar a alguien = This is Ana, whose team designed the new layout. = Ella es Ana, cuyo equipo diseñó la nueva distribución.
+## Errores típicos de hispanohablantes
+x: The engineer which designed it. => The engineer who designed it. = Personas: who.
+x: The tool, that is free, is useful. => The tool, which is free, is useful. = Después de coma: which, no that.
+x: The city where I live in. => The city where I live. / The city I live in. = Where ya incluye «in».
+x: The company that its data we used. => The company whose data we used. = Posesión: whose.
+x: The people who they work here. => The people who work here. = No se repite el sujeto.
+## Compruébalo tú
+q: Une: «I met an engineer. She works on solar panels.» => **I met an engineer who works on solar panels.**
+q: Une con información extra: «Lima has a large port. It is the capital of Peru.» => **Lima, which is the capital of Peru, has a large port.**
+q: «El laboratorio donde hicimos las pruebas.» => **The lab where we did the tests.**
+
+@@ D30
+idea: Los conectores de **contraste** se eligen según **qué viene después**: una oración nueva (**However,**), una oración dentro de la misma (**although, whereas**) o solo un sustantivo (**despite, unlike**). Cada grupo tiene su propia puntuación.
+## Tres grupos, tres estructuras
+h: Grupo | Conectores | Estructura | Ejemplo
+t: Entre dos oraciones | However, Nevertheless, In contrast, On the other hand, | Oración. **However,** oración. | The sample was small. **However,** the results were clear.
+t: Dentro de una oración | although, even though, while, whereas | **Although** + oración, oración. | **Although** the sample was small, the results were clear.
+t: Con sustantivo o -ing | despite, in spite of, unlike | **Despite** + sustantivo, oración. | **Despite** the small sample, the results were clear.
+t: Simple y neutro | but | oración, **but** oración. | The sample was small, but the results were clear.
+## La puntuación
+h: Conector | Puntuación correcta
+t: However | Punto (o punto y coma) antes, coma después: …small. However, the… / …small; however, the…
+t: although / whereas | Coma entre las dos partes si el conector va al inicio: Although X, Y. · Y, whereas X.
+t: despite | Coma después del grupo si va al inicio: Despite X, Y.
+t: but | Coma antes si une dos oraciones largas: X, but Y.
+n: Error grave: unir dos oraciones con una coma y «however»: «The sample was small, however the results were clear» es incorrecto en inglés formal.
+## Significados finos
+h: Conector | Matiz
+t: however | contraste general (el más usado)
+t: nevertheless / nonetheless | «aun así», a pesar de lo anterior
+t: in contrast / whereas | comparación de dos cosas distintas: Line A…, whereas Line B…
+t: on the other hand | otra cara del mismo asunto (suele seguir a «on the one hand»)
+t: unlike | a diferencia de (+ sustantivo): Unlike previous studies, we…
+## Errores típicos de hispanohablantes
+x: Despite the sample was small, … => Although the sample was small, … / Despite the small sample, … = Despite va con sustantivo, no con oración.
+x: Despite of the cost, … => Despite the cost, … / In spite of the cost, … = «Despite of» no existe.
+x: The test failed, however we continued. => The test failed. However, we continued. = However une oraciones separadas.
+x: Although it was expensive, but we bought it. => Although it was expensive, we bought it. = No se usan although y but juntos.
+x: In the other hand => On the other hand = Expresión fija con on.
+## Compruébalo tú
+q: Une con although: «The cost was high. The client accepted.» => **Although the cost was high, the client accepted.**
+q: Reescribe con despite: «Although it rained, the test continued.» => **Despite the rain, the test continued.**
+q: Corrige la puntuación: «Prices rose, however demand stayed stable.» => **Prices rose. However, demand stayed stable.**
+
+@@ D31
+idea: La **causa** se expresa con **because / since** + oración, o **because of / due to** + sustantivo. La **consecuencia**, con **therefore / as a result / thus** entre oraciones, o con verbos como **lead to, result in, cause**.
+## Causa: ¿oración o sustantivo?
+h: Lo que sigue | Conector | Ejemplo
+t: oración (sujeto + verbo) | **because, since, as** | Production stopped **because** the power failed.
+t: sustantivo | **because of, due to, owing to** | Production stopped **due to** a power failure.
+t: inicio formal | **Given that** + oración | **Given that** the sample was small, …
+n: «Due to» es más formal y va bien después de be: «The delay **was due to** the weather».
+## Consecuencia
+h: Conector | Estructura | Ejemplo
+t: **so** | oración, so oración (informal) | The server was down, so we waited.
+t: **therefore / thus** | Oración. Therefore, oración. | The sample was small. Therefore, the results are preliminary.
+t: **as a result / consequently** | Oración. As a result, oración. | The pump failed. As a result, the line stopped.
+t: **so that** | finalidad (para que) | We changed the schedule so that workers could rest.
+## Verbos de causa y efecto
+h: Dirección | Verbo | Ejemplo
+t: causa → efecto | **lead to, result in, cause, bring about** | Poor drainage **leads to** corrosion.
+t: efecto ← causa | **be due to, result from, be caused by** | Corrosion **results from** poor drainage.
+t: influencia | **affect** (verbo) · **effect** (sustantivo) | Heat **affects** drying time. Heat has an **effect** on drying time.
+## Casos de uso
+u: Explicar un problema = Output fell due to a shortage of raw materials. = La producción cayó por falta de materias primas.
+u: Justificar una decisión = Since the old model was expensive, we chose a new supplier. = Como el modelo antiguo era caro, elegimos un proveedor nuevo.
+u: Conclusión de un informe = Energy use was 15% lower. Therefore, we recommend adopting the schedule. = El consumo fue 15 % menor. Por lo tanto, recomendamos adoptar el horario.
+## Errores típicos de hispanohablantes
+x: Because of the power failed, … => Because the power failed, … / Because of the power failure, … = Because of va con sustantivo.
+x: Due to it was late, … => Because it was late, … = Due to no va con oración.
+x: It results of the heat. => It results from the heat. = Result from (causa) / result in (efecto).
+x: The heat effects the process. => The heat affects the process. = Verbo: affect.
+x: Therefore we stopped. (sin coma en texto formal) => Therefore, we stopped. = Coma después de therefore al inicio.
+## Compruébalo tú
+q: «La reunión se canceló debido a la lluvia.» => **The meeting was cancelled due to the rain.** (o because of)
+q: ¿result in o result from? «Overloading ___ failures.» => **results in** (causa → efecto).
+q: Une: «The data were incomplete. We repeated the survey.» => **The data were incomplete. Therefore, we repeated the survey.**
+
+@@ D32
+idea: El **condicional cero** (**If + presente, presente**) describe hechos que **siempre** se cumplen. El **primer condicional** (**If + presente, will + verbo**) describe un resultado **probable en el futuro**. Después de **if** nunca va will.
+## Las dos estructuras
+h: Tipo | If… (condición) | Resultado | Uso
+t: Cero | If + presente simple | presente simple | regla, hecho general, ley física
+t: Primero | If + presente simple | will / can / may + verbo | situación real y posible en el futuro
+e: If the temperature falls, energy use rises. = Si la temperatura baja, el consumo de energía sube. (siempre)
+e: If other sawmills adopt the schedule, they will save energy. = Si otros aserraderos adoptan el horario, ahorrarán energía. (probable)
+## Variantes útiles
+h: Forma | Significado | Ejemplo
+t: **unless** = if… not | a menos que | Unless we fix it, the line will stop.
+t: **as long as / provided that** | siempre que, con tal de que | It will work as long as the pressure stays below 5 bar.
+t: **when** (en vez de if) | cuando, es seguro que pasará | When the test finishes, I'll send you the data.
+t: imperativo en el resultado | instrucción | If the alarm sounds, leave the building.
+t: may / might / could en el resultado | menos seguro | If we reduce the speed, defects may fall.
+## Orden y coma
+p: Las dos partes pueden ir en cualquier orden. Si **if va primero**, se pone **coma**; si va segundo, no.
+e: If it rains, we will postpone the test. = Si llueve, posponemos la prueba.
+e: We will postpone the test if it rains. = Posponemos la prueba si llueve.
+## Casos de uso
+u: Normas y procedimientos = If the pressure exceeds 6 bar, the valve opens automatically. = Si la presión supera 6 bar, la válvula se abre sola.
+u: Recomendaciones en un informe = If the company invests in insulation, it will reduce heating costs. = Si la empresa invierte en aislación, reducirá los costos de calefacción.
+u: Negociar = If you confirm the order today, we can deliver on Monday. = Si confirma el pedido hoy, podemos entregar el lunes.
+## Errores típicos de hispanohablantes
+x: If it will rain, we will cancel. => If it rains, we will cancel. = Después de if: presente.
+x: If you will send it, I will check it. => If you send it, I will check it. = Igual: presente después de if.
+x: Unless you don't call, I'll wait. => Unless you call, I'll wait. = Unless ya es negativo.
+x: If the temperature falls energy use rises. => If the temperature falls, energy use rises. = Coma tras la parte con if.
+## Compruébalo tú
+q: «Si mezclas agua y aceite, no se combinan.» => **If you mix water and oil, they don't combine.**
+q: «Si terminamos a tiempo, enviaremos el informe el viernes.» => **If we finish on time, we will send the report on Friday.**
+q: Con unless: «Si no lo reparamos, fallará.» => **Unless we repair it, it will fail.**
+
+@@ D33
+idea: El **segundo condicional** (**If + pasado simple, would + verbo**) habla de situaciones **hipotéticas o poco probables ahora**: «If we **had** more funding, we **would hire** a technician» (no lo tenemos). El pasado aquí no indica tiempo pasado, sino **irrealidad**.
+## Cómo se forma
+h: If… (condición irreal) | Resultado
+t: If + pasado simple | would / could / might + verbo base
+t: If we had more time, | we would test more samples.
+t: If I were the manager, | I would change the schedule.
+t: If it didn't rain so much, | the project could finish earlier.
+n: Con to be se recomienda **were** para todas las personas: If I **were**, if it **were** (en conversación se oye «if I was», pero en escritura formal usa were).
+## Primero frente a segundo condicional
+h: Primer condicional | Segundo condicional
+t: Real, posible: If we **get** the grant, we **will hire** a technician. | Hipotético: If we **got** the grant, we **would hire** a technician. (lo vemos poco probable)
+t: If it **is** cheaper, we'**ll buy** it. | If it **were** cheaper, we'**d buy** it. (pero no lo es)
+## Usos profesionales y académicos
+u: Limitaciones de un estudio = If the sample were larger, the results would be more reliable. = Si la muestra fuera mayor, los resultados serían más confiables.
+u: Consejo cortés = If I were you, I would check the calibration first. = Yo que tú, revisaría primero la calibración.
+u: Escenario hipotético = What would happen if the price doubled? = ¿Qué pasaría si el precio se duplicara?
+u: Rechazar con suavidad = I would help you if I had more time. = Te ayudaría si tuviera más tiempo.
+## Would para la cortesía
+p: Would también suaviza peticiones y opiniones, sin «if»:
+e: I would suggest a different approach. = Sugeriría otro enfoque.
+e: It would be useful to include a control group. = Sería útil incluir un grupo de control.
+e: Would it be possible to extend the deadline? = ¿Sería posible extender el plazo?
+## Errores típicos de hispanohablantes
+x: If I would have more time, I would help. => If I had more time, I would help. = Después de if: pasado, no would.
+x: If I was you… (en un texto formal) => If I were you… = Forma recomendada: were.
+x: If we had more data, we will know. => If we had more data, we would know. = Segundo condicional: would.
+x: I would to help you. => I would help you. = Después de would, sin «to».
+## Compruébalo tú
+q: «Si tuviéramos más presupuesto, compraríamos un sensor nuevo.» => **If we had a bigger budget, we would buy a new sensor.**
+q: Da un consejo: «Yo que tú, hablaría con el proveedor.» => **If I were you, I would talk to the supplier.**
+q: ¿Primero o segundo? Es muy probable que llegue el pedido mañana. => **Primero**: If the order arrives tomorrow, we will start.
+
+@@ D34
+idea: En inglés el **sustantivo principal va al final** de un grupo nominal y lo que va antes lo describe: **energy use** = uso de energía. Los textos técnicos encadenan sustantivos y usan **nominalización** (reduce → reduction) para sonar precisos y formales.
+## Cómo leer un grupo nominal
+p: Lee **de derecha a izquierda**: la última palabra es «de qué se habla»; las anteriores la describen.
+h: Inglés | Núcleo (al final) | Español
+t: energy use | use | uso de energía
+t: energy use reduction | reduction | reducción del uso de energía
+t: energy use reduction strategy | strategy | estrategia de reducción del uso de energía
+t: night-shift workers | workers | trabajadores del turno de noche
+t: water treatment plant design | design | diseño de plantas de tratamiento de agua
+n: Si te pierdes en un grupo largo, busca el **último sustantivo**: ese es el tema.
+## Reglas de los grupos nominales
+h: Regla | Ejemplo correcto | Incorrecto
+t: Los sustantivos que modifican van en singular | a cost reduction, a ten-year plan | costs reduction, ten-years plan
+t: Los adjetivos compuestos llevan guion | a low-cost solution, a two-hour test | a low cost solution (menos claro)
+t: Más de 3–4 sustantivos seguidos es difícil de leer | the strategy for reducing energy use in plants | the plant energy use reduction strategy
+## Nominalización: de verbo a sustantivo
+h: Verbo | Sustantivo | Ejemplo
+t: reduce | reduction | a reduction in costs
+t: improve | improvement | an improvement in safety
+t: measure | measurement | measurements of temperature
+t: analyse | analysis | an analysis of the data
+t: implement | implementation | the implementation of the system
+t: decide | decision | the decision to expand
+t: fail | failure | a pump failure
+t: increase / decrease | increase / decrease (igual) | an increase in demand
+e: (verbal) We reduced costs because we improved maintenance. = Redujimos costos porque mejoramos la mantención.
+e: (nominal) The cost reduction was due to improved maintenance. = La reducción de costos se debió a una mejor mantención.
+## Casos de uso
+u: Títulos de papers = Energy use reduction in small sawmills: a case study = Reducción del consumo energético en aserraderos pequeños: un estudio de caso
+u: Resúmenes ejecutivos = Implementation of the new system led to a 12% improvement in delivery times. = La implementación del nuevo sistema llevó a una mejora del 12 % en los plazos de entrega.
+## Errores típicos de hispanohablantes
+x: the use of energy reduction (para «reducción del uso de energía») => energy use reduction / the reduction of energy use = El núcleo va al final.
+x: a costs reduction => a cost reduction = El sustantivo modificador va en singular.
+x: a ten years plan => a ten-year plan = Adjetivo compuesto: guion y singular.
+x: the improvement of the safety => the improvement in safety = Improvement/increase/reduction + in.
+## Compruébalo tú
+q: Traduce: «quality control system» => **sistema de control de calidad** (núcleo: system).
+q: Nominaliza: «We analysed the samples.» => **The analysis of the samples…**
+q: Corrige: «a two hours meeting» => **a two-hour meeting**.
+
+@@ D36
+idea: En una presentación oral el público no puede «volver atrás». Por eso se usan **frases de señalización** que anuncian, ordenan y conectan: abrir, mostrar la estructura, pasar de una parte a otra, señalar diapositivas y cerrar.
+## Las cinco funciones
+h: Función | Frases
+t: **Abrir** | Good morning, everyone. My name is… · Today I'm going to talk about… · The aim of this talk is to…
+t: **Mostrar la estructura** | My talk has three parts. · First, I'll… Then I'll… Finally, I'll…
+t: **Pasar a otra parte** | Now let's move on to… · Let me turn to… · This brings me to… · So much for…, now…
+t: **Señalar** | As you can see on this slide, … · Let's look at Figure 2. · Here you can see…
+t: **Cerrar** | To sum up, … · The key message is… · Thank you for your attention. · I'm happy to take questions.
+## La gramática detrás de las frases
+h: Estructura | Uso | Ejemplo
+t: **I'm going to** + verbo | anunciar lo que harás | I'm going to present our results.
+t: **I'll** + verbo | anunciar pasos | First, I'll explain the method.
+t: **Let me** + verbo | transición amable | Let me show you the data. Let me explain why.
+t: **Let's** + verbo | incluir al público | Let's look at the next slide.
+t: imperativo suave | dirigir la atención | Notice the peak in July.
+## Enumerar y ordenar
+h: Para… | Palabras
+t: secuencia | first (of all), second, then, next, after that, finally
+t: agregar | in addition, also, moreover
+t: ejemplificar | for example, for instance, such as
+t: reformular | in other words, that is to say
+t: destacar | the most important point is…, I'd like to stress that…
+## Casos de uso
+u: Inicio completo = Good morning. I'm Ana Torres from the University of Talca. Today I'm going to talk about energy use in sawmills. = Buenos días. Soy Ana Torres, de la U. de Talca. Hoy voy a hablar del consumo de energía en aserraderos.
+u: Transición = That's all for the method. Now let's move on to the results. = Eso es todo sobre el método. Ahora pasemos a los resultados.
+u: Cierre = To sum up, the new schedule saved 15% of energy. Thank you. I'm happy to take questions. = En resumen, el nuevo horario ahorró un 15 % de energía. Gracias. Con gusto respondo preguntas.
+## Errores típicos de hispanohablantes
+x: I'm going to talk you about… => I'm going to talk to you about… / I'm going to talk about… = Talk to someone about something.
+x: In this slide we can see… => On this slide you can see… = Con slide: on.
+x: Let me to explain. => Let me explain. = Después de let me, sin «to».
+x: Thank you for your attention, any question? => Thank you for your attention. Are there any questions? = Pregunta completa y en plural.
+## Compruébalo tú
+q: Anuncia la estructura en tres partes. => **My talk has three parts. First, I'll…, then I'll… and finally I'll…**
+q: Pasa a las conclusiones. => **This brings me to my conclusions.** / **Let me turn to my conclusions.**
+q: Señala un gráfico. => **As you can see on this slide, …** / **Let's look at Figure 2.**
+
+@@ D37
+idea: Para explicar un gráfico en voz alta sigue **cuatro pasos**: **qué es**, **cómo leerlo**, **lo importante** y **qué significa**. Describe el gráfico en **presente simple** (shows, represents), aunque los datos sean del pasado.
+## Los cuatro pasos
+h: Paso | Frases | Ejemplo
+t: 1. Qué es | This (line graph / bar chart / table) shows… | This line graph shows monthly energy use in three sawmills.
+t: 2. Cómo leerlo | The horizontal axis shows… The vertical axis shows… Each line represents… | The horizontal axis shows the months, and the vertical axis shows kilowatt hours.
+t: 3. Lo importante | As you can see, … · The most striking result is… · Notice that… | As you can see, energy use rises sharply in May and peaks in July.
+t: 4. Qué significa | In other words, … · This suggests that… · This means that… | This suggests that drying is the main energy cost.
+## Vocabulario de gráficos
+h: Inglés | Español
+t: line graph · bar chart · pie chart · table · scatter plot | gráfico de líneas · de barras · circular · tabla · de dispersión
+t: horizontal axis (x-axis) · vertical axis (y-axis) | eje horizontal · eje vertical
+t: legend · label · scale | leyenda · etiqueta · escala
+t: trend · peak · drop · plateau | tendencia · máximo · caída · meseta
+t: each bar / line represents… | cada barra / línea representa…
+## Tiempos verbales al describir
+h: Qué describes | Tiempo | Ejemplo
+t: el gráfico en sí | presente simple | The chart **shows**… Each bar **represents**…
+t: los datos (también es válido) | pasado simple, si son hechos terminados | Energy use **rose** in May.
+t: tu interpretación | presente + cautela | This **suggests** that…
+n: Elige un tiempo para los datos y mantenlo en toda la explicación.
+## Errores típicos de hispanohablantes
+x: In this graphic we can see… => This graph shows… / In this graph you can see… = «Graphic» es diseño gráfico; un gráfico de datos es graph o chart.
+x: The axis horizontal shows… => The horizontal axis shows… = Adjetivo antes del sustantivo.
+x: The energy use rises in May sharply. => Energy use rises sharply in May. = El adverbio va junto al verbo.
+x: In the X axis… => On the x-axis… = Con ejes se usa on.
+## Compruébalo tú
+q: Presenta un gráfico de barras de ventas por región. => **This bar chart shows sales by region.**
+q: Explica los ejes (meses y toneladas). => **The horizontal axis shows the months, and the vertical axis shows tons.**
+q: Da el significado con cautela. => **This suggests that demand is seasonal.**
+
+@@ D38
+idea: En la ronda de preguntas hay cuatro situaciones: **no entendiste**, **necesitas tiempo**, **no sabes o está fuera de tu estudio**, y **respondes**. Para cada una hay frases fijas. Regla de oro: **nunca inventes un dato**; reconocer un límite es profesional.
+## No entendiste
+h: Frase | Español
+t: Sorry, could you repeat the question? | Disculpe, ¿podría repetir la pregunta?
+t: Could you speak a bit more slowly, please? | ¿Podría hablar un poco más despacio?
+t: Do you mean…? | ¿Se refiere a…?
+t: If I understand correctly, you're asking about… | Si entiendo bien, pregunta por…
+## Necesitas tiempo para pensar
+h: Frase | Español
+t: That's a good question. | Es una buena pregunta.
+t: Let me think about that for a moment. | Déjeme pensarlo un momento.
+t: That's an interesting point. | Es un punto interesante.
+## No sabes o está fuera del estudio
+h: Frase | Español
+t: I'm not sure, but I can check and get back to you. | No estoy seguro, pero puedo revisarlo y responderle.
+t: We didn't measure that in this study. | No medimos eso en este estudio.
+t: That's beyond the scope of this study. | Eso está fuera del alcance de este estudio.
+t: That would be an interesting point for future work. | Sería un punto interesante para trabajo futuro.
+## Responder
+h: Frase | Uso
+t: In our case, … | limitar la respuesta a tu contexto
+t: As far as I know, … | hasta donde sé
+t: Our data suggest that… | responder con cautela
+t: As I mentioned in the results, … | remitir a lo ya presentado
+t: Does that answer your question? | cerrar la respuesta
+## La gramática de las preguntas indirectas
+p: Cuando repites o reformulas una pregunta dentro de una oración, **el orden vuelve a ser afirmativo** (sujeto + verbo) y desaparece do/did:
+e: Why did you choose sawmills? → You're asking why we chose sawmills. = Me pregunta por qué elegimos aserraderos.
+e: Where is the data? → Could you tell me where the data is? = ¿Podría decirme dónde están los datos?
+e: Does it work at night? → I'm not sure whether it works at night. = No estoy seguro de si funciona de noche.
+## Errores típicos de hispanohablantes
+x: Can you repeat? => Could you repeat the question, please? = Más completo y cortés.
+x: You're asking why did we choose… => You're asking why we chose… = Pregunta indirecta: orden afirmativo, sin did.
+x: I don't know. (y silencio) => I'm not sure, but I can check and get back to you. = Ofrece una salida profesional.
+x: Is out of the scope. => That's beyond the scope of this study. = Falta el sujeto; frase fija.
+## Compruébalo tú
+q: No escuchaste bien. ¿Qué dices? => **Sorry, could you repeat the question?**
+q: Te preguntan algo que no mediste. => **We didn't measure that in this study, but it's an interesting point for future work.**
+q: Reformula: «How did you select the sample?» => **You're asking how we selected the sample.**
+
+@@ D39
+idea: Para citar a otros autores se usan **verbos de reporte**: **pasado simple** para un resultado concreto de un estudio (Smith et al. **found** that…) y **presente simple** para opiniones o posturas vigentes (Garcia **argues** that…). Después de estos verbos va **that + oración**.
+## Qué tiempo verbal usar
+h: Lo que reportas | Tiempo | Ejemplo
+t: un resultado concreto de un estudio | pasado simple | Smith et al. (2023) **found** that energy use fell by 10%.
+t: una opinión, teoría o postura vigente | presente simple | Garcia (2021) **argues** that small plants are more efficient.
+t: el estado del conocimiento | present perfect | Several studies **have shown** that…
+t: una fuente general | According to… | **According to** the International Energy Agency, …
+## Verbos de reporte según su fuerza
+h: Neutros | Fuertes | Prudentes | Críticos
+t: report, state, describe, note | show, demonstrate, establish | suggest, propose, indicate | argue, claim, question
+p: **Claim** puede sonar a que dudas de lo que dice el autor; **argue** muestra una postura razonada; **report** y **state** son neutrales.
+## Comparar con tu trabajo
+h: Relación | Frase
+t: coincide | Our results are in line with / consistent with Smith et al. (2023).
+t: confirma | This confirms the findings of…
+t: difiere | Unlike Garcia (2021), we found… · In contrast to previous studies, …
+t: amplía | This study extends the work of… to…
+## Detalles de formato
+h: Caso | Regla | Ejemplo
+t: 1 autor | apellido | Silva (2022)
+t: 2 autores | ambos con and | Silva and Rojas (2022)
+t: 3 o más | et al. (con punto) | Silva et al. (2022)
+t: cita entre paréntesis al final | (autor, año) | …is common (Silva et al., 2022).
+## Errores típicos de hispanohablantes
+x: Smith et al. (2023) found an increase of the energy use. => Smith et al. (2023) found that energy use increased. = Found + that + oración (o «an increase in energy use»).
+x: According to Silva, he says that… => According to Silva, … / Silva says that… = No se combinan according to y say.
+x: Garcia (2021) argue that… => Garcia (2021) argues that… = Un autor: -s.
+x: Smith et all. => Smith et al. = «et al.» con punto y una sola l.
+x: Our results are in line to Smith. => Our results are in line with Smith. = In line with.
+## Compruébalo tú
+q: Reporta un resultado: «Rojas (2020) encontró que el ruido reduce la concentración.» => **Rojas (2020) found that noise reduced concentration.**
+q: Postura vigente: «López sostiene que la normativa es insuficiente.» => **López argues that the regulations are insufficient.**
+q: Compara: «A diferencia de Silva (2022), no encontramos diferencias.» => **Unlike Silva (2022), we found no differences.**

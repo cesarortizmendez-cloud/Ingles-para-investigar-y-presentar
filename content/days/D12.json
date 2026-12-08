@@ -1,7 +1,7 @@
 {
  "id": "D12",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Experiencia y resultados: present perfect",
  "day": 12,
@@ -296,6 +296,190 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D12",
+    "idea": "El <strong>present perfect</strong> (<strong>have/has + participio</strong>) conecta el pasado con el presente: experiencias, resultados <strong>hasta ahora</strong> y cambios recientes. No se usa con una fecha terminada (yesterday, in 2020).",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "I / you / we / they",
+         "he / she / it"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "have ('ve) worked",
+          "has ('s) worked"
+         ],
+         [
+          "Negativa",
+          "haven't worked",
+          "hasn't worked"
+         ],
+         [
+          "Pregunta",
+          "Have you worked…?",
+          "Has she worked…?"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "El <strong>participio</strong> de los regulares es igual al pasado (worked, collected). Los irregulares tienen tercera forma: be–was–<strong>been</strong>, do–did–<strong>done</strong>, write–wrote–<strong>written</strong>, find–found–<strong>found</strong>, see–saw–<strong>seen</strong>, take–took–<strong>taken</strong>, go–went–<strong>gone</strong>."
+       }
+      ]
+     },
+     {
+      "title": "Cuándo se usa",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Experiencia (sin decir cuándo)",
+          "en": "I have worked in logistics and in mining.",
+          "es": "He trabajado en logística y en minería."
+         },
+         {
+          "case": "Resultados hasta ahora",
+          "en": "So far we have collected 300 samples.",
+          "es": "Hasta ahora hemos recogido 300 muestras."
+         },
+         {
+          "case": "Cambio con efecto en el presente",
+          "en": "The company has reduced its emissions.",
+          "es": "La empresa ha reducido sus emisiones."
+         },
+         {
+          "case": "Algo reciente",
+          "en": "I've just sent you the file.",
+          "es": "Acabo de enviarte el archivo."
+         },
+         {
+          "case": "Algo que sigue (con for/since)",
+          "en": "We have used this method for five years.",
+          "es": "Usamos este método hace cinco años (y seguimos)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Palabras que lo acompañan",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Palabra",
+         "Significado",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>ever</strong>",
+          "alguna vez (preguntas)",
+          "Have you ever used SAP?"
+         ],
+         [
+          "<strong>never</strong>",
+          "nunca",
+          "I have never been to Japan."
+         ],
+         [
+          "<strong>already</strong>",
+          "ya",
+          "We have already finished the tests."
+         ],
+         [
+          "<strong>yet</strong>",
+          "todavía (negativa) / ya (pregunta), al final",
+          "We haven't received it yet. Have you finished yet?"
+         ],
+         [
+          "<strong>just</strong>",
+          "recién, acabar de",
+          "She has just arrived."
+         ],
+         [
+          "<strong>so far / to date</strong>",
+          "hasta ahora",
+          "To date, no studies have examined this."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "En los papers, el present perfect es típico en la introducción: «Several studies <strong>have shown</strong> that…»"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I have worked there in 2018.",
+          "good": "I worked there in 2018.",
+          "why": "Con fecha terminada: pasado simple."
+         },
+         {
+          "bad": "She have finished.",
+          "good": "She has finished.",
+          "why": "He/she/it → has."
+         },
+         {
+          "bad": "Have you ever went to Brazil?",
+          "good": "Have you ever been to Brazil?",
+          "why": "Participio de go en este sentido: been."
+         },
+         {
+          "bad": "We have wrote the paper.",
+          "good": "We have written the paper.",
+          "why": "Participio de write: written."
+         },
+         {
+          "bad": "I already have finished.",
+          "good": "I have already finished.",
+          "why": "Already va entre have y el participio."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Nunca he usado este software.»",
+          "a": "<strong>I have never used this software.</strong>"
+         },
+         {
+          "q": "«¿Ya enviaste el informe?»",
+          "a": "<strong>Have you sent the report yet?</strong>"
+         },
+         {
+          "q": "¿Por qué no «I have visited Lima last year»?",
+          "a": "Porque <strong>last year</strong> es un momento terminado: <strong>I visited Lima last year.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -930,6 +1114,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

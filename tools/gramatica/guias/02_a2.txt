@@ -1,0 +1,301 @@
+#! Nivel A2 · capítulos B11–B19
+
+@@ B11
+idea: **There is** (singular) y **there are** (plural) significan «hay». Para ubicar cosas se usan preposiciones de lugar (in, on, at, next to…), y para dar instrucciones se usa el **imperativo**: el verbo solo, sin sujeto (**Turn left**).
+## There is / there are
+h: | Singular o incontable | Plural
+t: Afirmativa | **There is** (There's) a bank. | **There are** two banks.
+t: Negativa | **There isn't** a bank. | **There aren't** any banks.
+t: Pregunta | **Is there** a bank near here? | **Are there** any banks?
+t: Respuesta corta | Yes, there is. / No, there isn't. | Yes, there are. / No, there aren't.
+p: «Hay» no se traduce con have. **Have** es «tener» y necesita un dueño: «**I have** a car» / «**There is** a car in the street».
+n: Con incontables va el singular: There **is** some water. There **isn't** any information.
+## Preposiciones de lugar
+h: Preposición | Español | Ejemplo
+t: **in** | dentro de, en (ciudad, país, edificio) | in the box, in Santiago, in the lab
+t: **on** | sobre una superficie; en una calle | on the table, on the wall, on Main Street
+t: **at** | en un punto o lugar concreto; dirección exacta | at the bus stop, at the station, at 25 Main Street
+t: **next to** | al lado de | next to the bank
+t: **between** | entre (dos cosas) | between the bank and the café
+t: **opposite / across from** | frente a | opposite the park
+t: **near** | cerca de | near the station
+t: **behind / in front of** | detrás de / delante de | behind the hotel
+## Instrucciones con el imperativo
+p: Para dar indicaciones se usa el verbo en forma base, sin sujeto. Para negar: **Don't** + verbo. Suena amable si agregas please o empiezas con «Just…».
+e: Go straight on for two blocks. = Siga derecho dos cuadras.
+e: Turn left at the traffic lights. = Doble a la izquierda en el semáforo.
+e: Take the second street on the right. = Tome la segunda calle a la derecha.
+e: Don't cross here. = No cruce aquí.
+e: It's on your left, next to the pharmacy. = Está a su izquierda, al lado de la farmacia.
+## Casos de uso
+u: Preguntar en la calle = Excuse me, is there a pharmacy near here? = Disculpe, ¿hay una farmacia por aquí?
+u: Describir un lugar = There are three labs and there's a small library on the second floor. = Hay tres laboratorios y una pequeña biblioteca en el segundo piso.
+u: Guiar a un visitante = Go out of the building and turn right. The café is opposite the bank. = Salga del edificio y doble a la derecha. El café está frente al banco.
+## Errores típicos de hispanohablantes
+x: Have a bank near here? => Is there a bank near here? = «Hay» es there is / there are, no have.
+x: There is two rooms. => There are two rooms. = Con plural: there are.
+x: in the table => on the table = Sobre una superficie: on.
+x: You turn left. => Turn left. = Las instrucciones van en imperativo, sin sujeto.
+x: Not cross here. => Don't cross here. = El imperativo negativo usa don't.
+## Compruébalo tú
+q: «¿Hay un cajero automático en el hotel?» => **Is there an ATM in the hotel?**
+q: Completa: «The keys are ___ the table» / «I live ___ Valdivia» => **on** the table · **in** Valdivia.
+q: «No hay buses los domingos.» => **There aren't any buses on Sundays.**
+
+@@ B12
+idea: **How much** pregunta cantidad de algo incontable (y precios); **how many**, cantidad de cosas contables. **Can** expresa capacidad, posibilidad y permiso, y nunca cambia: I can, she can.
+## How much y how many
+h: Pregunta | Se usa con | Ejemplo
+t: **How many** + plural | contables | How many people are there? How many bags do you have?
+t: **How much** + singular | incontables | How much water do we need? How much time do you have?
+t: **How much is / are…?** | precios | How much is this shirt? How much are the tickets?
+p: En respuestas: **a lot / many** (contables) y **a lot / much** (incontables); en negativas: not many, not much.
+e: How much does it cost? It costs twenty dollars. = ¿Cuánto cuesta? Cuesta veinte dólares.
+## Can: forma
+h: | Forma | Ejemplo
+t: Afirmativa | sujeto + **can** + verbo | She can speak French.
+t: Negativa | **can't** (cannot) + verbo | I can't swim.
+t: Pregunta | **Can** + sujeto + verbo? | Can you help me?
+t: Respuesta corta | Yes, I can. / No, I can't. |
+n: Can **no** lleva -s, ni «to» después, ni do en preguntas: She can **drive** (no «she cans to drive»).
+## Can: tres usos
+u: Capacidad (saber / poder hacer) = I can read English, but I can't speak it well. = Sé leer inglés, pero no lo hablo bien.
+u: Posibilidad = You can pay by card here. = Aquí se puede pagar con tarjeta.
+u: Pedir permiso = Can I try it on? = ¿Me lo puedo probar?
+u: Pedir un favor = Can you repeat that, please? = ¿Puede repetir eso, por favor?
+n: «Saber» + actividad se dice con can: «¿Sabes nadar?» → **Can you swim?** (no «Do you know swim?»).
+## Casos de uso en una tienda
+e: How much are these shoes? = ¿Cuánto cuestan estos zapatos?
+e: Can I pay in cash? = ¿Puedo pagar en efectivo?
+e: Can I have a receipt, please? = ¿Me da una boleta, por favor?
+e: I'll take it. = Me lo llevo.
+## Errores típicos de hispanohablantes
+x: How many money do you have? => How much money do you have? = Money es incontable.
+x: How much people? => How many people? = People es plural contable.
+x: She cans swim. => She can swim. = Can nunca lleva -s.
+x: I can to help you. => I can help you. = Después de can no va «to».
+x: Do you can come? => Can you come? = Can hace la pregunta solo, sin do.
+## Compruébalo tú
+q: ¿much o many? «How ___ sugar?» / «How ___ eggs?» => How **much** sugar · How **many** eggs.
+q: «¿Puedo abrir la ventana?» => **Can I open the window?**
+q: «Mi hijo no sabe manejar.» => **My son can't drive.**
+
+@@ B13
+idea: El **presente continuo** (**am/is/are + verbo-ing**) describe lo que está pasando **ahora** o en este período. El presente simple, en cambio, describe rutinas y hechos.
+## Cómo se forma
+h: | Forma | Ejemplo
+t: Afirmativa | am / is / are + **-ing** | I'm working. She's reading.
+t: Negativa | am / is / are + **not** + -ing | They aren't listening.
+t: Pregunta | Am / Is / Are + sujeto + -ing? | Are you waiting for the bus?
+t: Respuesta corta | Yes, I am. / No, she isn't. |
+## Cómo se escribe el -ing
+h: Verbo | Regla | Ejemplos
+t: la mayoría | + ing | work → working, read → reading
+t: termina en -e | quita la e | make → making, write → writing
+t: una sílaba, consonante-vocal-consonante | duplica la consonante | run → running, sit → sitting, stop → stopping
+t: termina en -ie | ie → y | lie → lying, die → dying
+## Cuándo se usa
+u: Ahora mismo = I'm cooking dinner right now. = Estoy cocinando la cena ahora mismo.
+u: Este período (aunque no sea en este segundo) = She's studying for a master's this year. = Este año está estudiando un magíster.
+u: Situación temporal = We're living with my parents at the moment. = Por ahora estamos viviendo con mis padres.
+u: Planes ya acordados = I'm meeting Linda tomorrow at ten. = Me junto con Linda mañana a las diez.
+p: Palabras que lo acompañan: **now, right now, at the moment, today, this week, currently**.
+## Presente simple frente a presente continuo
+h: Presente simple | Presente continuo
+t: Rutina: I **work** in an office. | Ahora: Today I**'m working** from home.
+t: Hecho: Water **boils** at 100 °C. | En curso: The water **is boiling**.
+t: Gusto general: She **likes** jazz. | (no se usa con like, know, want, need, understand)
+n: Los verbos de estado (**know, like, want, need, understand, believe, belong**) casi nunca van en continuo: «I **understand**» (no «I'm understanding»).
+## Errores típicos de hispanohablantes
+x: I working now. => I'm working now. = Falta am/is/are.
+x: She is work. => She is working. = Falta el -ing.
+x: I'm knowing the answer. => I know the answer. = Know es un verbo de estado.
+x: What do you do now? => What are you doing now? = Para lo que pasa ahora: continuo.
+x: writeing => writing = Se quita la e final antes de -ing.
+## Compruébalo tú
+q: «¿Qué estás haciendo?» => **What are you doing?**
+q: Elige: «Look! It ___ (rain / is raining).» => **is raining**: está pasando ahora.
+q: Elige: «I ___ (want / am wanting) a coffee.» => **want**: verbo de estado.
+
+@@ B14
+idea: Para pedir algo con cortesía se usa **Could you…?** (pedir un favor), **Could I…?** (pedir permiso) y **Would you like…?** (ofrecer). Son más suaves que can y que el imperativo.
+## Las tres fórmulas
+h: Fórmula | Para qué | Ejemplo
+t: **Could you** + verbo? | pedir a otro que haga algo | Could you open the window, please?
+t: **Could I** + verbo? | pedir permiso para ti | Could I use your phone?
+t: **Would you like** + sustantivo / to + verbo? | ofrecer, invitar | Would you like a coffee? Would you like to join us?
+t: **I'd like** + sustantivo / to + verbo | decir lo que quieres | I'd like to book a table.
+p: Escala de cortesía: **Open the window.** (orden) → **Can you open the window?** (normal) → **Could you open the window, please?** (cortés) → **Would you mind opening the window?** (muy cortés).
+## Cómo responder
+h: Situación | Sí | No (con amabilidad)
+t: Could you…? | Sure. / Of course. / No problem. | I'm sorry, I can't right now.
+t: Could I…? | Yes, of course. / Go ahead. | I'm afraid not, sorry.
+t: Would you like…? | Yes, please. / I'd love to. | No, thank you. / I'd love to, but…
+n: Para responder a «Would you like…?» no se dice «Yes, I would like»; basta con **Yes, please**.
+## Casos de uso
+u: En el hotel = Could you call a taxi for me, please? = ¿Podría llamarme un taxi, por favor?
+u: En una reunión = Could I ask a question? = ¿Puedo hacer una pregunta?
+u: Invitar a un colega = Would you like to have lunch with us? = ¿Te gustaría almorzar con nosotros?
+u: Por correo = Could you send me the report by Friday? = ¿Me podría enviar el informe antes del viernes?
+## Errores típicos de hispanohablantes
+x: Could you to help me? => Could you help me? = Después de could va el verbo sin «to».
+x: Would you like drink something? => Would you like something to drink? = Would you like + to + verbo, o + sustantivo.
+x: Give me the menu. => Could I have the menu, please? = El imperativo suena brusco al pedir.
+x: Yes, I would like. => Yes, please. = Respuesta natural a un ofrecimiento.
+## Compruébalo tú
+q: Pide a alguien que hable más despacio. => **Could you speak more slowly, please?**
+q: Pide permiso para sentarte. => **Could I sit here?**
+q: Ofrece agua a un visitante. => **Would you like some water?**
+
+@@ B16
+idea: El pasado de to be tiene dos formas: **was** (I, he, she, it) y **were** (you, we, they). Se usa para decir dónde estabas, cómo eras o cómo estuvo algo.
+## Cómo se forma
+h: | I / he / she / it | you / we / they
+t: Afirmativa | **was** | **were**
+t: Negativa | **wasn't** (was not) | **weren't** (were not)
+t: Pregunta | **Was** he…? | **Were** you…?
+t: Respuesta corta | Yes, I was. / No, it wasn't. | Yes, we were. / No, they weren't.
+p: Igual que en presente, to be **no usa did** en preguntas ni negativas: «**Were** you at home?» (no «Did you were…»).
+## Expresiones de tiempo pasado
+h: Expresión | Español
+t: **yesterday** | ayer
+t: **last** night / week / year / Monday | anoche / la semana pasada / el año pasado / el lunes pasado
+t: two days **ago** | hace dos días (ago va **después**)
+t: **in** 2019 · **on** Monday | en 2019 · el lunes
+t: **when** I was a child | cuando era niño
+## Casos de uso
+u: Dónde estabas = I was at a conference in Lima last week. = La semana pasada estuve en un congreso en Lima.
+u: Cómo estuvo algo = The meeting was long, but it was useful. = La reunión fue larga, pero útil.
+u: Recuerdos = When I was a child, my school was very small. = Cuando era niño, mi colegio era muy pequeño.
+u: Hay en pasado = There was a problem with the server. There were twenty people. = Hubo un problema con el servidor. Había veinte personas.
+## Errores típicos de hispanohablantes
+x: We was tired. => We were tired. = Con we, you, they: were.
+x: Did you were at home? => Were you at home? = To be no usa did.
+x: I born in 1990. => I was born in 1990. = Nacer se dice «was/were born».
+x: before two days => two days ago = «Hace» + tiempo se dice con ago al final.
+x: There were a problem. => There was a problem. = Singular: there was.
+## Compruébalo tú
+q: «¿Dónde estabas ayer?» => **Where were you yesterday?**
+q: «La película no fue buena.» => **The film wasn't good.**
+q: «Nací en Temuco.» => **I was born in Temuco.**
+
+@@ B17
+idea: El **pasado simple** cuenta acciones terminadas. Los verbos regulares agregan **-ed** (worked); los irregulares tienen forma propia (went, saw). En negativas y preguntas se usa **did / didn't** + verbo en forma base.
+## Verbos regulares: -ed
+h: Verbo | Regla | Ejemplos
+t: la mayoría | + ed | work → worked, visit → visited
+t: termina en -e | + d | live → lived, arrive → arrived
+t: consonante + y | y → ied | study → studied, try → tried
+t: una sílaba consonante-vocal-consonante | duplica | stop → stopped, plan → planned
+p: Pronunciación de -ed: /t/ después de sonidos sordos (worked, stopped), /d/ después de sonoros (lived, played), /ɪd/ —una sílaba extra— solo tras t o d (visited, needed).
+## Verbos irregulares frecuentes
+h: Verbo | Pasado | Español
+t: go | **went** | fui, fue
+t: have | **had** | tuve
+t: get | **got** | obtuve, llegué
+t: make | **made** | hice (fabricar)
+t: do | **did** | hice (realizar)
+t: see | **saw** | vi
+t: take | **took** | tomé
+t: come | **came** | vine
+t: buy | **bought** | compré
+t: say / tell | **said / told** | dije
+n: Aprende los irregulares en frases cortas, no en listas sueltas: «I went to Lima», «I took a taxi», «I bought a ticket».
+## Negativas y preguntas con did
+h: | Forma | Ejemplo
+t: Negativa | sujeto + **didn't** + verbo base | I didn't go. She didn't work.
+t: Pregunta | **Did** + sujeto + verbo base? | Did you see the email?
+t: Con palabra interrogativa | Wh- + did + sujeto + verbo base | Where did you go? What did she say?
+t: Respuesta corta | Yes, I did. / No, I didn't. |
+n: Did ya marca el pasado, así que el verbo vuelve a la forma base: «Did you **go**?» (no «Did you went?»).
+## Casos de uso
+u: Contar tu fin de semana = I visited my parents and we cooked together. = Visité a mis padres y cocinamos juntos.
+u: Contar un viaje = We went to Cusco and saw Machu Picchu. = Fuimos a Cusco y vimos Machu Picchu.
+u: Preguntar por un hecho = Did you send the invoice? Yes, I sent it yesterday. = ¿Enviaste la factura? Sí, la envié ayer.
+## Errores típicos de hispanohablantes
+x: I go to the cinema yesterday. => I went to the cinema yesterday. = Hecho terminado: pasado simple.
+x: Did you went? => Did you go? = Después de did, forma base.
+x: I didn't saw him. => I didn't see him. = Después de didn't, forma base.
+x: Where you went? => Where did you go? = Falta el auxiliar did.
+x: I studyed. => I studied. = Consonante + y → ied.
+## Compruébalo tú
+q: Pasa al pasado: «We take a taxi.» => **We took a taxi.**
+q: Pregunta: «¿Qué compraste?» => **What did you buy?**
+q: Niega: «She called me.» => **She didn't call me.**
+
+@@ B18
+idea: Para el futuro hay dos formas principales: **be going to** para **planes ya decididos** y predicciones con evidencia, y **will** para **decisiones del momento**, ofrecimientos, promesas y predicciones de opinión.
+## Be going to
+h: | Forma | Ejemplo
+t: Afirmativa | am / is / are + **going to** + verbo | I'm going to visit my sister.
+t: Negativa | am / is / are + not + going to | We aren't going to travel.
+t: Pregunta | Am / Is / Are + sujeto + going to…? | Are you going to buy it?
+u: Plan decidido antes = I'm going to start an English course in March. = Voy a empezar un curso de inglés en marzo.
+u: Predicción con evidencia = Look at the clouds. It's going to rain. = Mira las nubes. Va a llover.
+## Will
+h: | Forma | Ejemplo
+t: Afirmativa | **will** ('ll) + verbo | I'll help you.
+t: Negativa | **won't** (will not) + verbo | It won't take long.
+t: Pregunta | **Will** + sujeto + verbo? | Will you be there?
+u: Decisión en el momento = The phone is ringing. I'll answer it. = Suena el teléfono. Yo contesto.
+u: Ofrecimiento = I'll carry your bag. = Yo te llevo el bolso.
+u: Promesa = I'll send it tomorrow, I promise. = Lo envío mañana, lo prometo.
+u: Predicción u opinión = I think it will be a good year. = Creo que será un buen año.
+## Cómo elegir
+h: Pregúntate… | Usa | Ejemplo
+t: ¿Lo decidí antes de hablar? | going to | I'm going to call him tonight. (ya lo había pensado)
+t: ¿Lo decido ahora mismo? | will | Oh, I forgot! I'll call him now.
+t: ¿Veo pruebas ahora? | going to | She's going to fall!
+t: ¿Es mi opinión o creencia? | will | I think prices will go up.
+n: Con **I think / I'm sure / probably** se usa casi siempre will: «I think **she'll** like it».
+## Errores típicos de hispanohablantes
+x: I going to travel. => I'm going to travel. = Falta am/is/are.
+x: I will to call you. => I'll call you. = Después de will no va «to».
+x: She wills come. => She will come. = Will nunca cambia.
+x: I'm going to answer the phone (al sonar de repente) => I'll answer it. = Decisión espontánea: will.
+## Compruébalo tú
+q: Ya compraste los pasajes: «Viajo a Lima en julio.» => **I'm going to travel to Lima in July.**
+q: Ofrécete a ayudar: «Yo te ayudo.» => **I'll help you.**
+q: Opinión: «Creo que va a ganar.» => **I think she'll win.** (o he'll)
+
+@@ B19
+idea: Casi todas las preguntas siguen el mismo orden: **palabra interrogativa + auxiliar + sujeto + verbo**. El auxiliar depende del tiempo: do/does (presente), did (pasado), is/are, can, will…
+## La fórmula QASI
+h: Q (palabra) | A (auxiliar) | S (sujeto) | I (infinitivo / verbo) | resto
+t: Where | **do** | you | live? |
+t: When | **did** | they | arrive? |
+t: What | **is** | she | doing? |
+t: How | **can** | I | help | you?
+t: Why | **will** | it | take | so long?
+n: Si no hay palabra interrogativa (preguntas de sí/no), empiezas directo por el auxiliar: **Do** you live here? **Can** you help me?
+## Las palabras interrogativas
+h: Palabra | Pregunta por… | Ejemplo
+t: **what** | qué, cuál (en general) | What do you do?
+t: **which** | cuál (entre opciones) | Which bus goes downtown?
+t: **who** | quién | Who is your manager?
+t: **where** | dónde | Where did you study?
+t: **when** | cuándo | When does the class start?
+t: **why** | por qué (respuesta: because…) | Why are you late?
+t: **how** | cómo | How do you spell it?
+t: **how much / how many** | cuánto(s) | How many students are there?
+t: **how often** | con qué frecuencia | How often do you travel?
+t: **how long** | cuánto tiempo | How long did it take?
+## Cuando who o what es el sujeto
+p: Si la palabra interrogativa **es quien hace la acción**, no hay auxiliar y el verbo va normal:
+e: Who called you? = ¿Quién te llamó? (alguien llamó)
+e: Who did you call? = ¿A quién llamaste? (tú llamaste a alguien)
+e: What happened? = ¿Qué pasó?
+## Casos de uso
+u: Conocer a alguien = Where do you work? What do you do there? = ¿Dónde trabajas? ¿Qué haces ahí?
+u: Pedir información de un viaje = What time does the train leave? = ¿A qué hora sale el tren?
+u: Entender un problema = What happened? When did it start? = ¿Qué pasó? ¿Cuándo empezó?
+## Errores típicos de hispanohablantes
+x: Where you live? => Where do you live? = Falta el auxiliar do.
+x: What time the class starts? => What time does the class start? = Falta does; el verbo pierde la -s.
+x: Why you are late? => Why are you late? = El auxiliar va antes del sujeto.
+x: Who did call you? => Who called you? = Si who es el sujeto, no lleva did.
+x: How many time? => How much time? / How long? = Time (tiempo) es incontable.
+## Compruébalo tú
+q: Pregunta por el dato en negrita: «She works **in a hospital**.» => **Where does she work?**
+q: Pregunta por el dato: «They arrived **at 9**.» => **What time did they arrive?** (o When did they arrive?)
+q: «¿Quién escribió el informe?» => **Who wrote the report?** (sin did)

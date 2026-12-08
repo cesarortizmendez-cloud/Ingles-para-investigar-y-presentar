@@ -1,0 +1,268 @@
+#! Nivel B2 · capítulos C11, D22–D27
+
+@@ D22
+idea: **Be going to** se usa para **planes ya decididos** y predicciones basadas en lo que ya se ve. **Will** se usa para **predicciones y resultados esperados**, promesas y decisiones del momento. En informes y presentaciones, will es lo más frecuente para el futuro.
+## Las dos formas
+h: | be going to | will
+t: Afirmativa | We're going to start a pilot. | Costs will increase.
+t: Negativa | We aren't going to change the design. | It won't affect the schedule.
+t: Pregunta | Are you going to present? | Will it be ready by May?
+t: Idea central | intención o plan previo | predicción, promesa, decisión espontánea
+## Cuándo usar cada una
+u: Plan ya decidido (going to) = We are going to install new sensors in March. = Vamos a instalar sensores nuevos en marzo.
+u: Evidencia presente (going to) = The tank is almost full. It's going to overflow. = El estanque está casi lleno. Se va a rebalsar.
+u: Resultado esperado (will) = The new schedule will reduce energy costs. = El nuevo horario reducirá los costos de energía.
+u: Promesa o compromiso (will) = I will send you the file today. = Te enviaré el archivo hoy.
+u: Decisión al hablar (will) = Good question. I'll check and get back to you. = Buena pregunta. Lo reviso y le respondo.
+## Matizar la certeza del futuro
+h: Grado | Expresión | Ejemplo
+t: Seguro | will definitely / certainly | It will definitely take longer.
+t: Probable | will probably · is likely to | Costs will probably rise. Costs are likely to rise.
+t: Posible | may / might / could | It may take two weeks.
+t: Improbable | probably won't · is unlikely to | It probably won't be ready.
+n: Ojo con el orden: **will probably** (afirmativa), pero **probably won't** (negativa).
+## Otras formas de hablar del futuro
+h: Forma | Uso | Ejemplo
+t: Presente continuo | citas y acuerdos con fecha | I'm meeting the client on Monday.
+t: Presente simple | horarios y calendarios | The conference starts on 3 June.
+t: Future continuous | algo en curso en el futuro | This time next week I'll be presenting in Lima.
+## Errores típicos de hispanohablantes
+x: I will to send it. => I will send it. = Después de will no va «to».
+x: If it will rain, we will cancel. => If it rains, we will cancel. = Después de if: presente (capítulo D32).
+x: It will probably not work. => It probably won't work. = Orden natural en negativa.
+x: We go to start the test. => We are going to start the test. = Falta am/is/are y «going to».
+## Compruébalo tú
+q: Promete: «Te enviaré los datos mañana.» => **I'll send you the data tomorrow.**
+q: Plan decidido: «Vamos a contratar a dos técnicos.» => **We're going to hire two technicians.**
+q: Predicción prudente: «Probablemente los costos subirán.» => **Costs will probably rise.** / **Costs are likely to rise.**
+
+@@ D23
+idea: **May, might y could** + verbo base dicen que algo es **posible, no seguro**. Son esenciales para hablar de resultados con honestidad: «The schedule **may** reduce costs» promete menos que «The schedule reduces costs».
+## Forma
+h: Modal | Ejemplo | Certeza aproximada
+t: **will** | It will reduce costs. | segura (muy fuerte)
+t: **should** | It should reduce costs. | esperable, lo normal
+t: **may** | It may reduce costs. | posible (≈ 50 %)
+t: **could** | It could reduce costs. | posible, hipotético
+t: **might** | It might reduce costs. | posible, más incierto
+p: Los modales nunca llevan -s, ni «to», ni do: «It **may reduce**» (no «It mays reduce», «It may to reduce»).
+## Negativa y pasado
+h: Forma | Significado | Ejemplo
+t: **may not / might not** | posiblemente no | The effect may not be significant.
+t: **cannot / can't** | imposible, seguro que no | It can't be the sensor; we replaced it.
+t: **may / might / could have + participio** | posibilidad en el pasado | The error may have been caused by the heat.
+t: **couldn't have + participio** | imposible en el pasado | It couldn't have happened at night.
+n: **could not** (couldn't) no es la negación de la posibilidad «could»: significa «no pudo / no podría». Para «quizás no» usa **may not / might not**.
+## Casos de uso
+u: Interpretar resultados = This difference may be due to seasonal effects. = Esta diferencia puede deberse a efectos estacionales.
+u: Explicar una causa del pasado = The failure might have been caused by corrosion. = La falla podría haber sido causada por corrosión.
+u: Proponer opciones = We could use a smaller sample. = Podríamos usar una muestra más pequeña.
+u: Advertir un riesgo = Delays could increase the final cost. = Los retrasos podrían aumentar el costo final.
+## Otras formas de expresar posibilidad
+h: Expresión | Ejemplo
+t: It is possible that… | It is possible that the data contain errors.
+t: perhaps / maybe (al inicio) | Perhaps the sample was too small.
+t: possibly / probably (antes del verbo) | This is possibly the main reason.
+t: There is a chance that… | There is a chance that the supplier will be late.
+## Errores típicos de hispanohablantes
+x: It may to reduce costs. => It may reduce costs. = Después del modal, sin «to».
+x: It mays work. => It may work. = Los modales no llevan -s.
+x: Maybe it reduces costs (en un paper) => It may reduce costs. = Más formal y preciso.
+x: It may caused the error. => It may have caused the error. = Para el pasado: may have + participio.
+x: Can be that… => It may be that… / It is possible that… = Falta el sujeto; «can be» no expresa esta posibilidad.
+## Compruébalo tú
+q: Suaviza: «The new layout reduces accidents.» => **The new layout may reduce accidents.**
+q: «El error pudo haberse debido a la humedad.» => **The error may have been due to humidity.**
+q: ¿Qué diferencia hay entre «It can't be true» y «It may not be true»? => **can't** = imposible (seguro que no); **may not** = quizás no.
+
+@@ D24
+idea: Al presentar resultados se elige el verbo según el **grado de certeza** (hedging): **show** y **demonstrate** son fuertes; **indicate** es medio; **suggest, appear to, seem to** son prudentes. Y **asociación no es causalidad**: di «is associated with», no «causes», si el diseño no lo prueba.
+## La escala de certeza
+h: Fuerza | Verbo | Ejemplo
+t: Muy fuerte | **demonstrate, prove** | The experiment demonstrates that… (raro con un solo estudio)
+t: Fuerte | **show** | The results show that energy use fell.
+t: Media | **indicate** | The data indicate a link between…
+t: Prudente | **suggest** | These findings suggest that…
+t: Prudente | **appear to / seem to** + verbo | The new schedule appears to reduce costs.
+t: Prudente | **tend to** + verbo | Older machines tend to use more energy.
+n: «Prove» casi nunca se usa para un solo estudio: suena exagerado. En ciencia se prefiere «support» o «provide evidence for».
+## Estructuras de cautela
+h: Estructura | Ejemplo
+t: The results suggest **that** + oración | The results suggest that training improves safety.
+t: X **appears to / seems to** + verbo | Humidity appears to affect drying time.
+t: It **is likely / unlikely that**… | It is likely that the effect is seasonal.
+t: X **is likely to** + verbo | Costs are likely to rise.
+t: **may / might / could** + verbo | This may explain the difference.
+t: adverbios: **possibly, probably, generally, largely** | The difference is largely due to…
+## Asociación frente a causalidad
+h: Si tu diseño… | Puedes decir | Evita
+t: es observacional (encuestas, registros) | X **was associated with** Y · X **is linked to** Y · X **correlated with** Y | X **caused** Y
+t: es un experimento con asignación aleatoria | X **led to** Y · X **reduced** Y | X **proves** Y
+e: Night shifts were associated with more errors. = Los turnos de noche se asociaron con más errores.
+e: Higher temperatures correlated with lower output. = Temperaturas más altas se correlacionaron con menor producción.
+## Casos de uso
+u: Discusión de un paper = Our findings suggest that smaller sawmills could save up to 15% of energy. = Nuestros resultados sugieren que los aserraderos pequeños podrían ahorrar hasta un 15 % de energía.
+u: Informe a una empresa = The data indicate that most delays occur on Mondays. = Los datos indican que la mayoría de los retrasos ocurren los lunes.
+u: Responder una crítica = We don't claim causality; we only report an association. = No afirmamos causalidad; solo reportamos una asociación.
+## Errores típicos de hispanohablantes
+x: The results suggest an increase of costs. => The results suggest that costs increase. = Suggest + that + oración (o + sustantivo correcto: an increase in costs).
+x: This proves that X causes Y. => This suggests that X is associated with Y. = Un estudio observacional no prueba causalidad.
+x: It seems that reduces costs. => It seems to reduce costs. = Seem to + verbo, o «It seems that it reduces…».
+x: The data indicates… => The data indicate… = En ciencia, data suele tratarse como plural.
+## Compruébalo tú
+q: Haz más prudente: «Remote work increases productivity.» => **Remote work appears to increase productivity.** / **may increase**.
+q: Estudio con encuestas: «El estrés causó más errores.» => **Stress was associated with more errors.**
+q: Ordena de más fuerte a más prudente: suggest, show, indicate => **show → indicate → suggest**.
+
+@@ D25
+idea: Para describir tendencias se combinan **verbos de cambio** (increase, fall, remain stable) con **adverbios de intensidad** (sharply, slightly) y las preposiciones **by** (cuánto cambió), **to** (valor final) y **from…to**. Y nunca se confunden **percent** (cambio relativo) con **percentage points** (resta de porcentajes).
+## Verbos y sustantivos de cambio
+h: Movimiento | Verbo (pasado) | Sustantivo
+t: subir | increase, rise (**rose**), grow (**grew**), go up | an increase, a rise, growth
+t: bajar | decrease, fall (**fell**), drop, decline, go down | a decrease, a fall, a drop, a decline
+t: mantenerse | remain stable, stay constant, level off | stability, a plateau
+t: máximo / mínimo | peak, reach a peak · hit a low | a peak, a low
+t: fluctuar | fluctuate | fluctuation
+## Intensidad y velocidad
+h: Adverbio | Adjetivo | Significado
+t: sharply, dramatically | sharp, dramatic | bruscamente, mucho
+t: significantly, considerably | significant, considerable | de forma importante
+t: steadily, gradually | steady, gradual | de forma constante, gradual
+t: slightly, marginally | slight, marginal | ligeramente
+e: Sales increased sharply in March. = Las ventas aumentaron bruscamente en marzo.
+e: There was a slight decrease in demand. = Hubo una leve disminución de la demanda.
+## By, to, from…to, of, in
+h: Preposición | Uso | Ejemplo
+t: **by** | cuánto cambió | Costs increased **by** 10%.
+t: **to** | valor final | Costs increased **to** $120.
+t: **from … to** | inicio y final | Costs rose **from** $100 **to** $120.
+t: **of** (con sustantivo) | tamaño del cambio | an increase **of** 10%
+t: **in** (con sustantivo) | qué cambió | an increase **in** costs
+## Percent frente a percentage points
+p: Si una tasa de defectos pasa de **6 % a 4 %**:
+h: Forma de decirlo | Cálculo | Correcto
+t: It fell by **2 percentage points**. | 6 − 4 = 2 | sí: diferencia absoluta
+t: It fell by **33 percent**. | (6 − 4) / 6 = 33 % | sí: diferencia relativa
+t: It fell by 2 percent. | | **no**: confunde las dos ideas
+n: Regla: si **restas dos porcentajes**, el resultado son **percentage points**. Si calculas cuánto cambió respecto del valor inicial, es **percent**.
+## Errores típicos de hispanohablantes
+x: Costs increased in 10%. => Costs increased by 10%. = «En un 10 %» se dice by.
+x: The rate rised. => The rate rose. = Rise es irregular: rose, risen.
+x: The unemployment fell 2% (de 8 % a 6 %). => Unemployment fell by 2 percentage points. = Resta de porcentajes: percentage points.
+x: an increase of costs => an increase in costs = Qué aumentó: in.
+x: It felt sharply. => It fell sharply. = Fall → fell (felt es de feel).
+## Compruébalo tú
+q: «La producción subió de 120 a 138 toneladas.» => **Output rose from 120 to 138 tons.** (un aumento del 15 %)
+q: Una tasa pasa de 10 % a 12 %. ¿Cómo lo dices? => **It rose by 2 percentage points** (un aumento relativo del 20 %).
+q: «Hubo un leve aumento en la demanda.» => **There was a slight increase in demand.**
+
+@@ C11
+idea: Explicar resultados estadísticos exige tres cosas: **cifras con la unidad correcta** (percent frente a percentage points), **comparaciones precisas** y **cautela**: los datos describen asociaciones y tienen límites que hay que decir.
+## Describir un resultado con precisión
+h: Elemento | Frase | Ejemplo
+t: Qué se midió | We measured / compared… | We compared output on two production lines.
+t: Cuánto cambió (relativo) | …was X% higher/lower than… | Line B's output was 15% higher than Line A's.
+t: Diferencia de tasas | …X percentage points higher/lower | Line B's defect rate was 0.5 percentage points lower.
+t: Rango y promedio | on average · ranged from… to… | Values ranged from 3.5% to 4.0%.
+t: Significancia | was (not) statistically significant (p = 0.03) | The difference was statistically significant.
+## Percent y percentage points (repaso clave)
+p: Defectos: Línea A 4,0 %, Línea B 3,5 %.
+e: Line B's defect rate was 0.5 percentage points lower. = La tasa de B fue 0,5 puntos porcentuales menor. (resta)
+e: That is a relative reduction of 12.5 percent. = Es una reducción relativa del 12,5 %. (0,5 / 4,0)
+n: Decir «0.5 percent lower» confunde al lector: suena a cambio relativo. Para restas de tasas, siempre **percentage points**.
+## Cautela y limitaciones
+h: Para… | Frase
+t: no exagerar | The results suggest… · appear to… · is associated with…
+t: reconocer límites | One limitation is that… · The sample was small (n = 24).
+t: duración | The study lasted only six weeks, so long-term effects remain unclear.
+t: generalizar con cuidado | These results may not apply to larger plants.
+t: proponer más trabajo | Further research is needed to confirm…
+## Reformular una afirmación exagerada
+h: Exagerada | Prudente y precisa
+t: Line B is much better. | Line B produced 15% more, with a defect rate 0.5 percentage points lower.
+t: The new method eliminates defects. | The new method was associated with fewer defects.
+t: This proves the change works. | These results support the change, but a longer study is needed.
+## Errores típicos de hispanohablantes
+x: The defect rate was 0.5% lower (4,0 % → 3,5 %). => The defect rate was 0.5 percentage points lower. = Es una resta de tasas.
+x: The results prove that B is better. => The results suggest that B performs better. = Un estudio corto no prueba nada.
+x: The difference was significative. => The difference was significant. = «Significativo» = significant.
+x: The sample was of 24 workers. => The sample consisted of 24 workers. / The sample size was 24. = Forma natural.
+## Compruébalo tú
+q: Ventas: 200 → 230. ¿Cómo lo dices? => **Sales increased by 15%** (from 200 to 230).
+q: Una tasa de 8 % baja a 6 %. => **It fell by 2 percentage points** (una reducción relativa del 25 %).
+q: Suaviza: «The training causes fewer accidents.» => **The training was associated with fewer accidents.**
+
+@@ D26
+idea: Muchas palabras académicas son **incontables** en inglés: **research, information, equipment, evidence, advice, knowledge, feedback, software**. No tienen plural ni llevan «a/an», y usan cuantificadores propios (much, little, an amount of).
+## Contables e incontables en el trabajo académico
+h: Incontable (sin plural, sin a/an) | Cómo «contarlo» | Alternativa contable
+t: research | a piece of research, a research project | a study, studies
+t: information | a piece of information | a detail, details · a fact
+t: equipment | a piece of equipment | a device, a machine, a tool
+t: evidence | a piece of evidence | a finding, findings
+t: advice | a piece of advice | a recommendation, a tip
+t: feedback | some feedback | a comment, comments
+t: software | a software package, a program | an application, apps
+t: knowledge, progress, work, training | |
+## Cuantificadores
+h: Solo contables | Solo incontables | Ambos
+t: many, few, a few | much, little, a little | a lot of, lots of, some, any, more, most
+t: a number of studies | an amount of energy | plenty of
+t: How many…? | How much…? |
+e: A number of studies have examined this. = Varios estudios han examinado esto.
+e: There is little evidence that it works. = Hay poca evidencia de que funcione.
+## El caso de «data»
+p: En ciencia, **data** se trata a menudo como **plural** (the data **were** collected; these data). En inglés general y en informática se acepta como incontable (the data **is** stored). Elige una forma y sé consistente.
+e: A large amount of data was collected. = Se recogió una gran cantidad de datos.
+e: These data show a clear trend. = Estos datos muestran una tendencia clara.
+## Casos de uso
+u: Introducción de un paper = Several studies have shown that… (no «several researches») = Varios estudios han mostrado que…
+u: Pedir información = Could you send me some information about the course? = ¿Me podría enviar información sobre el curso?
+u: Dar retroalimentación = Thank you for your feedback; your comments were very useful. = Gracias por sus comentarios; fueron muy útiles.
+## Errores típicos de hispanohablantes
+x: Several researches show… => Several studies show… = Research es incontable; para «investigaciones» usa studies.
+x: informations => information = No tiene plural.
+x: an advice => some advice / a piece of advice = Incontable.
+x: We bought new equipments. => We bought new equipment. = Incontable.
+x: There are many evidences. => There is a lot of evidence. = Incontable: singular y a lot of / much.
+## Compruébalo tú
+q: «Hay muchas investigaciones sobre esto.» => **There are many studies on this.** / **There is a lot of research on this.**
+q: ¿much o many? «How ___ equipment?» / «How ___ devices?» => **much** equipment · **many** devices.
+q: Corrige: «She gave me a good advice.» => **She gave me some good advice.** (o a good piece of advice)
+
+@@ D27
+idea: **a/an** presenta algo **nuevo o no específico**; **the** señala algo **ya mencionado, único o específico**; y **sin artículo** (artículo cero) se habla **en general** con plurales e incontables. El error típico es poner «the» en generalizaciones, como en español.
+## Las tres opciones
+h: Artículo | Cuándo | Ejemplo
+t: **a / an** | singular contable, primera mención o uno cualquiera | We found **a** difference.
+t: **the** | ya mencionado, conocido por ambos, único, específico | **The** difference was small.
+t: **(nada)** | plurales e incontables en sentido general | **Energy** is expensive. **Companies** need **data**.
+## Cuándo usar «the»
+h: Caso | Ejemplo
+t: segunda mención | We built a prototype. **The** prototype worked well.
+t: único en el contexto | **the** government, **the** sun, **the** internet
+t: especificado con of / that / which | **the** cost **of** energy, **the** tool **that** we built
+t: superlativos y ordinales | **the** best option, **the** first step, **the** main problem
+t: partes de un documento | **the** results section, **the** table below
+## Generalizar sin artículo (lo más difícil)
+p: En español generalizamos con artículo: «**La** energía es cara», «**Las** empresas necesitan datos». En inglés **no se pone the** cuando hablas de algo en general:
+e: Energy is expensive. = La energía es cara.
+e: Engineers need good communication skills. = Los ingenieros necesitan buenas habilidades de comunicación.
+e: Safety is a priority. = La seguridad es una prioridad.
+e: The energy used by this plant is expensive. = La energía que usa esta planta es cara. (específica → the)
+## Casos especiales
+h: Caso | Regla | Ejemplo
+t: nombres de países, ciudades, universidades con nombre propio | sin the | Chile, Santiago, Stanford University
+t: … pero con «of», «Republic», «States», plurales | con the | **the** University of Chile, **the** United States
+t: profesiones | a/an | She is **an** engineer.
+t: medidas por unidad | a/an = «por» | 60 km **an** hour, twice **a** week
+## Errores típicos de hispanohablantes
+x: The energy is expensive. (en general) => Energy is expensive. = Generalización: sin artículo.
+x: The companies need data. (todas en general) => Companies need data. = Plural general: sin artículo.
+x: She is engineer. => She is an engineer. = Profesión: a/an.
+x: University of Chile => the University of Chile = Con «of» lleva the.
+x: We found the difference between the groups. (primera mención) => We found a difference between the groups. = Primera mención: a.
+## Compruébalo tú
+q: «La seguridad es importante en la minería.» => **Safety is important in mining.**
+q: Completa: «We designed ___ new valve. ___ valve reduced leaks by 30%.» => **a** new valve · **The** valve.
+q: «Viajo dos veces al mes.» => **I travel twice a month.**

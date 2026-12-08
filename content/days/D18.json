@@ -1,7 +1,7 @@
 {
  "id": "D18",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Pasiva con modales: can be, should be, must be",
  "day": 18,
@@ -296,6 +296,171 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D18",
+    "idea": "Después de un modal (can, should, must, may, could, will) el verbo va en forma base. En pasiva ese verbo es <strong>be</strong>: <strong>modal + be + participio</strong>. Así se escriben recomendaciones, requisitos y limitaciones sin decir quién debe actuar.",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Modal",
+         "+ be + participio",
+         "Significado"
+        ],
+        "rows": [
+         [
+          "<strong>can</strong>",
+          "can be reduced",
+          "puede reducirse (es posible)"
+         ],
+         [
+          "<strong>could</strong>",
+          "could be improved",
+          "podría mejorarse"
+         ],
+         [
+          "<strong>should</strong>",
+          "should be tested",
+          "debería probarse (recomendación)"
+         ],
+         [
+          "<strong>must</strong>",
+          "must be checked",
+          "debe revisarse (obligación)"
+         ],
+         [
+          "<strong>may / might</strong>",
+          "may be explained by…",
+          "puede explicarse por… (posibilidad)"
+         ],
+         [
+          "<strong>will</strong>",
+          "will be sent",
+          "se enviará"
+         ],
+         [
+          "negativa",
+          "should not be used · cannot be ignored",
+          "no debería usarse · no se puede ignorar"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Cuándo se usa",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Recomendaciones",
+          "en": "The results should be confirmed with a larger sample.",
+          "es": "Los resultados deberían confirmarse con una muestra mayor."
+         },
+         {
+          "case": "Normas y seguridad",
+          "en": "Gloves must be worn at all times.",
+          "es": "Se deben usar guantes en todo momento."
+         },
+         {
+          "case": "Posibilidades",
+          "en": "Costs can be reduced by 15%.",
+          "es": "Los costos pueden reducirse en un 15 %."
+         },
+         {
+          "case": "Explicaciones prudentes",
+          "en": "The difference may be explained by the weather.",
+          "es": "La diferencia puede explicarse por el clima."
+         },
+         {
+          "case": "Planes",
+          "en": "The final report will be sent on Friday.",
+          "es": "El informe final se enviará el viernes."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Del español al inglés",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Hay que revisarlo.",
+          "es": "It must be checked. / It needs to be checked."
+         },
+         {
+          "en": "Se debería repetir la prueba.",
+          "es": "The test should be repeated."
+         },
+         {
+          "en": "No se puede usar con agua.",
+          "es": "It cannot be used with water."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "It should be test.",
+          "good": "It should be tested.",
+          "why": "Falta el participio."
+         },
+         {
+          "bad": "It must to be checked.",
+          "good": "It must be checked.",
+          "why": "Después del modal no va «to»."
+         },
+         {
+          "bad": "It can reduced.",
+          "good": "It can be reduced.",
+          "why": "Falta be."
+         },
+         {
+          "bad": "The results should been confirmed.",
+          "good": "The results should be confirmed.",
+          "why": "Después del modal: be (no been)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Este método podría mejorarse.»",
+          "a": "<strong>This method could be improved.</strong>"
+         },
+         {
+          "q": "«Las muestras deben guardarse en frío.»",
+          "a": "<strong>The samples must be kept cold.</strong>"
+         },
+         {
+          "q": "Corrige: «This effect cannot ignored.»",
+          "a": "<strong>This effect cannot be ignored.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -906,6 +1071,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

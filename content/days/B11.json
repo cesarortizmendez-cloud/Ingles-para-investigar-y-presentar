@@ -1,7 +1,7 @@
 {
  "id": "B11",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "La ciudad: lugares y direcciones",
  "day": 11,
@@ -300,6 +300,230 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B11",
+    "idea": "<strong>There is</strong> (singular) y <strong>there are</strong> (plural) significan «hay». Para ubicar cosas se usan preposiciones de lugar (in, on, at, next to…), y para dar instrucciones se usa el <strong>imperativo</strong>: el verbo solo, sin sujeto (<strong>Turn left</strong>).",
+    "sections": [
+     {
+      "title": "There is / there are",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Singular o incontable",
+         "Plural"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "<strong>There is</strong> (There's) a bank.",
+          "<strong>There are</strong> two banks."
+         ],
+         [
+          "Negativa",
+          "<strong>There isn't</strong> a bank.",
+          "<strong>There aren't</strong> any banks."
+         ],
+         [
+          "Pregunta",
+          "<strong>Is there</strong> a bank near here?",
+          "<strong>Are there</strong> any banks?"
+         ],
+         [
+          "Respuesta corta",
+          "Yes, there is. / No, there isn't.",
+          "Yes, there are. / No, there aren't."
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "«Hay» no se traduce con have. <strong>Have</strong> es «tener» y necesita un dueño: «<strong>I have</strong> a car» / «<strong>There is</strong> a car in the street»."
+       },
+       {
+        "type": "note",
+        "items": [
+         "Con incontables va el singular: There <strong>is</strong> some water. There <strong>isn't</strong> any information."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Preposiciones de lugar",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Preposición",
+         "Español",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>in</strong>",
+          "dentro de, en (ciudad, país, edificio)",
+          "in the box, in Santiago, in the lab"
+         ],
+         [
+          "<strong>on</strong>",
+          "sobre una superficie; en una calle",
+          "on the table, on the wall, on Main Street"
+         ],
+         [
+          "<strong>at</strong>",
+          "en un punto o lugar concreto; dirección exacta",
+          "at the bus stop, at the station, at 25 Main Street"
+         ],
+         [
+          "<strong>next to</strong>",
+          "al lado de",
+          "next to the bank"
+         ],
+         [
+          "<strong>between</strong>",
+          "entre (dos cosas)",
+          "between the bank and the café"
+         ],
+         [
+          "<strong>opposite / across from</strong>",
+          "frente a",
+          "opposite the park"
+         ],
+         [
+          "<strong>near</strong>",
+          "cerca de",
+          "near the station"
+         ],
+         [
+          "<strong>behind / in front of</strong>",
+          "detrás de / delante de",
+          "behind the hotel"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Instrucciones con el imperativo",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Para dar indicaciones se usa el verbo en forma base, sin sujeto. Para negar: <strong>Don't</strong> + verbo. Suena amable si agregas please o empiezas con «Just…»."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Go straight on for two blocks.",
+          "es": "Siga derecho dos cuadras."
+         },
+         {
+          "en": "Turn left at the traffic lights.",
+          "es": "Doble a la izquierda en el semáforo."
+         },
+         {
+          "en": "Take the second street on the right.",
+          "es": "Tome la segunda calle a la derecha."
+         },
+         {
+          "en": "Don't cross here.",
+          "es": "No cruce aquí."
+         },
+         {
+          "en": "It's on your left, next to the pharmacy.",
+          "es": "Está a su izquierda, al lado de la farmacia."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Preguntar en la calle",
+          "en": "Excuse me, is there a pharmacy near here?",
+          "es": "Disculpe, ¿hay una farmacia por aquí?"
+         },
+         {
+          "case": "Describir un lugar",
+          "en": "There are three labs and there's a small library on the second floor.",
+          "es": "Hay tres laboratorios y una pequeña biblioteca en el segundo piso."
+         },
+         {
+          "case": "Guiar a un visitante",
+          "en": "Go out of the building and turn right. The café is opposite the bank.",
+          "es": "Salga del edificio y doble a la derecha. El café está frente al banco."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Have a bank near here?",
+          "good": "Is there a bank near here?",
+          "why": "«Hay» es there is / there are, no have."
+         },
+         {
+          "bad": "There is two rooms.",
+          "good": "There are two rooms.",
+          "why": "Con plural: there are."
+         },
+         {
+          "bad": "in the table",
+          "good": "on the table",
+          "why": "Sobre una superficie: on."
+         },
+         {
+          "bad": "You turn left.",
+          "good": "Turn left.",
+          "why": "Las instrucciones van en imperativo, sin sujeto."
+         },
+         {
+          "bad": "Not cross here.",
+          "good": "Don't cross here.",
+          "why": "El imperativo negativo usa don't."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«¿Hay un cajero automático en el hotel?»",
+          "a": "<strong>Is there an ATM in the hotel?</strong>"
+         },
+         {
+          "q": "Completa: «The keys are ___ the table» / «I live ___ Valdivia»",
+          "a": "<strong>on</strong> the table · <strong>in</strong> Valdivia."
+         },
+         {
+          "q": "«No hay buses los domingos.»",
+          "a": "<strong>There aren't any buses on Sundays.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -961,6 +1185,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

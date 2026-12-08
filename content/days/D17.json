@@ -1,7 +1,7 @@
 {
  "id": "D17",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Participios irregulares que aparecen en todos los papers",
  "day": 17,
@@ -304,6 +304,233 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D17",
+    "idea": "La pasiva siempre usa el <strong>participio</strong> (tercera forma del verbo). En los regulares es igual al pasado (used–used), pero en muchos irregulares <strong>cambia</strong>: take–took–<strong>taken</strong>, write–wrote–<strong>written</strong>. Usar el pasado en vez del participio es el error más común.",
+    "sections": [
+     {
+      "title": "Las tres formas",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Base",
+         "Pasado",
+         "Participio",
+         "Pasiva"
+        ],
+        "rows": [
+         [
+          "take",
+          "took",
+          "<strong>taken</strong>",
+          "Samples were <strong>taken</strong> every day."
+         ],
+         [
+          "choose",
+          "chose",
+          "<strong>chosen</strong>",
+          "The site was <strong>chosen</strong> for its access."
+         ],
+         [
+          "write",
+          "wrote",
+          "<strong>written</strong>",
+          "The code was <strong>written</strong> in Python."
+         ],
+         [
+          "give",
+          "gave",
+          "<strong>given</strong>",
+          "Participants were <strong>given</strong> a form."
+         ],
+         [
+          "show",
+          "showed",
+          "<strong>shown</strong>",
+          "The results are <strong>shown</strong> in Table 2."
+         ],
+         [
+          "do",
+          "did",
+          "<strong>done</strong>",
+          "The analysis was <strong>done</strong> twice."
+         ],
+         [
+          "see",
+          "saw",
+          "<strong>seen</strong>",
+          "No effect was <strong>seen</strong>."
+         ],
+         [
+          "know",
+          "knew",
+          "<strong>known</strong>",
+          "It is <strong>known</strong> as…"
+         ],
+         [
+          "break",
+          "broke",
+          "<strong>broken</strong>",
+          "The seal was <strong>broken</strong>."
+         ],
+         [
+          "drive",
+          "drove",
+          "<strong>driven</strong>",
+          "Growth is <strong>driven</strong> by demand."
+         ],
+         [
+          "grow",
+          "grew",
+          "<strong>grown</strong>",
+          "Plants were <strong>grown</strong> in pots."
+         ],
+         [
+          "draw",
+          "drew",
+          "<strong>drawn</strong>",
+          "Conclusions were <strong>drawn</strong>."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Irregulares con pasado y participio iguales",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Base",
+         "Pasado = participio",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "find",
+          "found",
+          "No errors were <strong>found</strong>."
+         ],
+         [
+          "make",
+          "made",
+          "Several changes were <strong>made</strong>."
+         ],
+         [
+          "build",
+          "built",
+          "The plant was <strong>built</strong> in 1998."
+         ],
+         [
+          "send",
+          "sent",
+          "The forms were <strong>sent</strong> by email."
+         ],
+         [
+          "hold",
+          "held",
+          "The meeting was <strong>held</strong> online."
+         ],
+         [
+          "keep",
+          "kept",
+          "Samples were <strong>kept</strong> at 4 °C."
+         ],
+         [
+          "set",
+          "set",
+          "The limit was <strong>set</strong> at 50 ppm."
+         ],
+         [
+          "put",
+          "put",
+          "The sensors were <strong>put</strong> in place."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Frases fijas muy usadas",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "The results are shown in Figure 3.",
+          "es": "Los resultados se muestran en la figura 3."
+         },
+         {
+          "en": "The study was carried out in Chile.",
+          "es": "El estudio se llevó a cabo en Chile."
+         },
+         {
+          "en": "The workshop was held in Santiago.",
+          "es": "El taller se realizó en Santiago."
+         },
+         {
+          "en": "As can be seen in Table 1…",
+          "es": "Como se puede ver en la Tabla 1…"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "The samples were took daily.",
+          "good": "The samples were taken daily.",
+          "why": "Pasiva: participio (taken), no pasado (took)."
+         },
+         {
+          "bad": "The code was wrote in Python.",
+          "good": "The code was written in Python.",
+          "why": "Participio: written."
+         },
+         {
+          "bad": "The results are showed in Table 2.",
+          "good": "The results are shown in Table 2.",
+          "why": "Participio preferido: shown."
+         },
+         {
+          "bad": "The meeting was make online.",
+          "good": "The meeting was held online.",
+          "why": "Para eventos: held; y make → made."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Participio de: choose, give, hold",
+          "a": "<strong>chosen, given, held</strong>."
+         },
+         {
+          "q": "«El informe fue escrito por dos ingenieros.»",
+          "a": "<strong>The report was written by two engineers.</strong>"
+         },
+         {
+          "q": "Corrige: «Many mistakes were did.»",
+          "a": "<strong>Many mistakes were made.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -923,6 +1150,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

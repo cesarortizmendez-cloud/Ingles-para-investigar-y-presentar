@@ -1,7 +1,7 @@
 {
  "id": "D01",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Me presento: soy investigador/a",
  "day": 1,
@@ -300,6 +300,211 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D01",
+    "idea": "Una oración en inglés sigue casi siempre el orden <strong>Sujeto + Verbo + Complemento</strong> (SVO), y el sujeto nunca falta. <strong>To be</strong> une el sujeto con lo que es, cómo está o dónde está.",
+    "sections": [
+     {
+      "title": "El orden fijo: S + V + C",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "En español podemos mover las palabras («Llegó el informe», «El informe llegó»). En inglés <strong>el orden indica la función</strong> de cada palabra, por eso casi no se mueve."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Sujeto",
+         "Verbo",
+         "Complemento"
+        ],
+        "rows": [
+         [
+          "The report",
+          "is",
+          "ready."
+         ],
+         [
+          "Our team",
+          "is",
+          "in the second floor lab."
+         ],
+         [
+          "Dr. Rojas",
+          "is",
+          "the head of the department."
+         ],
+         [
+          "It",
+          "is",
+          "important to check the data."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Si no hay un sujeto natural, el inglés usa <strong>it</strong> o <strong>there</strong>: «Es necesario revisar» → <strong>It is</strong> necessary to check. «Hay un error» → <strong>There is</strong> an error."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "To be: am, is, are",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Sujeto",
+         "Afirmativa",
+         "Negativa",
+         "Pregunta"
+        ],
+        "rows": [
+         [
+          "I",
+          "I am (I'm)",
+          "I'm not",
+          "Am I…?"
+         ],
+         [
+          "he / she / it",
+          "is ('s)",
+          "isn't",
+          "Is it…?"
+         ],
+         [
+          "you / we / they",
+          "are ('re)",
+          "aren't",
+          "Are they…?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Para qué se usa to be",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Identidad y cargo",
+          "en": "I am a lecturer at the Faculty of Engineering.",
+          "es": "Soy académico en la Facultad de Ingeniería."
+         },
+         {
+          "case": "Características",
+          "en": "The new model is faster and cheaper.",
+          "es": "El nuevo modelo es más rápido y barato."
+         },
+         {
+          "case": "Estado",
+          "en": "The server is down.",
+          "es": "El servidor está caído."
+         },
+         {
+          "case": "Ubicación",
+          "en": "The samples are in the fridge.",
+          "es": "Las muestras están en el refrigerador."
+         },
+         {
+          "case": "Edad, medidas, precios",
+          "en": "The beam is 6 metres long.",
+          "es": "La viga mide 6 metros."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Adjetivos: antes del sustantivo y sin plural",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "El adjetivo va <strong>antes</strong> del sustantivo (a <strong>new</strong> method) o <strong>después de to be</strong> (the method is <strong>new</strong>). Nunca lleva plural."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "We use a simple method.",
+          "es": "Usamos un método sencillo."
+         },
+         {
+          "en": "These results are important.",
+          "es": "Estos resultados son importantes."
+         },
+         {
+          "en": "It is a long and expensive process.",
+          "es": "Es un proceso largo y caro."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Is important to check the data.",
+          "good": "It is important to check the data.",
+          "why": "Falta el sujeto: it."
+         },
+         {
+          "bad": "The results are importants.",
+          "good": "The results are important.",
+          "why": "Los adjetivos no tienen plural."
+         },
+         {
+          "bad": "a method new",
+          "good": "a new method",
+          "why": "El adjetivo va antes del sustantivo."
+         },
+         {
+          "bad": "Arrived the report.",
+          "good": "The report arrived.",
+          "why": "Primero el sujeto, luego el verbo."
+         },
+         {
+          "bad": "The beam has 6 metres.",
+          "good": "The beam is 6 metres long.",
+          "why": "Las medidas se dicen con to be."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Es difícil medir la humedad.»",
+          "a": "<strong>It is difficult to measure humidity.</strong>"
+         },
+         {
+          "q": "Ordena: «ready / the / are / samples»",
+          "a": "<strong>The samples are ready.</strong>"
+         },
+         {
+          "q": "«Los datos nuevos son útiles.»",
+          "a": "<strong>The new data are useful.</strong> (o is: ver capítulo D26)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -932,6 +1137,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

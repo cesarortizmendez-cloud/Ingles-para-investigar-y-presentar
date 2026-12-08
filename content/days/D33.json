@@ -1,7 +1,7 @@
 {
  "id": "D33",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Situaciones hipotéticas: el segundo condicional",
  "day": 33,
@@ -296,6 +296,179 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D33",
+    "idea": "El <strong>segundo condicional</strong> (<strong>If + pasado simple, would + verbo</strong>) habla de situaciones <strong>hipotéticas o poco probables ahora</strong>: «If we <strong>had</strong> more funding, we <strong>would hire</strong> a technician» (no lo tenemos). El pasado aquí no indica tiempo pasado, sino <strong>irrealidad</strong>.",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "If… (condición irreal)",
+         "Resultado"
+        ],
+        "rows": [
+         [
+          "If + pasado simple",
+          "would / could / might + verbo base"
+         ],
+         [
+          "If we had more time,",
+          "we would test more samples."
+         ],
+         [
+          "If I were the manager,",
+          "I would change the schedule."
+         ],
+         [
+          "If it didn't rain so much,",
+          "the project could finish earlier."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Con to be se recomienda <strong>were</strong> para todas las personas: If I <strong>were</strong>, if it <strong>were</strong> (en conversación se oye «if I was», pero en escritura formal usa were)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Primero frente a segundo condicional",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Primer condicional",
+         "Segundo condicional"
+        ],
+        "rows": [
+         [
+          "Real, posible: If we <strong>get</strong> the grant, we <strong>will hire</strong> a technician.",
+          "Hipotético: If we <strong>got</strong> the grant, we <strong>would hire</strong> a technician. (lo vemos poco probable)"
+         ],
+         [
+          "If it <strong>is</strong> cheaper, we'<strong>ll buy</strong> it.",
+          "If it <strong>were</strong> cheaper, we'<strong>d buy</strong> it. (pero no lo es)"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Usos profesionales y académicos",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Limitaciones de un estudio",
+          "en": "If the sample were larger, the results would be more reliable.",
+          "es": "Si la muestra fuera mayor, los resultados serían más confiables."
+         },
+         {
+          "case": "Consejo cortés",
+          "en": "If I were you, I would check the calibration first.",
+          "es": "Yo que tú, revisaría primero la calibración."
+         },
+         {
+          "case": "Escenario hipotético",
+          "en": "What would happen if the price doubled?",
+          "es": "¿Qué pasaría si el precio se duplicara?"
+         },
+         {
+          "case": "Rechazar con suavidad",
+          "en": "I would help you if I had more time.",
+          "es": "Te ayudaría si tuviera más tiempo."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Would para la cortesía",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Would también suaviza peticiones y opiniones, sin «if»:"
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "I would suggest a different approach.",
+          "es": "Sugeriría otro enfoque."
+         },
+         {
+          "en": "It would be useful to include a control group.",
+          "es": "Sería útil incluir un grupo de control."
+         },
+         {
+          "en": "Would it be possible to extend the deadline?",
+          "es": "¿Sería posible extender el plazo?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "If I would have more time, I would help.",
+          "good": "If I had more time, I would help.",
+          "why": "Después de if: pasado, no would."
+         },
+         {
+          "bad": "If I was you… (en un texto formal)",
+          "good": "If I were you…",
+          "why": "Forma recomendada: were."
+         },
+         {
+          "bad": "If we had more data, we will know.",
+          "good": "If we had more data, we would know.",
+          "why": "Segundo condicional: would."
+         },
+         {
+          "bad": "I would to help you.",
+          "good": "I would help you.",
+          "why": "Después de would, sin «to»."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Si tuviéramos más presupuesto, compraríamos un sensor nuevo.»",
+          "a": "<strong>If we had a bigger budget, we would buy a new sensor.</strong>"
+         },
+         {
+          "q": "Da un consejo: «Yo que tú, hablaría con el proveedor.»",
+          "a": "<strong>If I were you, I would talk to the supplier.</strong>"
+         },
+         {
+          "q": "¿Primero o segundo? Es muy probable que llegue el pedido mañana.",
+          "a": "<strong>Primero</strong>: If the order arrives tomorrow, we will start."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -907,6 +1080,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

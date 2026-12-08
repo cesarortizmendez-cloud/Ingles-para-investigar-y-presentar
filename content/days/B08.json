@@ -1,7 +1,7 @@
 {
  "id": "B08",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Comida, bebida y el restaurante",
  "day": 8,
@@ -300,6 +300,201 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B08",
+    "idea": "Algunos sustantivos se cuentan (<strong>an apple, two apples</strong>) y otros no (<strong>water, rice, information</strong>). <strong>Some</strong> se usa en afirmaciones y ofrecimientos; <strong>any</strong> en negativas y preguntas. Para pedir con cortesía: <strong>I'd like…</strong>",
+    "sections": [
+     {
+      "title": "Contables e incontables",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Contables",
+         "Incontables"
+        ],
+        "rows": [
+         [
+          "¿Tienen plural?",
+          "sí: an egg, three eggs",
+          "no: water, bread, milk, money"
+         ],
+         [
+          "¿Llevan a/an?",
+          "sí: a sandwich",
+          "no: no «a bread», sino some bread / a piece of bread"
+         ],
+         [
+          "Ejemplos",
+          "apple, egg, bottle, cup, chair",
+          "water, rice, sugar, coffee, information, advice, furniture"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Para «contar» un incontable usas un recipiente o unidad: <strong>a cup of</strong> coffee, <strong>a bottle of</strong> water, <strong>a piece of</strong> advice, <strong>a slice of</strong> bread, <strong>a kilo of</strong> rice."
+       },
+       {
+        "type": "note",
+        "items": [
+         "Algunas palabras son incontables en inglés aunque en español no: <strong>information, advice, news, furniture, luggage, equipment</strong>."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Some y any",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Tipo de oración",
+         "Palabra",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "<strong>some</strong>",
+          "There is some milk. I have some apples."
+         ],
+         [
+          "Negativa",
+          "<strong>any</strong>",
+          "There isn't any milk. I don't have any apples."
+         ],
+         [
+          "Pregunta",
+          "<strong>any</strong>",
+          "Is there any milk? Do you have any apples?"
+         ],
+         [
+          "Ofrecer o pedir",
+          "<strong>some</strong>",
+          "Would you like some coffee? Can I have some water?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Pedir con cortesía: I'd like",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "<strong>I'd like</strong> (= I would like) es la forma educada de «quiero»: «I want» suena brusco al pedir."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "I'd like a coffee, please.",
+          "es": "Quisiera un café, por favor."
+         },
+         {
+          "en": "I'd like some information about the tour.",
+          "es": "Quisiera información sobre el tour."
+         },
+         {
+          "en": "Would you like some cake? Yes, please.",
+          "es": "¿Quieres torta? Sí, por favor."
+         },
+         {
+          "en": "How much is the sandwich?",
+          "es": "¿Cuánto cuesta el sándwich?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Pedir en un café",
+          "en": "I'd like a sandwich and a bottle of water, please.",
+          "es": "Quisiera un sándwich y una botella de agua, por favor."
+         },
+         {
+          "case": "Hacer la lista de compras",
+          "en": "We need some eggs, but we don't need any rice.",
+          "es": "Necesitamos huevos, pero no necesitamos arroz."
+         },
+         {
+          "case": "Ofrecer en una reunión",
+          "en": "Would you like some coffee?",
+          "es": "¿Quiere un café?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I'd like an information.",
+          "good": "I'd like some information.",
+          "why": "Information es incontable."
+         },
+         {
+          "bad": "Two breads, please.",
+          "good": "Two pieces of bread, please.",
+          "why": "Bread no tiene plural."
+         },
+         {
+          "bad": "I don't have some money.",
+          "good": "I don't have any money.",
+          "why": "En negativa: any."
+         },
+         {
+          "bad": "I want a coffee.",
+          "good": "I'd like a coffee, please.",
+          "why": "I want es gramatical, pero suena brusco al pedir."
+         },
+         {
+          "bad": "The news are good.",
+          "good": "The news is good.",
+          "why": "News es incontable y va en singular."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "¿some o any? «Is there ___ sugar?» / «There are ___ cookies.»",
+          "a": "<strong>any</strong> sugar (pregunta) · <strong>some</strong> cookies (afirmativa)."
+         },
+         {
+          "q": "Corrige: «Can you give me an advice?»",
+          "a": "<strong>Can you give me some advice?</strong> (o a piece of advice)."
+         },
+         {
+          "q": "Pide un té con cortesía.",
+          "a": "<strong>I'd like a tea, please.</strong> / <strong>Could I have a tea, please?</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -969,6 +1164,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

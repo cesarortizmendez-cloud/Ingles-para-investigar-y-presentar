@@ -1,7 +1,7 @@
 {
  "id": "D09",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Pasado irregular: los verbos clave de la investigación",
  "day": 9,
@@ -300,6 +300,218 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D09",
+    "idea": "Muchos verbos frecuentes son <strong>irregulares</strong>: no usan -ed, tienen una forma propia (find → <strong>found</strong>). La forma es igual para todas las personas. Se aprenden mejor en grupos y dentro de oraciones típicas.",
+    "sections": [
+     {
+      "title": "Los irregulares más útiles en el trabajo",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Base",
+         "Pasado",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "find",
+          "<strong>found</strong>",
+          "We found a clear pattern."
+         ],
+         [
+          "make",
+          "<strong>made</strong>",
+          "We made three changes."
+         ],
+         [
+          "take",
+          "<strong>took</strong>",
+          "The test took two hours."
+         ],
+         [
+          "give",
+          "<strong>gave</strong>",
+          "The supplier gave us a discount."
+         ],
+         [
+          "get",
+          "<strong>got</strong>",
+          "We got good results."
+         ],
+         [
+          "write",
+          "<strong>wrote</strong>",
+          "I wrote the final report."
+         ],
+         [
+          "send",
+          "<strong>sent</strong>",
+          "She sent the data on Monday."
+         ],
+         [
+          "build",
+          "<strong>built</strong>",
+          "They built a prototype."
+         ],
+         [
+          "choose",
+          "<strong>chose</strong>",
+          "We chose a smaller sample."
+         ],
+         [
+          "begin",
+          "<strong>began</strong>",
+          "The project began in May."
+         ],
+         [
+          "show",
+          "<strong>showed</strong> (regular)",
+          "The results showed an increase."
+         ],
+         [
+          "lead",
+          "<strong>led</strong>",
+          "The change led to lower costs."
+         ],
+         [
+          "spend",
+          "<strong>spent</strong>",
+          "We spent six months on it."
+         ],
+         [
+          "run",
+          "<strong>ran</strong>",
+          "We ran the simulation twice."
+         ],
+         [
+          "keep",
+          "<strong>kept</strong>",
+          "We kept the samples at 4 °C."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Aprenderlos por grupos de sonido",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Patrón",
+         "Ejemplos"
+        ],
+        "rows": [
+         [
+          "Igual en las tres formas",
+          "cut–cut, put–put, set–set, cost–cost, read–read (pero se pronuncia «red»)"
+         ],
+         [
+          "-ought / -aught",
+          "buy–bought, think–thought, bring–brought, teach–taught"
+         ],
+         [
+          "-d → -t",
+          "send–sent, spend–spent, build–built, lend–lent"
+         ],
+         [
+          "i → a",
+          "begin–began, run–ran, sit–sat, drink–drank"
+         ],
+         [
+          "-ew",
+          "know–knew, grow–grew, draw–drew, fly–flew"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Contar cómo hiciste un estudio",
+          "en": "We chose two sawmills, took 40 samples and found significant differences.",
+          "es": "Elegimos dos aserraderos, tomamos 40 muestras y encontramos diferencias significativas."
+         },
+         {
+          "case": "Informar a tu jefe",
+          "en": "I sent the quote and they made an offer.",
+          "es": "Envié la cotización y ellos hicieron una oferta."
+         },
+         {
+          "case": "Contar tu trayectoria",
+          "en": "I began my career in a small company and then led a team of ten.",
+          "es": "Empecé mi carrera en una empresa pequeña y después dirigí un equipo de diez."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "We finded a problem.",
+          "good": "We found a problem.",
+          "why": "Find es irregular."
+         },
+         {
+          "bad": "She writed the report.",
+          "good": "She wrote the report.",
+          "why": "Write → wrote."
+         },
+         {
+          "bad": "The test taked two hours.",
+          "good": "The test took two hours.",
+          "why": "Take → took."
+         },
+         {
+          "bad": "I thinked about it.",
+          "good": "I thought about it.",
+          "why": "Think → thought."
+         },
+         {
+          "bad": "We maked a mistake.",
+          "good": "We made a mistake.",
+          "why": "Make → made."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Pasado de: bring, choose, lead",
+          "a": "<strong>brought, chose, led</strong>."
+         },
+         {
+          "q": "«Construimos un prototipo y lo enviamos al cliente.»",
+          "a": "<strong>We built a prototype and sent it to the client.</strong>"
+         },
+         {
+          "q": "¿Cómo se pronuncia «read» en pasado?",
+          "a": "Como «<strong>red</strong>», aunque se escribe igual."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -933,6 +1145,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

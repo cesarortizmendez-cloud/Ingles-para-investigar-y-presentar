@@ -1,7 +1,7 @@
 {
  "id": "B16",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Ayer y el fin de semana: was / were",
  "day": 16,
@@ -300,6 +300,173 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B16",
+    "idea": "El pasado de to be tiene dos formas: <strong>was</strong> (I, he, she, it) y <strong>were</strong> (you, we, they). Se usa para decir dónde estabas, cómo eras o cómo estuvo algo.",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "I / he / she / it",
+         "you / we / they"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "<strong>was</strong>",
+          "<strong>were</strong>"
+         ],
+         [
+          "Negativa",
+          "<strong>wasn't</strong> (was not)",
+          "<strong>weren't</strong> (were not)"
+         ],
+         [
+          "Pregunta",
+          "<strong>Was</strong> he…?",
+          "<strong>Were</strong> you…?"
+         ],
+         [
+          "Respuesta corta",
+          "Yes, I was. / No, it wasn't.",
+          "Yes, we were. / No, they weren't."
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Igual que en presente, to be <strong>no usa did</strong> en preguntas ni negativas: «<strong>Were</strong> you at home?» (no «Did you were…»)."
+       }
+      ]
+     },
+     {
+      "title": "Expresiones de tiempo pasado",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Expresión",
+         "Español"
+        ],
+        "rows": [
+         [
+          "<strong>yesterday</strong>",
+          "ayer"
+         ],
+         [
+          "<strong>last</strong> night / week / year / Monday",
+          "anoche / la semana pasada / el año pasado / el lunes pasado"
+         ],
+         [
+          "two days <strong>ago</strong>",
+          "hace dos días (ago va <strong>después</strong>)"
+         ],
+         [
+          "<strong>in</strong> 2019 · <strong>on</strong> Monday",
+          "en 2019 · el lunes"
+         ],
+         [
+          "<strong>when</strong> I was a child",
+          "cuando era niño"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Dónde estabas",
+          "en": "I was at a conference in Lima last week.",
+          "es": "La semana pasada estuve en un congreso en Lima."
+         },
+         {
+          "case": "Cómo estuvo algo",
+          "en": "The meeting was long, but it was useful.",
+          "es": "La reunión fue larga, pero útil."
+         },
+         {
+          "case": "Recuerdos",
+          "en": "When I was a child, my school was very small.",
+          "es": "Cuando era niño, mi colegio era muy pequeño."
+         },
+         {
+          "case": "Hay en pasado",
+          "en": "There was a problem with the server. There were twenty people.",
+          "es": "Hubo un problema con el servidor. Había veinte personas."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "We was tired.",
+          "good": "We were tired.",
+          "why": "Con we, you, they: were."
+         },
+         {
+          "bad": "Did you were at home?",
+          "good": "Were you at home?",
+          "why": "To be no usa did."
+         },
+         {
+          "bad": "I born in 1990.",
+          "good": "I was born in 1990.",
+          "why": "Nacer se dice «was/were born»."
+         },
+         {
+          "bad": "before two days",
+          "good": "two days ago",
+          "why": "«Hace» + tiempo se dice con ago al final."
+         },
+         {
+          "bad": "There were a problem.",
+          "good": "There was a problem.",
+          "why": "Singular: there was."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«¿Dónde estabas ayer?»",
+          "a": "<strong>Where were you yesterday?</strong>"
+         },
+         {
+          "q": "«La película no fue buena.»",
+          "a": "<strong>The film wasn't good.</strong>"
+         },
+         {
+          "q": "«Nací en Temuco.»",
+          "a": "<strong>I was born in Temuco.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -949,6 +1116,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

@@ -1,0 +1,328 @@
+#! Nivel A1 · capítulos B01–B09
+
+@@ B01
+idea: En inglés **la oración siempre lleva sujeto** (I, you, he…). El verbo **to be** significa a la vez «ser» y «estar», y solo tiene tres formas en presente: **am, is, are**.
+## Los pronombres sujeto
+p: El pronombre sujeto dice **quién** hace la acción. En español lo podemos omitir («Soy Tomás») porque el verbo ya indica la persona; en inglés el verbo casi no cambia, así que **el pronombre es obligatorio**.
+h: Pronombre | Significado | Ojo con…
+t: **I** | yo | siempre con mayúscula, aunque esté a mitad de la oración
+t: **you** | tú, usted, ustedes | la misma palabra para singular, plural, formal e informal
+t: **he** | él | solo personas (y a veces mascotas)
+t: **she** | ella | solo personas
+t: **it** | eso (cosas, animales, ideas) | no tiene equivalente en español: «Es grande» → **It is big.**
+t: **we** | nosotros, nosotras |
+t: **they** | ellos, ellas | también para cosas en plural
+## Las formas de to be
+h: Forma completa | Contracción (al hablar) | Español
+t: I **am** | I'm | yo soy / estoy
+t: you **are** | you're | tú eres / estás; usted es; ustedes son
+t: he / she / it **is** | he's / she's / it's | él / ella es / está; eso es
+t: we **are** | we're | somos / estamos
+t: they **are** | they're | son / están
+p: Truco para recordarlo: **am** va solo con I; **is** con una sola persona o cosa (he, she, it, Linda, the airport); **are** con todo lo demás (you, we, they, plurales).
+n: Las contracciones (I'm, she's) son lo normal al hablar y en mensajes. En un informe formal se escriben completas (I am, she is).
+## Ser y estar: una sola palabra
+p: To be cubre los dos verbos del español. El contexto aclara el significado:
+e: I am an engineer. = Soy ingeniero. (identidad, profesión)
+e: I am tired. = Estoy cansado. (estado)
+e: The lab is on the second floor. = El laboratorio está en el segundo piso. (ubicación)
+e: It is cold today. = Hoy hace frío. (clima: «it» como sujeto vacío)
+e: I am 35 years old. = Tengo 35 años. (¡la edad va con to be, no con have!)
+## Casos de uso
+u: Presentarte = Hello, I'm Tomás. I'm an engineer from Chile. = Hola, soy Tomás. Soy ingeniero de Chile.
+u: Presentar a otra persona = This is Linda. She's my colleague. = Ella es Linda. Es mi colega.
+u: Decir cómo estás = I'm fine, thanks. And you? = Bien, gracias. ¿Y tú?
+u: Hablar de una cosa = It's a big airport. = Es un aeropuerto grande.
+u: Hablar de un grupo = We're from the University of Concepción. = Somos de la Universidad de Concepción.
+## Errores típicos de hispanohablantes
+x: Am Tomás. => I am Tomás. = Falta el sujeto. En inglés nunca se omite.
+x: Is my friend. => He is my friend. = Hay que decir quién: he, she o it.
+x: Is cold. => It is cold. = Para el clima y la hora se usa «it» como sujeto.
+x: I have 35 years. => I am 35 years old. = La edad se dice con to be.
+x: i am an engineer. => I am an engineer. = «I» va siempre con mayúscula.
+x: They is engineers. => They are engineers. = Con they siempre are.
+## Compruébalo tú
+q: ¿Cómo dices «Es tarde»? => **It is late.** (o It's late.) «It» es el sujeto vacío.
+q: Completa: «Linda and I ___ colleagues.» => **are**: Linda and I = we → are.
+q: ¿Cómo dices «Tengo 40 años»? => **I am 40 years old.** (o simplemente I'm 40.)
+q: ¿Qué pronombre usas para «el laboratorio»? => **it**: The lab is new → It is new.
+
+@@ B02
+idea: Para negar con to be solo agregas **not** después del verbo. Para preguntar, **inviertes el orden**: el verbo va antes del sujeto (**Are you…?**). No se usa do/does con to be.
+## Oraciones negativas
+p: Pones **not** justo después de am / is / are. Al hablar casi siempre se contrae.
+h: Completa | Contracción frecuente | Español
+t: I am **not** | I'm not | no soy / no estoy
+t: you are **not** | you aren't · you're not | no eres / no estás
+t: he / she / it is **not** | he isn't · it's not | no es / no está
+t: we / they are **not** | we aren't · they're not | no somos / no son
+n: Con I no existe «amn't»: se dice **I'm not**.
+## Preguntas de sí o no
+p: Cambias el orden: **verbo + sujeto + resto + ?**. En español solo cambia la entonación; en inglés cambia el orden.
+h: Afirmación | Pregunta
+t: You are a student. | **Are you** a student?
+t: She is from Peru. | **Is she** from Peru?
+t: They are at the hotel. | **Are they** at the hotel?
+p: Las respuestas cortas repiten el verbo: **Yes, I am. / No, I'm not. · Yes, she is. / No, she isn't.**
+n: En una respuesta corta afirmativa **no se contrae**: «Yes, I am» (nunca «Yes, I'm»).
+## Preguntas con palabra interrogativa
+p: Orden: **palabra interrogativa + am/is/are + sujeto**.
+e: What is your name? = ¿Cómo te llamas? (lit. ¿Cuál es tu nombre?)
+e: Where are you from? = ¿De dónde eres?
+e: How old is she? = ¿Cuántos años tiene ella?
+e: What is your phone number? = ¿Cuál es tu número de teléfono?
+e: How do you spell that? = ¿Cómo se escribe eso? (esta lleva do porque el verbo es spell)
+## Casos de uso
+u: Confirmar datos en una recepción = Are you Mr. Muñoz? Yes, I am. = ¿Es usted el señor Muñoz? Sí, soy yo.
+u: Corregir un dato = No, I'm not from Spain. I'm from Chile. = No, no soy de España. Soy de Chile.
+u: Llenar un formulario hablando = What's your email address? = ¿Cuál es tu correo?
+u: Preguntar por alguien = Is Dr. Smith in her office? = ¿Está la Dra. Smith en su oficina?
+## Errores típicos de hispanohablantes
+x: You are a student? => Are you a student? = En inglés la pregunta exige invertir el orden, no solo la entonación.
+x: Do you are from Chile? => Are you from Chile? = Con to be no se usa do.
+x: I no am tired. => I am not tired. = La negación es not y va después de am/is/are.
+x: Yes, I'm. => Yes, I am. = La respuesta corta afirmativa no se contrae.
+x: Where you are from? => Where are you from? = Después de la palabra interrogativa va el verbo, luego el sujeto.
+## Compruébalo tú
+q: Haz la pregunta: «They are engineers.» => **Are they engineers?**
+q: Niega: «She is my boss.» => **She isn't my boss.** (o She's not my boss.)
+q: Responde corto y negativo: «Are you tired?» => **No, I'm not.**
+
+@@ B03
+idea: Antes de un sustantivo singular contable va **a** o **an** (según el **sonido** de la palabra siguiente). El plural casi siempre agrega **-s**. Para señalar se usan **this/that** (singular) y **these/those** (plural).
+## A o an
+p: Las dos significan «un / una». La elección depende del **sonido** con que empieza la palabra siguiente, no de la letra.
+h: Regla | Ejemplos
+t: **a** + sonido de consonante | a book, a laptop, **a university** (suena «yu»), **a European** project
+t: **an** + sonido de vocal | an engineer, an office, an apple, **an hour** (la h no suena), **an MBA** (suena «em»)
+n: En inglés **la profesión lleva artículo**: I'm **an** engineer (en español: «Soy ingeniero», sin artículo).
+## El plural
+h: Terminación | Regla | Ejemplos
+t: la mayoría | + **s** | book → books, laptop → laptops
+t: -s, -sh, -ch, -x | + **es** | class → classes, box → boxes, watch → watches
+t: consonante + y | y → **ies** | city → cities, country → countries
+t: vocal + y | + s | day → days, key → keys
+t: irregulares | cambian | man → men, woman → women, child → children, person → **people**
+p: Los adjetivos **nunca llevan plural**: two **big** rooms (no «bigs rooms»).
+## This, that, these, those
+h: | Cerca de mí | Lejos de mí
+t: **Singular** | **this** (este, esta, esto) | **that** (ese, aquel, eso)
+t: **Plural** | **these** (estos, estas) | **those** (esos, aquellos)
+e: This is my office. = Esta es mi oficina.
+e: That building is the library. = Ese edificio es la biblioteca.
+e: These keys are for the lab. = Estas llaves son del laboratorio.
+e: Those students are from Brazil. = Esos estudiantes son de Brasil.
+## Casos de uso
+u: Mostrar tu lugar de trabajo = This is my desk, and these are my notes. = Este es mi escritorio y estos son mis apuntes.
+u: Pedir algo que ves = Can I have that one, please? = ¿Me da ese, por favor?
+u: Decir tu profesión = She's an architect and he's a teacher. = Ella es arquitecta y él es profesor.
+u: Hablar por teléfono = Hello, this is Tomás. = Hola, habla Tomás.
+## Errores típicos de hispanohablantes
+x: I am engineer. => I am an engineer. = La profesión en singular lleva a/an.
+x: a hour => an hour = La h de hour no se pronuncia: empieza con sonido vocal.
+x: an university => a university = University suena «yu-»: sonido de consonante.
+x: This books are new. => These books are new. = Con plural: these/those.
+x: two greens chairs => two green chairs = Los adjetivos no tienen plural.
+x: peoples => people = People ya es plural (personas).
+## Compruébalo tú
+q: ¿a o an? «___ idea», «___ user», «___ honest answer» => **an** idea, **a** user (suena «yu»), **an** honest answer (h muda).
+q: Plural de: city, box, child => **cities, boxes, children**.
+q: Pasa al plural: «That is my key.» => **Those are my keys.**
+
+@@ B04
+idea: Para decir de quién es algo se usan los **adjetivos posesivos** (my, your, his, her…) antes del sustantivo, o **'s** después del nombre del dueño: **Linda's car** = el auto de Linda.
+## Adjetivos posesivos
+h: Sujeto | Posesivo | Español | Ejemplo
+t: I | **my** | mi, mis | my sister, my sisters
+t: you | **your** | tu, su (de usted), su (de ustedes) | your office
+t: he | **his** | su (de él) | his wife
+t: she | **her** | su (de ella) | her husband
+t: it | **its** | su (de una cosa) | The company and its workers
+t: we | **our** | nuestro/a/os/as | our project
+t: they | **their** | su (de ellos) | their children
+p: El posesivo **no cambia** si la cosa poseída es plural: my brother, **my** brothers. Lo que cambia es **el dueño**: si es hombre, his; si es mujer, her.
+n: El español «su» es ambiguo; el inglés no: «su libro» puede ser **his** book, **her** book, **your** book o **their** book.
+## El 's (genitivo sajón)
+p: En vez de «el libro **de** Tomás», el inglés pone primero al dueño + **'s** + la cosa: **Tomás's book**.
+h: Caso | Forma | Ejemplo
+t: dueño singular | + **'s** | my brother**'s** car (el auto de mi hermano)
+t: dueño plural terminado en s | solo **'** | my parents**'** house (la casa de mis padres)
+t: plural irregular | + **'s** | the children**'s** room
+t: dos dueños juntos | 's al final | Tomás and Ana**'s** son
+n: No confundas: **it's** = it is · **its** = su (de una cosa). The lab has its own budget.
+## Hablar de la familia
+e: This is my sister. Her name is Carla. = Esta es mi hermana. Se llama Carla.
+e: My father's name is Jorge. = Mi papá se llama Jorge.
+e: Their son is an engineer. = Su hijo (de ellos) es ingeniero.
+## Casos de uso
+u: Presentar a tu familia = These are my parents, and this is my brother's daughter. = Estos son mis padres y esta es la hija de mi hermano.
+u: Aclarar de quién es algo = Is this your laptop? No, it's Linda's. = ¿Es tu notebook? No, es de Linda.
+u: Hablar de una institución = The university and its students = La universidad y sus estudiantes.
+## Errores típicos de hispanohablantes
+x: Linda and his husband => Linda and her husband = El posesivo concuerda con el dueño (Linda → her), no con la cosa.
+x: mys books => my books = El posesivo nunca va en plural.
+x: the car of my brother => my brother's car = Con personas se prefiere 's.
+x: The company changed it's logo. => The company changed its logo. = Its (posesivo) no lleva apóstrofo.
+x: Is the house of Ana. => It's Ana's house. = Falta el sujeto y se usa 's.
+## Compruébalo tú
+q: «Carmen y su hijo» => **Carmen and her son** (Carmen es mujer → her).
+q: «El laboratorio de los ingenieros» => **the engineers' lab** (plural en -s → solo apóstrofo).
+q: ¿its o it's? «___ a good idea» / «the city and ___ history» => **It's** a good idea · the city and **its** history.
+
+@@ B06
+idea: El **presente simple** sirve para rutinas, hábitos y hechos. Con I, you, we, they el verbo va **tal cual** (I work). Para la hora y el tiempo: **at** (hora exacta), **on** (días y fechas), **in** (meses, años, partes del día).
+## Cómo se forma (I, you, we, they)
+p: Con estos sujetos el verbo queda en su forma base, sin cambios.
+h: Sujeto | Verbo | Ejemplo
+t: I | work | I work at a university.
+t: you | live | You live in Santiago.
+t: we | start | We start at 8.
+t: they | have | They have lunch at one.
+p: La negación se hace con **don't** + verbo: I **don't** work on Sundays. La pregunta con **Do** al inicio: **Do** you work on Saturdays? (Lo verás en detalle en el capítulo siguiente).
+## Cuándo se usa
+u: Rutina diaria = I get up at six and I take the bus. = Me levanto a las seis y tomo el bus.
+u: Hábitos de trabajo = We have a meeting every Monday. = Tenemos reunión todos los lunes.
+u: Hechos permanentes = They live in Valparaíso. = Viven en Valparaíso.
+u: Horarios = The lab opens at nine. = El laboratorio abre a las nueve.
+n: El presente simple **no** se usa para lo que está pasando en este momento; para eso está el presente continuo (capítulo B13).
+## At, on, in para el tiempo
+h: Preposición | Se usa con | Ejemplos
+t: **at** | hora exacta, momentos puntuales | at 7:30, at noon, at night, at the weekend (británico)
+t: **on** | días y fechas | on Monday, on Mondays, on March 5th, on my birthday
+t: **in** | meses, años, estaciones, partes del día | in May, in 2026, in summer, in the morning, in the afternoon
+p: Piensa en un embudo: **in** es lo más amplio (un mes, un año), **on** es un día, **at** es un punto exacto.
+n: Excepciones útiles: **at night** (no «in the night»), **on Monday morning** (día + parte del día → on).
+## Decir la hora
+e: It's eight o'clock. = Son las ocho en punto.
+e: It's half past nine. = Son las nueve y media.
+e: It's a quarter to five. = Son un cuarto para las cinco.
+e: The class starts at 10:15 (ten fifteen). = La clase empieza a las 10:15.
+## Errores típicos de hispanohablantes
+x: I work in Monday. => I work on Monday. = Con días se usa on.
+x: The meeting is in 3 o'clock. => The meeting is at 3 o'clock. = Hora exacta: at.
+x: I am work at a hospital. => I work at a hospital. = No se mezcla am con otro verbo en presente simple.
+x: in the night => at night = Expresión fija.
+x: We start the class at the 8. => We start the class at 8. = Las horas no llevan artículo.
+## Compruébalo tú
+q: Completa: «I have English class ___ Tuesdays ___ 6 p.m.» => **on** Tuesdays **at** 6 p.m.
+q: Completa: «I was born ___ 1985, ___ July.» => **in** 1985, **in** July.
+q: ¿Cómo dices «Trabajamos en la mañana»? => **We work in the morning.**
+
+@@ B07
+idea: Con **he, she, it** (una persona o cosa) el verbo en presente lleva **-s**: she work**s**. Para negar y preguntar se usa **does / doesn't**, y entonces el verbo **pierde** la -s.
+## La -s de la tercera persona
+h: Terminación del verbo | Regla | Ejemplos
+t: la mayoría | + **s** | work → works, live → lives, start → starts
+t: -s, -sh, -ch, -x, -o | + **es** | watch → watches, finish → finishes, go → goes, do → does
+t: consonante + y | y → **ies** | study → studies, try → tries
+t: vocal + y | + s | play → plays
+t: irregular | | **have → has**
+p: La -s va con **cualquier sujeto singular**: Linda works, my brother lives, the machine stops, it rains.
+## Negativas y preguntas: do y does
+h: | I / you / we / they | he / she / it
+t: Afirmativa | I **work** | She **works**
+t: Negativa | I **don't** work | She **doesn't** work
+t: Pregunta | **Do** you work? | **Does** she work?
+t: Respuesta corta | Yes, I do. / No, I don't. | Yes, she does. / No, she doesn't.
+n: La -s aparece **una sola vez**: si está en does, el verbo queda limpio. «Does she work**s**?» es incorrecto.
+## Preguntas con palabra interrogativa
+e: Where does she live? = ¿Dónde vive ella?
+e: What time does the shop open? = ¿A qué hora abre la tienda?
+e: What does your husband do? = ¿A qué se dedica tu esposo?
+e: How do you get to work? = ¿Cómo llegas al trabajo?
+## Casos de uso
+u: Describir la rutina de otra persona = My wife teaches math and she gets up at six. = Mi esposa enseña matemáticas y se levanta a las seis.
+u: Hablar de una máquina o sistema = The pump starts automatically and stops at 5 bar. = La bomba parte sola y se detiene a 5 bar.
+u: Preguntar por el trabajo = What does he do? He's a nurse. = ¿A qué se dedica? Es enfermero.
+## Pronunciación de la -s
+h: Sonido | Cuándo | Ejemplos
+t: /s/ | después de p, t, k, f | works, stops, gets
+t: /z/ | después de sonidos sonoros y vocales | lives, plays, goes
+t: /ɪz/ (una sílaba más) | después de s, sh, ch, x, z, ge | watches, finishes, uses, changes
+## Errores típicos de hispanohablantes
+x: She work in a bank. => She works in a bank. = Con she falta la -s.
+x: He don't like coffee. => He doesn't like coffee. = Con he/she/it: doesn't.
+x: Does she works here? => Does she work here? = Después de does el verbo va sin -s.
+x: She haves two children. => She has two children. = Have es irregular: has.
+x: Where she lives? => Where does she live? = Falta el auxiliar does.
+## Compruébalo tú
+q: Completa con el verbo «study»: «My son ___ engineering.» => **studies**.
+q: Haz la pregunta: «Tomás works on Saturdays.» => **Does Tomás work on Saturdays?**
+q: Niega: «The bus stops here.» => **The bus doesn't stop here.**
+
+@@ B08
+idea: Algunos sustantivos se cuentan (**an apple, two apples**) y otros no (**water, rice, information**). **Some** se usa en afirmaciones y ofrecimientos; **any** en negativas y preguntas. Para pedir con cortesía: **I'd like…**
+## Contables e incontables
+h: | Contables | Incontables
+t: ¿Tienen plural? | sí: an egg, three eggs | no: water, bread, milk, money
+t: ¿Llevan a/an? | sí: a sandwich | no: no «a bread», sino some bread / a piece of bread
+t: Ejemplos | apple, egg, bottle, cup, chair | water, rice, sugar, coffee, information, advice, furniture
+p: Para «contar» un incontable usas un recipiente o unidad: **a cup of** coffee, **a bottle of** water, **a piece of** advice, **a slice of** bread, **a kilo of** rice.
+n: Algunas palabras son incontables en inglés aunque en español no: **information, advice, news, furniture, luggage, equipment**.
+## Some y any
+h: Tipo de oración | Palabra | Ejemplo
+t: Afirmativa | **some** | There is some milk. I have some apples.
+t: Negativa | **any** | There isn't any milk. I don't have any apples.
+t: Pregunta | **any** | Is there any milk? Do you have any apples?
+t: Ofrecer o pedir | **some** | Would you like some coffee? Can I have some water?
+## Pedir con cortesía: I'd like
+p: **I'd like** (= I would like) es la forma educada de «quiero»: «I want» suena brusco al pedir.
+e: I'd like a coffee, please. = Quisiera un café, por favor.
+e: I'd like some information about the tour. = Quisiera información sobre el tour.
+e: Would you like some cake? Yes, please. = ¿Quieres torta? Sí, por favor.
+e: How much is the sandwich? = ¿Cuánto cuesta el sándwich?
+## Casos de uso
+u: Pedir en un café = I'd like a sandwich and a bottle of water, please. = Quisiera un sándwich y una botella de agua, por favor.
+u: Hacer la lista de compras = We need some eggs, but we don't need any rice. = Necesitamos huevos, pero no necesitamos arroz.
+u: Ofrecer en una reunión = Would you like some coffee? = ¿Quiere un café?
+## Errores típicos de hispanohablantes
+x: I'd like an information. => I'd like some information. = Information es incontable.
+x: Two breads, please. => Two pieces of bread, please. = Bread no tiene plural.
+x: I don't have some money. => I don't have any money. = En negativa: any.
+x: I want a coffee. => I'd like a coffee, please. = I want es gramatical, pero suena brusco al pedir.
+x: The news are good. => The news is good. = News es incontable y va en singular.
+## Compruébalo tú
+q: ¿some o any? «Is there ___ sugar?» / «There are ___ cookies.» => **any** sugar (pregunta) · **some** cookies (afirmativa).
+q: Corrige: «Can you give me an advice?» => **Can you give me some advice?** (o a piece of advice).
+q: Pide un té con cortesía. => **I'd like a tea, please.** / **Could I have a tea, please?**
+
+@@ B09
+idea: Los **adverbios de frecuencia** (always, usually, sometimes, never…) van **antes del verbo principal** pero **después de to be**. Para gustos se usa **like / love / hate + verbo-ing**.
+## La escala de frecuencia
+h: Adverbio | Español | Frecuencia aproximada
+t: **always** | siempre | 100 %
+t: **usually** | normalmente | 80 %
+t: **often** | a menudo | 60 %
+t: **sometimes** | a veces | 40 %
+t: **rarely / seldom** | rara vez | 10 %
+t: **never** | nunca | 0 %
+## Dónde va el adverbio
+h: Caso | Posición | Ejemplo
+t: verbo normal | **antes** del verbo | I **usually** take the bus.
+t: verbo to be | **después** de am/is/are | She is **always** on time.
+t: con auxiliar | entre auxiliar y verbo | I don't **often** cook. · Do you **ever** work late?
+p: Las expresiones largas van **al final**: every day, once a week, twice a month, three times a year.
+e: I go to the gym three times a week. = Voy al gimnasio tres veces por semana.
+n: **Never** ya es negativo: «I never drink coffee» (no «I don't never…»).
+## Gustos: like, love, hate + -ing
+h: Verbo | Español | Ejemplo
+t: **love** | me encanta | I love reading.
+t: **like / enjoy** | me gusta / disfruto | I like cooking. She enjoys swimming.
+t: **don't mind** | no me molesta | I don't mind waiting.
+t: **don't like** | no me gusta | I don't like driving at night.
+t: **hate** | odio, detesto | He hates getting up early.
+p: Después de estos verbos, la actividad va con **-ing**. Ojo: en inglés la persona que siente el gusto es el **sujeto**: «Me gusta» = **I like**.
+## Casos de uso
+u: Describir tu semana = I usually work from home on Fridays. = Normalmente trabajo desde casa los viernes.
+u: Hablar de tiempo libre = I love hiking, but I never go alone. = Me encanta hacer senderismo, pero nunca voy solo.
+u: Preguntar por hábitos = How often do you go to the cinema? = ¿Con qué frecuencia vas al cine?
+## Errores típicos de hispanohablantes
+x: I take always the bus. => I always take the bus. = El adverbio va antes del verbo principal.
+x: She always is late. => She is always late. = Con to be, después del verbo.
+x: Me like football. => I like football. = El sujeto es I.
+x: I like swim. => I like swimming. = Después de like/love/hate: -ing.
+x: I don't never eat meat. => I never eat meat. = No se usan dos negaciones.
+## Compruébalo tú
+q: Ordena: «late / is / he / never» => **He is never late.**
+q: Ordena: «coffee / I / drink / sometimes» => **I sometimes drink coffee.**
+q: ¿Cómo dices «A ella le encanta cocinar»? => **She loves cooking.**

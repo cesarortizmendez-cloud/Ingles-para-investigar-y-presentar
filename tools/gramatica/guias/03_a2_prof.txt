@@ -1,0 +1,209 @@
+#! Nivel A2 (registro profesional) · capítulos D01–D06
+
+@@ D01
+idea: Una oración en inglés sigue casi siempre el orden **Sujeto + Verbo + Complemento** (SVO), y el sujeto nunca falta. **To be** une el sujeto con lo que es, cómo está o dónde está.
+## El orden fijo: S + V + C
+p: En español podemos mover las palabras («Llegó el informe», «El informe llegó»). En inglés **el orden indica la función** de cada palabra, por eso casi no se mueve.
+h: Sujeto | Verbo | Complemento
+t: The report | is | ready.
+t: Our team | is | in the second floor lab.
+t: Dr. Rojas | is | the head of the department.
+t: It | is | important to check the data.
+n: Si no hay un sujeto natural, el inglés usa **it** o **there**: «Es necesario revisar» → **It is** necessary to check. «Hay un error» → **There is** an error.
+## To be: am, is, are
+h: Sujeto | Afirmativa | Negativa | Pregunta
+t: I | I am (I'm) | I'm not | Am I…?
+t: he / she / it | is ('s) | isn't | Is it…?
+t: you / we / they | are ('re) | aren't | Are they…?
+## Para qué se usa to be
+u: Identidad y cargo = I am a lecturer at the Faculty of Engineering. = Soy académico en la Facultad de Ingeniería.
+u: Características = The new model is faster and cheaper. = El nuevo modelo es más rápido y barato.
+u: Estado = The server is down. = El servidor está caído.
+u: Ubicación = The samples are in the fridge. = Las muestras están en el refrigerador.
+u: Edad, medidas, precios = The beam is 6 metres long. = La viga mide 6 metros.
+## Adjetivos: antes del sustantivo y sin plural
+p: El adjetivo va **antes** del sustantivo (a **new** method) o **después de to be** (the method is **new**). Nunca lleva plural.
+e: We use a simple method. = Usamos un método sencillo.
+e: These results are important. = Estos resultados son importantes.
+e: It is a long and expensive process. = Es un proceso largo y caro.
+## Errores típicos de hispanohablantes
+x: Is important to check the data. => It is important to check the data. = Falta el sujeto: it.
+x: The results are importants. => The results are important. = Los adjetivos no tienen plural.
+x: a method new => a new method = El adjetivo va antes del sustantivo.
+x: Arrived the report. => The report arrived. = Primero el sujeto, luego el verbo.
+x: The beam has 6 metres. => The beam is 6 metres long. = Las medidas se dicen con to be.
+## Compruébalo tú
+q: «Es difícil medir la humedad.» => **It is difficult to measure humidity.**
+q: Ordena: «ready / the / are / samples» => **The samples are ready.**
+q: «Los datos nuevos son útiles.» => **The new data are useful.** (o is: ver capítulo D26)
+
+@@ D02
+idea: El **presente simple** describe hábitos, procesos que se repiten, horarios y **hechos que son verdad en general**. Con he/she/it el verbo lleva **-s**.
+## Cómo se forma
+h: Sujeto | Verbo | Ejemplo
+t: I / you / we / they | forma base | We **test** every sample.
+t: he / she / it | base + **-s / -es** | The system **records** the temperature.
+p: Reglas de la -s: works · watches, fixes, goes · studies (consonante + y) · has (irregular).
+## Cuándo se usa
+u: Hábitos y rutinas = I check my email at eight. = Reviso mi correo a las ocho.
+u: Hechos y verdades generales = Steel expands when it heats up. = El acero se dilata cuando se calienta.
+u: Funcionamiento de un sistema = The sensor measures the flow and sends the data to the server. = El sensor mide el caudal y envía los datos al servidor.
+u: Descripción de tu trabajo = My team designs water treatment plants. = Mi equipo diseña plantas de tratamiento de agua.
+u: Horarios y programas = The seminar starts at 3 p.m. = El seminario empieza a las 15:00.
+n: En documentos técnicos y manuales, el presente simple es el tiempo principal: describe cómo funcionan las cosas.
+## Palabras que lo acompañan
+h: Expresión | Posición | Ejemplo
+t: always, usually, often, sometimes, never | antes del verbo | We usually meet on Mondays.
+t: every day / week, once a month | al final | The system updates every hour.
+t: in general, normally, as a rule | al inicio | In general, the process takes two days.
+## Errores típicos de hispanohablantes
+x: The machine stop automatically. => The machine stops automatically. = Sujeto singular: -s.
+x: She is work in the lab. => She works in the lab. = No se combina is con otro verbo en presente.
+x: I am agree. => I agree. = Agree es un verbo, no un adjetivo.
+x: The water boil at 100 °C. => The water boils at 100 °C. = Hecho general con sujeto singular: -s.
+x: He haves a meeting. => He has a meeting. = Have → has.
+## Compruébalo tú
+q: Completa con «depend»: «The result ___ on the temperature.» => **depends**.
+q: Describe: «El programa calcula la carga y muestra un gráfico.» => **The program calculates the load and shows a graph.**
+q: ¿Por qué «Water boils at 100 °C» va en presente simple? => Porque es un **hecho general**, siempre verdadero.
+
+@@ D03
+idea: Las preguntas y negativas del presente simple necesitan un auxiliar: **do / does** y **don't / doesn't**. Cuando aparece el auxiliar, el verbo principal queda **en forma base** (sin -s).
+## Tabla completa
+h: | I / you / we / they | he / she / it
+t: Afirmativa | We **use** Python. | She **uses** Python.
+t: Negativa | We **don't use** Python. | She **doesn't use** Python.
+t: Pregunta sí/no | **Do** you **use** Python? | **Does** she **use** Python?
+t: Respuesta corta | Yes, we do. / No, we don't. | Yes, she does. / No, she doesn't.
+t: Pregunta Wh- | What do you use? | What does she use?
+n: La -s pasa al auxiliar: does**n't** work, **does** it work? El verbo principal nunca la repite.
+## Preguntas útiles en el trabajo
+e: What do you do? = ¿A qué te dedicas?
+e: Where do you work? = ¿Dónde trabajas?
+e: What does this button do? = ¿Para qué sirve este botón?
+e: How often do you calibrate the sensors? = ¿Cada cuánto calibran los sensores?
+e: Does it work with Windows? = ¿Funciona con Windows?
+e: What does «throughput» mean? = ¿Qué significa «throughput»?
+## Negar con precisión
+u: Describir una limitación = The software doesn't support large files. = El software no admite archivos grandes.
+u: Aclarar tu trabajo = I don't teach; I do research. = No hago clases; investigo.
+u: Señalar un problema = The pump doesn't start. = La bomba no parte.
+p: **Do** también es un verbo normal (hacer): «What **do** you **do**?» tiene un auxiliar y un verbo; los dos son necesarios.
+## Errores típicos de hispanohablantes
+x: She don't work here. => She doesn't work here. = He/she/it → doesn't.
+x: Does he works on Fridays? => Does he work on Fridays? = Después de does, forma base.
+x: You speak English? => Do you speak English? = La pregunta necesita el auxiliar.
+x: What means this word? => What does this word mean? = Necesita does + verbo base.
+x: It no works. => It doesn't work. = La negación se hace con doesn't.
+## Compruébalo tú
+q: Pregunta: «The lab opens on Saturdays.» => **Does the lab open on Saturdays?**
+q: Niega: «I use Excel for this.» => **I don't use Excel for this.**
+q: «¿Qué significa "outcome"?» => **What does "outcome" mean?**
+
+@@ D04
+idea: Usa el **presente continuo** (am/is/are + -ing) para lo que ocurre **ahora** o es **temporal** (un proyecto actual), y el **presente simple** para lo **habitual o permanente**.
+## Las dos formas lado a lado
+h: | Presente simple | Presente continuo
+t: Forma | I work · she works | I'm working · she's working
+t: Negativa | I don't work | I'm not working
+t: Pregunta | Do you work…? | Are you working…?
+t: Idea | siempre, habitualmente, en general | ahora, en este período, temporalmente
+t: Señales | usually, every day, always | now, currently, at the moment, this month
+## Contrastes típicos en el trabajo
+e: I teach statistics. This semester I'm teaching two extra courses. = Hago clases de estadística. Este semestre estoy dictando dos cursos extra.
+e: The plant usually produces 200 tons a day, but this week it's producing less. = La planta normalmente produce 200 toneladas al día, pero esta semana está produciendo menos.
+e: We work with local companies. Currently we're working on a new project. = Trabajamos con empresas locales. Actualmente estamos trabajando en un proyecto nuevo.
+## Casos de uso
+u: Presentarte profesionalmente = I work at the University of Talca and I'm currently working on a solar energy project. = Trabajo en la U. de Talca y actualmente estoy en un proyecto de energía solar.
+u: Informar el estado de algo = The technicians are repairing the boiler. = Los técnicos están reparando la caldera.
+u: Hablar de tendencias actuales = More companies are using AI tools. = Cada vez más empresas están usando herramientas de IA.
+## Verbos que no van en continuo
+p: Los verbos que expresan **estados** (no acciones) se usan en presente simple aunque hablemos de ahora:
+h: Tipo | Verbos
+t: mente | know, understand, believe, think (= opinar), remember, mean
+t: gustos | like, love, hate, prefer, want, need
+t: posesión y relación | have (= poseer), own, belong, contain, consist of, depend on
+e: I understand the problem now. = Ahora entiendo el problema.
+e: This file contains the raw data. = Este archivo contiene los datos brutos.
+## Errores típicos de hispanohablantes
+x: Actually I'm working on a project. => Currently I'm working on a project. = «Actually» significa «en realidad», no «actualmente».
+x: I'm working here since 2020. => I've worked here since 2020. = Con since se usa present perfect (capítulo D12).
+x: The file is containing errors. => The file contains errors. = Contain es un verbo de estado.
+x: Now I work on the report. => I'm working on the report now. = Acción en curso: continuo.
+## Compruébalo tú
+q: «Normalmente uso R, pero esta semana estoy usando Python.» => **I usually use R, but this week I'm using Python.**
+q: ¿Correcto o no? «I'm needing more time.» => Incorrecto: **I need more time.** (need es de estado).
+q: ¿Cómo dices «actualmente» en inglés? => **currently** / **at the moment** (no actually).
+
+@@ D05
+idea: **There is / there are** dicen que algo **existe** o **hay**. Los números en inglés se agrupan con **coma** para los miles y usan **punto** para los decimales: 1,250.5 = mil doscientos cincuenta coma cinco.
+## There is / there are
+h: | Singular o incontable | Plural
+t: Afirmativa | There is a problem. | There are three problems.
+t: Negativa | There isn't any data. | There aren't any errors.
+t: Pregunta | Is there a printer here? | Are there any questions?
+t: Pasado | There was a delay. | There were two delays.
+u: Describir una instalación = There are four production lines and there is one warehouse. = Hay cuatro líneas de producción y una bodega.
+u: Abrir preguntas = Are there any questions? = ¿Hay alguna pregunta?
+## Cómo se escriben los números
+h: Idea | Español (Chile) | Inglés
+t: Miles | 12.500 | **12,500**
+t: Decimales | 3,75 | **3.75**
+t: Millones | 2.000.000 | **2,000,000** (2 million)
+t: Porcentaje | 15 % | **15%** (sin espacio)
+t: Fecha | 05/03/2026 | **03/05/2026** (EE. UU.: mes primero) o March 5, 2026
+n: Cuidado con «billion»: en inglés es **mil millones** (10⁹), no un billón español (10¹²).
+## Cómo se dicen los números
+h: Número | Se dice
+t: 3.75 | three **point** seven five
+t: 0.5 | (zero) point five
+t: 1,250 | one thousand two hundred **and** fifty (británico) / one thousand two hundred fifty
+t: 2026 (año) | twenty twenty-six
+t: 1/2 · 1/4 · 3/4 | a half · a quarter · three quarters
+t: 25 °C | twenty-five degrees Celsius
+t: 5 × 3 | five times three · 10 ÷ 2 ten divided by two
+n: «Hundred, thousand, million» no llevan -s con un número delante: **three hundred** people (no «three hundreds»).
+## Errores típicos de hispanohablantes
+x: There is two machines. => There are two machines. = Plural: there are.
+x: three comma five => three point five = El decimal se lee «point».
+x: two thousands => two thousand = Con un número delante, sin -s.
+x: Exist many problems. => There are many problems. = «Existen / hay» se dice there are.
+x: 3,5 kg (en un informe en inglés) => 3.5 kg = En inglés el decimal es punto.
+## Compruébalo tú
+q: Lee: 4.25 => **four point two five**.
+q: Escribe en inglés: «Hay 1.500 usuarios.» => **There are 1,500 users.**
+q: ¿Cuánto es «one billion» en español? => **mil millones**.
+
+@@ D06
+idea: Para comparar dos cosas se usa el **comparativo** (faster than, more efficient than); para destacar una entre varias, el **superlativo** (the fastest, the most efficient). La forma depende del largo del adjetivo.
+## Cómo se forman
+h: Adjetivo | Comparativo | Superlativo
+t: corto (1 sílaba): fast | fast**er** than | the fast**est**
+t: termina en -e: large | larg**er** | the larg**est**
+t: consonante-vocal-consonante: big | bi**gg**er | the bi**gg**est
+t: 2 sílabas en -y: easy | eas**ier** | the eas**iest**
+t: largo (2+ sílabas): efficient | **more** efficient than | the **most** efficient
+t: irregular: good | **better** | the **best**
+t: irregular: bad | **worse** | the **worst**
+t: irregular: far | **further / farther** | the furthest
+## Otras formas de comparar
+h: Estructura | Significado | Ejemplo
+t: **less** + adjetivo + than | menos … que | This model is less expensive than that one.
+t: **as** + adjetivo + **as** | tan … como | Method B is as accurate as method A.
+t: **not as** … as | no tan … como | It's not as fast as we expected.
+t: **much / far / slightly** + comparativo | mucho / ligeramente más | much cheaper, slightly higher
+t: **twice as** … as | el doble de … | It's twice as fast as the old one.
+## Casos de uso
+u: Comparar alternativas técnicas = Option B is cheaper but less reliable than option A. = La opción B es más barata pero menos confiable que la A.
+u: Destacar un resultado = Line 3 had the highest output of the year. = La línea 3 tuvo la mayor producción del año.
+u: Matizar una diferencia = The new sensor is slightly more accurate. = El nuevo sensor es un poco más preciso.
+## Errores típicos de hispanohablantes
+x: more fast => faster = Adjetivo corto: -er.
+x: more better => better = Better ya es comparativo.
+x: It's more cheap that the other. => It's cheaper than the other. = «Que» en comparaciones es than.
+x: the most big => the biggest = Corto: -est.
+x: It's the best of the world. => It's the best in the world. = Con lugares o grupos: in.
+## Compruébalo tú
+q: «Este proceso es más eficiente que el anterior.» => **This process is more efficient than the previous one.**
+q: Superlativo de «good» y de «reliable» => **the best** · **the most reliable**.
+q: «El nuevo motor es el doble de potente.» => **The new engine is twice as powerful.**

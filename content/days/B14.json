@@ -1,7 +1,7 @@
 {
  "id": "B14",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "En el hotel: reservas y peticiones",
  "day": 14,
@@ -300,6 +300,170 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B14",
+    "idea": "Para pedir algo con cortesía se usa <strong>Could you…?</strong> (pedir un favor), <strong>Could I…?</strong> (pedir permiso) y <strong>Would you like…?</strong> (ofrecer). Son más suaves que can y que el imperativo.",
+    "sections": [
+     {
+      "title": "Las tres fórmulas",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Fórmula",
+         "Para qué",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>Could you</strong> + verbo?",
+          "pedir a otro que haga algo",
+          "Could you open the window, please?"
+         ],
+         [
+          "<strong>Could I</strong> + verbo?",
+          "pedir permiso para ti",
+          "Could I use your phone?"
+         ],
+         [
+          "<strong>Would you like</strong> + sustantivo / to + verbo?",
+          "ofrecer, invitar",
+          "Would you like a coffee? Would you like to join us?"
+         ],
+         [
+          "<strong>I'd like</strong> + sustantivo / to + verbo",
+          "decir lo que quieres",
+          "I'd like to book a table."
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Escala de cortesía: <strong>Open the window.</strong> (orden) → <strong>Can you open the window?</strong> (normal) → <strong>Could you open the window, please?</strong> (cortés) → <strong>Would you mind opening the window?</strong> (muy cortés)."
+       }
+      ]
+     },
+     {
+      "title": "Cómo responder",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Situación",
+         "Sí",
+         "No (con amabilidad)"
+        ],
+        "rows": [
+         [
+          "Could you…?",
+          "Sure. / Of course. / No problem.",
+          "I'm sorry, I can't right now."
+         ],
+         [
+          "Could I…?",
+          "Yes, of course. / Go ahead.",
+          "I'm afraid not, sorry."
+         ],
+         [
+          "Would you like…?",
+          "Yes, please. / I'd love to.",
+          "No, thank you. / I'd love to, but…"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Para responder a «Would you like…?» no se dice «Yes, I would like»; basta con <strong>Yes, please</strong>."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "En el hotel",
+          "en": "Could you call a taxi for me, please?",
+          "es": "¿Podría llamarme un taxi, por favor?"
+         },
+         {
+          "case": "En una reunión",
+          "en": "Could I ask a question?",
+          "es": "¿Puedo hacer una pregunta?"
+         },
+         {
+          "case": "Invitar a un colega",
+          "en": "Would you like to have lunch with us?",
+          "es": "¿Te gustaría almorzar con nosotros?"
+         },
+         {
+          "case": "Por correo",
+          "en": "Could you send me the report by Friday?",
+          "es": "¿Me podría enviar el informe antes del viernes?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Could you to help me?",
+          "good": "Could you help me?",
+          "why": "Después de could va el verbo sin «to»."
+         },
+         {
+          "bad": "Would you like drink something?",
+          "good": "Would you like something to drink?",
+          "why": "Would you like + to + verbo, o + sustantivo."
+         },
+         {
+          "bad": "Give me the menu.",
+          "good": "Could I have the menu, please?",
+          "why": "El imperativo suena brusco al pedir."
+         },
+         {
+          "bad": "Yes, I would like.",
+          "good": "Yes, please.",
+          "why": "Respuesta natural a un ofrecimiento."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Pide a alguien que hable más despacio.",
+          "a": "<strong>Could you speak more slowly, please?</strong>"
+         },
+         {
+          "q": "Pide permiso para sentarte.",
+          "a": "<strong>Could I sit here?</strong>"
+         },
+         {
+          "q": "Ofrece agua a un visitante.",
+          "a": "<strong>Would you like some water?</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -962,6 +1126,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

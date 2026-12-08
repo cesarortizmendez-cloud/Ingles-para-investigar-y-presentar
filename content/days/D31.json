@@ -1,7 +1,7 @@
 {
  "id": "D31",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Causa y efecto: because, due to, therefore, as a result",
  "day": 31,
@@ -296,6 +296,195 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D31",
+    "idea": "La <strong>causa</strong> se expresa con <strong>because / since</strong> + oración, o <strong>because of / due to</strong> + sustantivo. La <strong>consecuencia</strong>, con <strong>therefore / as a result / thus</strong> entre oraciones, o con verbos como <strong>lead to, result in, cause</strong>.",
+    "sections": [
+     {
+      "title": "Causa: ¿oración o sustantivo?",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Lo que sigue",
+         "Conector",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "oración (sujeto + verbo)",
+          "<strong>because, since, as</strong>",
+          "Production stopped <strong>because</strong> the power failed."
+         ],
+         [
+          "sustantivo",
+          "<strong>because of, due to, owing to</strong>",
+          "Production stopped <strong>due to</strong> a power failure."
+         ],
+         [
+          "inicio formal",
+          "<strong>Given that</strong> + oración",
+          "<strong>Given that</strong> the sample was small, …"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "«Due to» es más formal y va bien después de be: «The delay <strong>was due to</strong> the weather»."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Consecuencia",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Conector",
+         "Estructura",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>so</strong>",
+          "oración, so oración (informal)",
+          "The server was down, so we waited."
+         ],
+         [
+          "<strong>therefore / thus</strong>",
+          "Oración. Therefore, oración.",
+          "The sample was small. Therefore, the results are preliminary."
+         ],
+         [
+          "<strong>as a result / consequently</strong>",
+          "Oración. As a result, oración.",
+          "The pump failed. As a result, the line stopped."
+         ],
+         [
+          "<strong>so that</strong>",
+          "finalidad (para que)",
+          "We changed the schedule so that workers could rest."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Verbos de causa y efecto",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Dirección",
+         "Verbo",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "causa → efecto",
+          "<strong>lead to, result in, cause, bring about</strong>",
+          "Poor drainage <strong>leads to</strong> corrosion."
+         ],
+         [
+          "efecto ← causa",
+          "<strong>be due to, result from, be caused by</strong>",
+          "Corrosion <strong>results from</strong> poor drainage."
+         ],
+         [
+          "influencia",
+          "<strong>affect</strong> (verbo) · <strong>effect</strong> (sustantivo)",
+          "Heat <strong>affects</strong> drying time. Heat has an <strong>effect</strong> on drying time."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Explicar un problema",
+          "en": "Output fell due to a shortage of raw materials.",
+          "es": "La producción cayó por falta de materias primas."
+         },
+         {
+          "case": "Justificar una decisión",
+          "en": "Since the old model was expensive, we chose a new supplier.",
+          "es": "Como el modelo antiguo era caro, elegimos un proveedor nuevo."
+         },
+         {
+          "case": "Conclusión de un informe",
+          "en": "Energy use was 15% lower. Therefore, we recommend adopting the schedule.",
+          "es": "El consumo fue 15 % menor. Por lo tanto, recomendamos adoptar el horario."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Because of the power failed, …",
+          "good": "Because the power failed, … / Because of the power failure, …",
+          "why": "Because of va con sustantivo."
+         },
+         {
+          "bad": "Due to it was late, …",
+          "good": "Because it was late, …",
+          "why": "Due to no va con oración."
+         },
+         {
+          "bad": "It results of the heat.",
+          "good": "It results from the heat.",
+          "why": "Result from (causa) / result in (efecto)."
+         },
+         {
+          "bad": "The heat effects the process.",
+          "good": "The heat affects the process.",
+          "why": "Verbo: affect."
+         },
+         {
+          "bad": "Therefore we stopped. (sin coma en texto formal)",
+          "good": "Therefore, we stopped.",
+          "why": "Coma después de therefore al inicio."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«La reunión se canceló debido a la lluvia.»",
+          "a": "<strong>The meeting was cancelled due to the rain.</strong> (o because of)"
+         },
+         {
+          "q": "¿result in o result from? «Overloading ___ failures.»",
+          "a": "<strong>results in</strong> (causa → efecto)."
+         },
+         {
+          "q": "Une: «The data were incomplete. We repeated the survey.»",
+          "a": "<strong>The data were incomplete. Therefore, we repeated the survey.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -903,6 +1092,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

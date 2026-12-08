@@ -1,7 +1,7 @@
 {
  "id": "D37",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Explicar un gráfico en voz alta",
  "day": 37,
@@ -296,6 +296,169 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D37",
+    "idea": "Para explicar un gráfico en voz alta sigue <strong>cuatro pasos</strong>: <strong>qué es</strong>, <strong>cómo leerlo</strong>, <strong>lo importante</strong> y <strong>qué significa</strong>. Describe el gráfico en <strong>presente simple</strong> (shows, represents), aunque los datos sean del pasado.",
+    "sections": [
+     {
+      "title": "Los cuatro pasos",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Paso",
+         "Frases",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "1. Qué es",
+          "This (line graph / bar chart / table) shows…",
+          "This line graph shows monthly energy use in three sawmills."
+         ],
+         [
+          "2. Cómo leerlo",
+          "The horizontal axis shows… The vertical axis shows… Each line represents…",
+          "The horizontal axis shows the months, and the vertical axis shows kilowatt hours."
+         ],
+         [
+          "3. Lo importante",
+          "As you can see, … · The most striking result is… · Notice that…",
+          "As you can see, energy use rises sharply in May and peaks in July."
+         ],
+         [
+          "4. Qué significa",
+          "In other words, … · This suggests that… · This means that…",
+          "This suggests that drying is the main energy cost."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Vocabulario de gráficos",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Inglés",
+         "Español"
+        ],
+        "rows": [
+         [
+          "line graph · bar chart · pie chart · table · scatter plot",
+          "gráfico de líneas · de barras · circular · tabla · de dispersión"
+         ],
+         [
+          "horizontal axis (x-axis) · vertical axis (y-axis)",
+          "eje horizontal · eje vertical"
+         ],
+         [
+          "legend · label · scale",
+          "leyenda · etiqueta · escala"
+         ],
+         [
+          "trend · peak · drop · plateau",
+          "tendencia · máximo · caída · meseta"
+         ],
+         [
+          "each bar / line represents…",
+          "cada barra / línea representa…"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Tiempos verbales al describir",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Qué describes",
+         "Tiempo",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "el gráfico en sí",
+          "presente simple",
+          "The chart <strong>shows</strong>… Each bar <strong>represents</strong>…"
+         ],
+         [
+          "los datos (también es válido)",
+          "pasado simple, si son hechos terminados",
+          "Energy use <strong>rose</strong> in May."
+         ],
+         [
+          "tu interpretación",
+          "presente + cautela",
+          "This <strong>suggests</strong> that…"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Elige un tiempo para los datos y mantenlo en toda la explicación."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "In this graphic we can see…",
+          "good": "This graph shows… / In this graph you can see…",
+          "why": "«Graphic» es diseño gráfico; un gráfico de datos es graph o chart."
+         },
+         {
+          "bad": "The axis horizontal shows…",
+          "good": "The horizontal axis shows…",
+          "why": "Adjetivo antes del sustantivo."
+         },
+         {
+          "bad": "The energy use rises in May sharply.",
+          "good": "Energy use rises sharply in May.",
+          "why": "El adverbio va junto al verbo."
+         },
+         {
+          "bad": "In the X axis…",
+          "good": "On the x-axis…",
+          "why": "Con ejes se usa on."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Presenta un gráfico de barras de ventas por región.",
+          "a": "<strong>This bar chart shows sales by region.</strong>"
+         },
+         {
+          "q": "Explica los ejes (meses y toneladas).",
+          "a": "<strong>The horizontal axis shows the months, and the vertical axis shows tons.</strong>"
+         },
+         {
+          "q": "Da el significado con cautela.",
+          "a": "<strong>This suggests that demand is seasonal.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -887,6 +1050,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

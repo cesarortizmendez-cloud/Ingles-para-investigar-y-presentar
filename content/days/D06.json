@@ -1,7 +1,7 @@
 {
  "id": "D06",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Comparar: más, menos, el mayor",
  "day": 6,
@@ -296,6 +296,189 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D06",
+    "idea": "Para comparar dos cosas se usa el <strong>comparativo</strong> (faster than, more efficient than); para destacar una entre varias, el <strong>superlativo</strong> (the fastest, the most efficient). La forma depende del largo del adjetivo.",
+    "sections": [
+     {
+      "title": "Cómo se forman",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Adjetivo",
+         "Comparativo",
+         "Superlativo"
+        ],
+        "rows": [
+         [
+          "corto (1 sílaba): fast",
+          "fast<strong>er</strong> than",
+          "the fast<strong>est</strong>"
+         ],
+         [
+          "termina en -e: large",
+          "larg<strong>er</strong>",
+          "the larg<strong>est</strong>"
+         ],
+         [
+          "consonante-vocal-consonante: big",
+          "bi<strong>gg</strong>er",
+          "the bi<strong>gg</strong>est"
+         ],
+         [
+          "2 sílabas en -y: easy",
+          "eas<strong>ier</strong>",
+          "the eas<strong>iest</strong>"
+         ],
+         [
+          "largo (2+ sílabas): efficient",
+          "<strong>more</strong> efficient than",
+          "the <strong>most</strong> efficient"
+         ],
+         [
+          "irregular: good",
+          "<strong>better</strong>",
+          "the <strong>best</strong>"
+         ],
+         [
+          "irregular: bad",
+          "<strong>worse</strong>",
+          "the <strong>worst</strong>"
+         ],
+         [
+          "irregular: far",
+          "<strong>further / farther</strong>",
+          "the furthest"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Otras formas de comparar",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Estructura",
+         "Significado",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>less</strong> + adjetivo + than",
+          "menos … que",
+          "This model is less expensive than that one."
+         ],
+         [
+          "<strong>as</strong> + adjetivo + <strong>as</strong>",
+          "tan … como",
+          "Method B is as accurate as method A."
+         ],
+         [
+          "<strong>not as</strong> … as",
+          "no tan … como",
+          "It's not as fast as we expected."
+         ],
+         [
+          "<strong>much / far / slightly</strong> + comparativo",
+          "mucho / ligeramente más",
+          "much cheaper, slightly higher"
+         ],
+         [
+          "<strong>twice as</strong> … as",
+          "el doble de …",
+          "It's twice as fast as the old one."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Comparar alternativas técnicas",
+          "en": "Option B is cheaper but less reliable than option A.",
+          "es": "La opción B es más barata pero menos confiable que la A."
+         },
+         {
+          "case": "Destacar un resultado",
+          "en": "Line 3 had the highest output of the year.",
+          "es": "La línea 3 tuvo la mayor producción del año."
+         },
+         {
+          "case": "Matizar una diferencia",
+          "en": "The new sensor is slightly more accurate.",
+          "es": "El nuevo sensor es un poco más preciso."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "more fast",
+          "good": "faster",
+          "why": "Adjetivo corto: -er."
+         },
+         {
+          "bad": "more better",
+          "good": "better",
+          "why": "Better ya es comparativo."
+         },
+         {
+          "bad": "It's more cheap that the other.",
+          "good": "It's cheaper than the other.",
+          "why": "«Que» en comparaciones es than."
+         },
+         {
+          "bad": "the most big",
+          "good": "the biggest",
+          "why": "Corto: -est."
+         },
+         {
+          "bad": "It's the best of the world.",
+          "good": "It's the best in the world.",
+          "why": "Con lugares o grupos: in."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Este proceso es más eficiente que el anterior.»",
+          "a": "<strong>This process is more efficient than the previous one.</strong>"
+         },
+         {
+          "q": "Superlativo de «good» y de «reliable»",
+          "a": "<strong>the best</strong> · <strong>the most reliable</strong>."
+         },
+         {
+          "q": "«El nuevo motor es el doble de potente.»",
+          "a": "<strong>The new engine is twice as powerful.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -923,6 +1106,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

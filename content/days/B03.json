@@ -1,7 +1,7 @@
 {
  "id": "B03",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Países, nacionalidades e idiomas",
  "day": 3,
@@ -300,6 +300,228 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B03",
+    "idea": "Antes de un sustantivo singular contable va <strong>a</strong> o <strong>an</strong> (según el <strong>sonido</strong> de la palabra siguiente). El plural casi siempre agrega <strong>-s</strong>. Para señalar se usan <strong>this/that</strong> (singular) y <strong>these/those</strong> (plural).",
+    "sections": [
+     {
+      "title": "A o an",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Las dos significan «un / una». La elección depende del <strong>sonido</strong> con que empieza la palabra siguiente, no de la letra."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Regla",
+         "Ejemplos"
+        ],
+        "rows": [
+         [
+          "<strong>a</strong> + sonido de consonante",
+          "a book, a laptop, <strong>a university</strong> (suena «yu»), <strong>a European</strong> project"
+         ],
+         [
+          "<strong>an</strong> + sonido de vocal",
+          "an engineer, an office, an apple, <strong>an hour</strong> (la h no suena), <strong>an MBA</strong> (suena «em»)"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "En inglés <strong>la profesión lleva artículo</strong>: I'm <strong>an</strong> engineer (en español: «Soy ingeniero», sin artículo)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "El plural",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Terminación",
+         "Regla",
+         "Ejemplos"
+        ],
+        "rows": [
+         [
+          "la mayoría",
+          "+ <strong>s</strong>",
+          "book → books, laptop → laptops"
+         ],
+         [
+          "-s, -sh, -ch, -x",
+          "+ <strong>es</strong>",
+          "class → classes, box → boxes, watch → watches"
+         ],
+         [
+          "consonante + y",
+          "y → <strong>ies</strong>",
+          "city → cities, country → countries"
+         ],
+         [
+          "vocal + y",
+          "+ s",
+          "day → days, key → keys"
+         ],
+         [
+          "irregulares",
+          "cambian",
+          "man → men, woman → women, child → children, person → <strong>people</strong>"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Los adjetivos <strong>nunca llevan plural</strong>: two <strong>big</strong> rooms (no «bigs rooms»)."
+       }
+      ]
+     },
+     {
+      "title": "This, that, these, those",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Cerca de mí",
+         "Lejos de mí"
+        ],
+        "rows": [
+         [
+          "<strong>Singular</strong>",
+          "<strong>this</strong> (este, esta, esto)",
+          "<strong>that</strong> (ese, aquel, eso)"
+         ],
+         [
+          "<strong>Plural</strong>",
+          "<strong>these</strong> (estos, estas)",
+          "<strong>those</strong> (esos, aquellos)"
+         ]
+        ]
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "This is my office.",
+          "es": "Esta es mi oficina."
+         },
+         {
+          "en": "That building is the library.",
+          "es": "Ese edificio es la biblioteca."
+         },
+         {
+          "en": "These keys are for the lab.",
+          "es": "Estas llaves son del laboratorio."
+         },
+         {
+          "en": "Those students are from Brazil.",
+          "es": "Esos estudiantes son de Brasil."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Mostrar tu lugar de trabajo",
+          "en": "This is my desk, and these are my notes.",
+          "es": "Este es mi escritorio y estos son mis apuntes."
+         },
+         {
+          "case": "Pedir algo que ves",
+          "en": "Can I have that one, please?",
+          "es": "¿Me da ese, por favor?"
+         },
+         {
+          "case": "Decir tu profesión",
+          "en": "She's an architect and he's a teacher.",
+          "es": "Ella es arquitecta y él es profesor."
+         },
+         {
+          "case": "Hablar por teléfono",
+          "en": "Hello, this is Tomás.",
+          "es": "Hola, habla Tomás."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I am engineer.",
+          "good": "I am an engineer.",
+          "why": "La profesión en singular lleva a/an."
+         },
+         {
+          "bad": "a hour",
+          "good": "an hour",
+          "why": "La h de hour no se pronuncia: empieza con sonido vocal."
+         },
+         {
+          "bad": "an university",
+          "good": "a university",
+          "why": "University suena «yu-»: sonido de consonante."
+         },
+         {
+          "bad": "This books are new.",
+          "good": "These books are new.",
+          "why": "Con plural: these/those."
+         },
+         {
+          "bad": "two greens chairs",
+          "good": "two green chairs",
+          "why": "Los adjetivos no tienen plural."
+         },
+         {
+          "bad": "peoples",
+          "good": "people",
+          "why": "People ya es plural (personas)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "¿a o an? «___ idea», «___ user», «___ honest answer»",
+          "a": "<strong>an</strong> idea, <strong>a</strong> user (suena «yu»), <strong>an</strong> honest answer (h muda)."
+         },
+         {
+          "q": "Plural de: city, box, child",
+          "a": "<strong>cities, boxes, children</strong>."
+         },
+         {
+          "q": "Pasa al plural: «That is my key.»",
+          "a": "<strong>Those are my keys.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -929,6 +1151,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

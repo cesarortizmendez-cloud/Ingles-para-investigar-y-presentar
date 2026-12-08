@@ -1,7 +1,7 @@
 {
  "id": "D20",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Activa o pasiva: cuándo usar cada una y el agente «by»",
  "day": 20,
@@ -300,6 +300,175 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D20",
+    "idea": "Usa la <strong>activa</strong> cuando importa <strong>quién</strong> actúa o quieres ser directo (tu aporte: «We propose…»). Usa la <strong>pasiva</strong> cuando importa el <strong>proceso o el objeto</strong> («The data were collected…»). Menciona el agente con <strong>by</strong> solo si aporta información.",
+    "sections": [
+     {
+      "title": "¿Activa o pasiva?",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Situación",
+         "Mejor",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Presentar tu aporte",
+          "activa (we)",
+          "<strong>We propose</strong> a new scheduling tool."
+         ],
+         [
+          "Describir el método",
+          "pasiva",
+          "The samples <strong>were dried</strong> at 60 °C."
+         ],
+         [
+          "Hechos generales",
+          "pasiva",
+          "Copper <strong>is used</strong> in electrical wiring."
+         ],
+         [
+          "Atribuir una idea a un autor",
+          "activa",
+          "<strong>Silva (2022) argues</strong> that…"
+         ],
+         [
+          "Quién actúa es importante",
+          "pasiva + by o activa",
+          "The sensors were installed <strong>by an external company</strong>."
+         ],
+         [
+          "Correos y conversación",
+          "activa",
+          "<strong>We sent</strong> you the quote yesterday."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Cuándo poner «by + agente»",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Agente",
+         "¿Se menciona?",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "obvio (we, the researchers)",
+          "no",
+          "Twelve managers were interviewed."
+         ],
+         [
+          "desconocido (someone)",
+          "no",
+          "The door was left open."
+         ],
+         [
+          "información nueva o importante",
+          "sí",
+          "The bridge was designed <strong>by Eiffel</strong>."
+         ],
+         [
+          "para dar crédito o responsabilidad",
+          "sí",
+          "The data were provided <strong>by the National Weather Service</strong>."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Resumen de un paper (mezcla)",
+          "en": "This study examines… Data were collected from 40 plants. The results show…",
+          "es": "Este estudio examina… Se recogieron datos de 40 plantas. Los resultados muestran…"
+         },
+         {
+          "case": "Reportar un error sin culpar",
+          "en": "A mistake was made in the invoice.",
+          "es": "Se cometió un error en la factura."
+         },
+         {
+          "case": "Asumir responsabilidad",
+          "en": "We made a mistake in the invoice.",
+          "es": "Cometimos un error en la factura."
+         }
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "La pasiva puede «esconder» al responsable. En un reclamo o una disculpa formal, la activa suena más honesta y directa."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "The samples were collected by us.",
+          "good": "The samples were collected.",
+          "why": "El agente obvio se omite."
+         },
+         {
+          "bad": "It is proposed by this study a new tool.",
+          "good": "This study proposes a new tool.",
+          "why": "Para tu aporte, activa y directa."
+         },
+         {
+          "bad": "A new tool is presented by us in this paper.",
+          "good": "In this paper we present a new tool.",
+          "why": "Más claro y natural."
+         },
+         {
+          "bad": "The results were discussed by the authors in Section 4.",
+          "good": "The results are discussed in Section 4.",
+          "why": "El agente sobra."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "¿Activa o pasiva? Quieres destacar tu contribución.",
+          "a": "<strong>Activa</strong>: «We develop a model that…»"
+         },
+         {
+          "q": "Mejora: «The interviews were done by us in May.»",
+          "a": "<strong>The interviews were conducted in May.</strong>"
+         },
+         {
+          "q": "¿Cuándo dejas el by? Escribe un ejemplo.",
+          "a": "Cuando el agente es información útil: <strong>The software was developed by NASA.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -897,6 +1066,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

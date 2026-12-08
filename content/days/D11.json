@@ -1,7 +1,7 @@
 {
  "id": "D11",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Lo que estaba pasando: pasado continuo",
  "day": 11,
@@ -292,6 +292,180 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D11",
+    "idea": "El <strong>pasado continuo</strong> (<strong>was/were + -ing</strong>) describe algo que <strong>estaba en curso</strong> en un momento del pasado. Combinado con el pasado simple, cuenta una acción larga <strong>interrumpida</strong> por otra corta.",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "I / he / she / it",
+         "you / we / they"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "was working",
+          "were working"
+         ],
+         [
+          "Negativa",
+          "wasn't working",
+          "weren't working"
+         ],
+         [
+          "Pregunta",
+          "Was she working?",
+          "Were they working?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Cuándo se usa",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Acción en curso en un momento",
+          "en": "At 10 a.m. we were collecting data.",
+          "es": "A las 10 estábamos recogiendo datos."
+         },
+         {
+          "case": "Acción interrumpida",
+          "en": "We were testing the model when the power went off.",
+          "es": "Estábamos probando el modelo cuando se cortó la luz."
+         },
+         {
+          "case": "Dos acciones al mismo tiempo",
+          "en": "While I was writing the report, my colleague was checking the figures.",
+          "es": "Mientras yo escribía el informe, mi colega revisaba las cifras."
+         },
+         {
+          "case": "Ambiente o escena",
+          "en": "It was raining and the machines were running.",
+          "es": "Llovía y las máquinas estaban funcionando."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "When y while",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Conector",
+         "Va con…",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>when</strong>",
+          "la acción corta (pasado simple)",
+          "We were working <strong>when the alarm rang</strong>."
+         ],
+         [
+          "<strong>while</strong>",
+          "la acción larga (pasado continuo)",
+          "<strong>While we were working</strong>, the alarm rang."
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Si la oración empieza con when o while, se pone <strong>coma</strong> después de esa parte: «When the alarm rang, we were working.»"
+       }
+      ]
+     },
+     {
+      "title": "Pasado simple frente a pasado continuo",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Pasado simple",
+         "Pasado continuo"
+        ],
+        "rows": [
+         [
+          "acción completa, terminada",
+          "acción en desarrollo, sin terminar"
+         ],
+         [
+          "I wrote the report yesterday. (lo terminé)",
+          "I was writing the report at 9. (estaba en eso)"
+         ],
+         [
+          "secuencia: I arrived, checked the data and left.",
+          "fondo de la escena: It was raining."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "We were test the model.",
+          "good": "We were testing the model.",
+          "why": "Falta el -ing."
+         },
+         {
+          "bad": "When I was arriving, they left.",
+          "good": "When I arrived, they were leaving.",
+          "why": "La acción corta va en pasado simple."
+         },
+         {
+          "bad": "While the alarm rang, we worked.",
+          "good": "While we were working, the alarm rang.",
+          "why": "While va con la acción larga."
+         },
+         {
+          "bad": "I was knowing the answer.",
+          "good": "I knew the answer.",
+          "why": "Know es verbo de estado."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Une: «I was driving» / «you called»",
+          "a": "<strong>I was driving when you called.</strong> (o While I was driving, you called.)"
+         },
+         {
+          "q": "«¿Qué estabas haciendo a las 8?»",
+          "a": "<strong>What were you doing at 8?</strong>"
+         },
+         {
+          "q": "¿Cuál es la acción larga? «The system crashed while we were updating it.»",
+          "a": "<strong>we were updating it</strong> (pasado continuo)."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -918,6 +1092,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

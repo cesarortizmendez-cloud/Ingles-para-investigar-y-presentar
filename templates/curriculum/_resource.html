@@ -41,6 +41,57 @@
       </ol>
     </details>
 
+  {% elif r.type == "capsule" and r.guide %}
+    {% with g=r.guide %}
+    <details class="guide" open data-guide>
+      <summary class="guide-head"><span class="guide-badge">📘 Gramática</span>
+        <span class="guide-hint small" data-when-open>Toca para contraer</span><span class="guide-hint small" data-when-closed>Toca para ver la explicación</span></summary>
+      <div class="guide-body">
+        <p class="guide-idea"><span class="guide-idea-label">💡 La idea</span> {{ g.idea|safe }}</p>
+        <div class="guide-tools">
+          <span class="small muted">{{ g.sections|length }} partes</span>
+          <button type="button" class="button small ghost" data-guide-all="open">Abrir todas</button>
+          <button type="button" class="button small ghost" data-guide-all="close">Cerrar todas</button>
+        </div>
+        <ol class="guide-parts">
+        {% for s in g.sections %}
+          <li><details class="guide-part"{% if forloop.first %} open{% endif %}>
+            <summary><span class="guide-num">{{ forloop.counter }}</span><span class="guide-title">{{ s.title }}</span></summary>
+            <div class="guide-content">
+            {% for b in s.blocks %}
+              {% if b.type == "p" %}<p>{{ b.html|safe }}</p>
+              {% elif b.type == "note" %}{% for t in b.items %}<p class="guide-note">{{ t|safe }}</p>{% endfor %}
+              {% elif b.type == "table" %}
+                <div class="table-wrap"><table class="table small guide-table">
+                  {% if b.head %}<thead><tr>{% for c in b.head %}<th>{{ c|safe }}</th>{% endfor %}</tr></thead>{% endif %}
+                  <tbody>{% for row in b.rows %}<tr>{% for c in row %}<td>{{ c|safe }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+                </table></div>
+              {% elif b.type == "ex" %}
+                <ul class="guide-ex">{% for e in b.items %}
+                  <li><span lang="en" class="en">{{ e.en }}</span> {% include "activities/_tts.html" with text=e.en label="" %}
+                    <span class="es">{{ e.es|safe }}</span>{% include "activities/_speak.html" with text=e.en %}</li>{% endfor %}</ul>
+              {% elif b.type == "use" %}
+                <ul class="guide-uses">{% for u in b.items %}
+                  <li><span class="guide-case">{{ u.case|safe }}</span>
+                    <span lang="en" class="en">{{ u.en }}</span> {% include "activities/_tts.html" with text=u.en label="" %}
+                    <span class="es">{{ u.es|safe }}</span>{% include "activities/_speak.html" with text=u.en %}</li>{% endfor %}</ul>
+              {% elif b.type == "err" %}
+                <ul class="guide-errs">{% for x in b.items %}
+                  <li><span class="bad" lang="en">✗ {{ x.bad }}</span><span class="good" lang="en">✓ {{ x.good }}</span>
+                    <span class="why">{{ x.why|safe }}</span></li>{% endfor %}</ul>
+              {% elif b.type == "quiz" %}
+                <ol class="guide-quiz">{% for q in b.items %}
+                  <li><details><summary>{{ q.q|safe }} <span class="small muted">· ver respuesta</span></summary><p>{{ q.a|safe }}</p></details></li>{% endfor %}</ol>
+              {% endif %}
+            {% endfor %}
+            </div>
+          </details></li>
+        {% endfor %}
+        </ol>
+      </div>
+    </details>
+    {% endwith %}
+
   {% elif r.type == "capsule" %}
     <div class="capsule">
       <div class="capsule-explain">{{ r.explain|linebreaksbr }}</div>

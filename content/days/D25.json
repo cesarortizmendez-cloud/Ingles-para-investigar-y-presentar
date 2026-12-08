@@ -1,7 +1,7 @@
 {
  "id": "D25",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Tendencias y porcentajes: percent vs percentage points",
  "day": 25,
@@ -296,6 +296,238 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D25",
+    "idea": "Para describir tendencias se combinan <strong>verbos de cambio</strong> (increase, fall, remain stable) con <strong>adverbios de intensidad</strong> (sharply, slightly) y las preposiciones <strong>by</strong> (cuánto cambió), <strong>to</strong> (valor final) y <strong>from…to</strong>. Y nunca se confunden <strong>percent</strong> (cambio relativo) con <strong>percentage points</strong> (resta de porcentajes).",
+    "sections": [
+     {
+      "title": "Verbos y sustantivos de cambio",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Movimiento",
+         "Verbo (pasado)",
+         "Sustantivo"
+        ],
+        "rows": [
+         [
+          "subir",
+          "increase, rise (<strong>rose</strong>), grow (<strong>grew</strong>), go up",
+          "an increase, a rise, growth"
+         ],
+         [
+          "bajar",
+          "decrease, fall (<strong>fell</strong>), drop, decline, go down",
+          "a decrease, a fall, a drop, a decline"
+         ],
+         [
+          "mantenerse",
+          "remain stable, stay constant, level off",
+          "stability, a plateau"
+         ],
+         [
+          "máximo / mínimo",
+          "peak, reach a peak · hit a low",
+          "a peak, a low"
+         ],
+         [
+          "fluctuar",
+          "fluctuate",
+          "fluctuation"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Intensidad y velocidad",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Adverbio",
+         "Adjetivo",
+         "Significado"
+        ],
+        "rows": [
+         [
+          "sharply, dramatically",
+          "sharp, dramatic",
+          "bruscamente, mucho"
+         ],
+         [
+          "significantly, considerably",
+          "significant, considerable",
+          "de forma importante"
+         ],
+         [
+          "steadily, gradually",
+          "steady, gradual",
+          "de forma constante, gradual"
+         ],
+         [
+          "slightly, marginally",
+          "slight, marginal",
+          "ligeramente"
+         ]
+        ]
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Sales increased sharply in March.",
+          "es": "Las ventas aumentaron bruscamente en marzo."
+         },
+         {
+          "en": "There was a slight decrease in demand.",
+          "es": "Hubo una leve disminución de la demanda."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "By, to, from…to, of, in",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Preposición",
+         "Uso",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>by</strong>",
+          "cuánto cambió",
+          "Costs increased <strong>by</strong> 10%."
+         ],
+         [
+          "<strong>to</strong>",
+          "valor final",
+          "Costs increased <strong>to</strong> $120."
+         ],
+         [
+          "<strong>from … to</strong>",
+          "inicio y final",
+          "Costs rose <strong>from</strong> $100 <strong>to</strong> $120."
+         ],
+         [
+          "<strong>of</strong> (con sustantivo)",
+          "tamaño del cambio",
+          "an increase <strong>of</strong> 10%"
+         ],
+         [
+          "<strong>in</strong> (con sustantivo)",
+          "qué cambió",
+          "an increase <strong>in</strong> costs"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Percent frente a percentage points",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Si una tasa de defectos pasa de <strong>6 % a 4 %</strong>:"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Forma de decirlo",
+         "Cálculo",
+         "Correcto"
+        ],
+        "rows": [
+         [
+          "It fell by <strong>2 percentage points</strong>.",
+          "6 − 4 = 2",
+          "sí: diferencia absoluta"
+         ],
+         [
+          "It fell by <strong>33 percent</strong>.",
+          "(6 − 4) / 6 = 33 %",
+          "sí: diferencia relativa"
+         ],
+         [
+          "It fell by 2 percent.",
+          "",
+          "<strong>no</strong>: confunde las dos ideas"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Regla: si <strong>restas dos porcentajes</strong>, el resultado son <strong>percentage points</strong>. Si calculas cuánto cambió respecto del valor inicial, es <strong>percent</strong>."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Costs increased in 10%.",
+          "good": "Costs increased by 10%.",
+          "why": "«En un 10 %» se dice by."
+         },
+         {
+          "bad": "The rate rised.",
+          "good": "The rate rose.",
+          "why": "Rise es irregular: rose, risen."
+         },
+         {
+          "bad": "The unemployment fell 2% (de 8 % a 6 %).",
+          "good": "Unemployment fell by 2 percentage points.",
+          "why": "Resta de porcentajes: percentage points."
+         },
+         {
+          "bad": "an increase of costs",
+          "good": "an increase in costs",
+          "why": "Qué aumentó: in."
+         },
+         {
+          "bad": "It felt sharply.",
+          "good": "It fell sharply.",
+          "why": "Fall → fell (felt es de feel)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«La producción subió de 120 a 138 toneladas.»",
+          "a": "<strong>Output rose from 120 to 138 tons.</strong> (un aumento del 15 %)"
+         },
+         {
+          "q": "Una tasa pasa de 10 % a 12 %. ¿Cómo lo dices?",
+          "a": "<strong>It rose by 2 percentage points</strong> (un aumento relativo del 20 %)."
+         },
+         {
+          "q": "«Hubo un leve aumento en la demanda.»",
+          "a": "<strong>There was a slight increase in demand.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -918,6 +1150,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

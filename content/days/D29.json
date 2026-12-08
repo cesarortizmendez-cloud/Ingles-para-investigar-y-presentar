@@ -1,7 +1,7 @@
 {
  "id": "D29",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Oraciones relativas: which, that, who, where",
  "day": 29,
@@ -296,6 +296,207 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D29",
+    "idea": "Las <strong>oraciones relativas</strong> agregan información sobre un sustantivo: <strong>who</strong> (personas), <strong>which / that</strong> (cosas), <strong>where</strong> (lugares), <strong>whose</strong> (posesión, «cuyo»). Las <strong>comas</strong> cambian el significado: sin comas la información <strong>define</strong>; con comas solo <strong>agrega</strong>.",
+    "sections": [
+     {
+      "title": "Los pronombres relativos",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Pronombre",
+         "Se refiere a",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>who</strong>",
+          "personas",
+          "The operators <strong>who</strong> work at night are tired."
+         ],
+         [
+          "<strong>which</strong>",
+          "cosas, animales",
+          "The tool, <strong>which</strong> is free, is easy to use."
+         ],
+         [
+          "<strong>that</strong>",
+          "personas o cosas (solo sin comas)",
+          "The tool <strong>that</strong> we built is free."
+         ],
+         [
+          "<strong>where</strong>",
+          "lugares",
+          "The plant <strong>where</strong> I work is in Talca."
+         ],
+         [
+          "<strong>whose</strong>",
+          "posesión (cuyo/a)",
+          "The company <strong>whose</strong> data we used is in Lima."
+         ],
+         [
+          "<strong>when</strong>",
+          "momentos",
+          "2020 was the year <strong>when</strong> everything changed."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Con comas o sin comas",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Especificativa (sin comas)",
+         "Explicativa (con comas)"
+        ],
+        "rows": [
+         [
+          "Función",
+          "dice <strong>de cuál</strong> hablamos; es esencial",
+          "agrega un dato extra; se puede quitar"
+         ],
+         [
+          "Ejemplo",
+          "Machines <strong>that are old</strong> use more energy. (solo las viejas)",
+          "The machines, <strong>which are old</strong>, use more energy. (todas son viejas)"
+         ],
+         [
+          "¿that?",
+          "sí",
+          "<strong>no</strong>: después de coma nunca va that"
+         ],
+         [
+          "¿se puede omitir el pronombre?",
+          "sí, si no es sujeto: The tool (that) we built…",
+          "no"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "La coma cambia el significado: «The students <strong>who passed</strong> got a certificate» (solo los que aprobaron) frente a «The students, <strong>who passed</strong>, got a certificate» (todos aprobaron)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Preposición + which / whom",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "En registro formal la preposición puede ir antes del pronombre:"
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "The method on which this study is based…",
+          "es": "El método en el que se basa este estudio…"
+         },
+         {
+          "en": "The people with whom we worked…",
+          "es": "Las personas con quienes trabajamos…"
+         },
+         {
+          "en": "(más natural al hablar) The method this study is based on…",
+          "es": "El método en el que se basa este estudio…"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Definir en un paper",
+          "en": "Small sawmills, which process less than 10,000 m³ a year, were selected.",
+          "es": "Se seleccionaron aserraderos pequeños, que procesan menos de 10.000 m³ al año."
+         },
+         {
+          "case": "Especificar",
+          "en": "Participants who did not complete the survey were excluded.",
+          "es": "Se excluyó a los participantes que no completaron la encuesta."
+         },
+         {
+          "case": "Presentar a alguien",
+          "en": "This is Ana, whose team designed the new layout.",
+          "es": "Ella es Ana, cuyo equipo diseñó la nueva distribución."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "The engineer which designed it.",
+          "good": "The engineer who designed it.",
+          "why": "Personas: who."
+         },
+         {
+          "bad": "The tool, that is free, is useful.",
+          "good": "The tool, which is free, is useful.",
+          "why": "Después de coma: which, no that."
+         },
+         {
+          "bad": "The city where I live in.",
+          "good": "The city where I live. / The city I live in.",
+          "why": "Where ya incluye «in»."
+         },
+         {
+          "bad": "The company that its data we used.",
+          "good": "The company whose data we used.",
+          "why": "Posesión: whose."
+         },
+         {
+          "bad": "The people who they work here.",
+          "good": "The people who work here.",
+          "why": "No se repite el sujeto."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Une: «I met an engineer. She works on solar panels.»",
+          "a": "<strong>I met an engineer who works on solar panels.</strong>"
+         },
+         {
+          "q": "Une con información extra: «Lima has a large port. It is the capital of Peru.»",
+          "a": "<strong>Lima, which is the capital of Peru, has a large port.</strong>"
+         },
+         {
+          "q": "«El laboratorio donde hicimos las pruebas.»",
+          "a": "<strong>The lab where we did the tests.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -906,6 +1107,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

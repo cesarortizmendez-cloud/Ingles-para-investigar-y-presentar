@@ -1,7 +1,7 @@
 {
  "id": "D26",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Contables e incontables: data, research, information",
  "day": 26,
@@ -296,6 +296,215 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D26",
+    "idea": "Muchas palabras académicas son <strong>incontables</strong> en inglés: <strong>research, information, equipment, evidence, advice, knowledge, feedback, software</strong>. No tienen plural ni llevan «a/an», y usan cuantificadores propios (much, little, an amount of).",
+    "sections": [
+     {
+      "title": "Contables e incontables en el trabajo académico",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Incontable (sin plural, sin a/an)",
+         "Cómo «contarlo»",
+         "Alternativa contable"
+        ],
+        "rows": [
+         [
+          "research",
+          "a piece of research, a research project",
+          "a study, studies"
+         ],
+         [
+          "information",
+          "a piece of information",
+          "a detail, details · a fact"
+         ],
+         [
+          "equipment",
+          "a piece of equipment",
+          "a device, a machine, a tool"
+         ],
+         [
+          "evidence",
+          "a piece of evidence",
+          "a finding, findings"
+         ],
+         [
+          "advice",
+          "a piece of advice",
+          "a recommendation, a tip"
+         ],
+         [
+          "feedback",
+          "some feedback",
+          "a comment, comments"
+         ],
+         [
+          "software",
+          "a software package, a program",
+          "an application, apps"
+         ],
+         [
+          "knowledge, progress, work, training",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Cuantificadores",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Solo contables",
+         "Solo incontables",
+         "Ambos"
+        ],
+        "rows": [
+         [
+          "many, few, a few",
+          "much, little, a little",
+          "a lot of, lots of, some, any, more, most"
+         ],
+         [
+          "a number of studies",
+          "an amount of energy",
+          "plenty of"
+         ],
+         [
+          "How many…?",
+          "How much…?",
+          ""
+         ]
+        ]
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "A number of studies have examined this.",
+          "es": "Varios estudios han examinado esto."
+         },
+         {
+          "en": "There is little evidence that it works.",
+          "es": "Hay poca evidencia de que funcione."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "El caso de «data»",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "En ciencia, <strong>data</strong> se trata a menudo como <strong>plural</strong> (the data <strong>were</strong> collected; these data). En inglés general y en informática se acepta como incontable (the data <strong>is</strong> stored). Elige una forma y sé consistente."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "A large amount of data was collected.",
+          "es": "Se recogió una gran cantidad de datos."
+         },
+         {
+          "en": "These data show a clear trend.",
+          "es": "Estos datos muestran una tendencia clara."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Introducción de un paper",
+          "en": "Several studies have shown that… (no «several researches»)",
+          "es": "Varios estudios han mostrado que…"
+         },
+         {
+          "case": "Pedir información",
+          "en": "Could you send me some information about the course?",
+          "es": "¿Me podría enviar información sobre el curso?"
+         },
+         {
+          "case": "Dar retroalimentación",
+          "en": "Thank you for your feedback; your comments were very useful.",
+          "es": "Gracias por sus comentarios; fueron muy útiles."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Several researches show…",
+          "good": "Several studies show…",
+          "why": "Research es incontable; para «investigaciones» usa studies."
+         },
+         {
+          "bad": "informations",
+          "good": "information",
+          "why": "No tiene plural."
+         },
+         {
+          "bad": "an advice",
+          "good": "some advice / a piece of advice",
+          "why": "Incontable."
+         },
+         {
+          "bad": "We bought new equipments.",
+          "good": "We bought new equipment.",
+          "why": "Incontable."
+         },
+         {
+          "bad": "There are many evidences.",
+          "good": "There is a lot of evidence.",
+          "why": "Incontable: singular y a lot of / much."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Hay muchas investigaciones sobre esto.»",
+          "a": "<strong>There are many studies on this.</strong> / <strong>There is a lot of research on this.</strong>"
+         },
+         {
+          "q": "¿much o many? «How ___ equipment?» / «How ___ devices?»",
+          "a": "<strong>much</strong> equipment · <strong>many</strong> devices."
+         },
+         {
+          "q": "Corrige: «She gave me a good advice.»",
+          "a": "<strong>She gave me some good advice.</strong> (o a good piece of advice)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -906,6 +1115,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "id": "B07",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "La rutina de otras personas",
  "day": 7,
@@ -300,6 +300,236 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B07",
+    "idea": "Con <strong>he, she, it</strong> (una persona o cosa) el verbo en presente lleva <strong>-s</strong>: she work<strong>s</strong>. Para negar y preguntar se usa <strong>does / doesn't</strong>, y entonces el verbo <strong>pierde</strong> la -s.",
+    "sections": [
+     {
+      "title": "La -s de la tercera persona",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Terminación del verbo",
+         "Regla",
+         "Ejemplos"
+        ],
+        "rows": [
+         [
+          "la mayoría",
+          "+ <strong>s</strong>",
+          "work → works, live → lives, start → starts"
+         ],
+         [
+          "-s, -sh, -ch, -x, -o",
+          "+ <strong>es</strong>",
+          "watch → watches, finish → finishes, go → goes, do → does"
+         ],
+         [
+          "consonante + y",
+          "y → <strong>ies</strong>",
+          "study → studies, try → tries"
+         ],
+         [
+          "vocal + y",
+          "+ s",
+          "play → plays"
+         ],
+         [
+          "irregular",
+          "",
+          "<strong>have → has</strong>"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "La -s va con <strong>cualquier sujeto singular</strong>: Linda works, my brother lives, the machine stops, it rains."
+       }
+      ]
+     },
+     {
+      "title": "Negativas y preguntas: do y does",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "I / you / we / they",
+         "he / she / it"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "I <strong>work</strong>",
+          "She <strong>works</strong>"
+         ],
+         [
+          "Negativa",
+          "I <strong>don't</strong> work",
+          "She <strong>doesn't</strong> work"
+         ],
+         [
+          "Pregunta",
+          "<strong>Do</strong> you work?",
+          "<strong>Does</strong> she work?"
+         ],
+         [
+          "Respuesta corta",
+          "Yes, I do. / No, I don't.",
+          "Yes, she does. / No, she doesn't."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "La -s aparece <strong>una sola vez</strong>: si está en does, el verbo queda limpio. «Does she work<strong>s</strong>?» es incorrecto."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Preguntas con palabra interrogativa",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Where does she live?",
+          "es": "¿Dónde vive ella?"
+         },
+         {
+          "en": "What time does the shop open?",
+          "es": "¿A qué hora abre la tienda?"
+         },
+         {
+          "en": "What does your husband do?",
+          "es": "¿A qué se dedica tu esposo?"
+         },
+         {
+          "en": "How do you get to work?",
+          "es": "¿Cómo llegas al trabajo?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Describir la rutina de otra persona",
+          "en": "My wife teaches math and she gets up at six.",
+          "es": "Mi esposa enseña matemáticas y se levanta a las seis."
+         },
+         {
+          "case": "Hablar de una máquina o sistema",
+          "en": "The pump starts automatically and stops at 5 bar.",
+          "es": "La bomba parte sola y se detiene a 5 bar."
+         },
+         {
+          "case": "Preguntar por el trabajo",
+          "en": "What does he do? He's a nurse.",
+          "es": "¿A qué se dedica? Es enfermero."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Pronunciación de la -s",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Sonido",
+         "Cuándo",
+         "Ejemplos"
+        ],
+        "rows": [
+         [
+          "/s/",
+          "después de p, t, k, f",
+          "works, stops, gets"
+         ],
+         [
+          "/z/",
+          "después de sonidos sonoros y vocales",
+          "lives, plays, goes"
+         ],
+         [
+          "/ɪz/ (una sílaba más)",
+          "después de s, sh, ch, x, z, ge",
+          "watches, finishes, uses, changes"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "She work in a bank.",
+          "good": "She works in a bank.",
+          "why": "Con she falta la -s."
+         },
+         {
+          "bad": "He don't like coffee.",
+          "good": "He doesn't like coffee.",
+          "why": "Con he/she/it: doesn't."
+         },
+         {
+          "bad": "Does she works here?",
+          "good": "Does she work here?",
+          "why": "Después de does el verbo va sin -s."
+         },
+         {
+          "bad": "She haves two children.",
+          "good": "She has two children.",
+          "why": "Have es irregular: has."
+         },
+         {
+          "bad": "Where she lives?",
+          "good": "Where does she live?",
+          "why": "Falta el auxiliar does."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Completa con el verbo «study»: «My son ___ engineering.»",
+          "a": "<strong>studies</strong>."
+         },
+         {
+          "q": "Haz la pregunta: «Tomás works on Saturdays.»",
+          "a": "<strong>Does Tomás work on Saturdays?</strong>"
+         },
+         {
+          "q": "Niega: «The bus stops here.»",
+          "a": "<strong>The bus doesn't stop here.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -933,6 +1163,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

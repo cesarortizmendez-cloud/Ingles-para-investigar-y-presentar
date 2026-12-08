@@ -1,7 +1,7 @@
 {
  "id": "B06",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "La hora, los días y mi rutina",
  "day": 6,
@@ -300,6 +300,217 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B06",
+    "idea": "El <strong>presente simple</strong> sirve para rutinas, hábitos y hechos. Con I, you, we, they el verbo va <strong>tal cual</strong> (I work). Para la hora y el tiempo: <strong>at</strong> (hora exacta), <strong>on</strong> (días y fechas), <strong>in</strong> (meses, años, partes del día).",
+    "sections": [
+     {
+      "title": "Cómo se forma (I, you, we, they)",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Con estos sujetos el verbo queda en su forma base, sin cambios."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Sujeto",
+         "Verbo",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "I",
+          "work",
+          "I work at a university."
+         ],
+         [
+          "you",
+          "live",
+          "You live in Santiago."
+         ],
+         [
+          "we",
+          "start",
+          "We start at 8."
+         ],
+         [
+          "they",
+          "have",
+          "They have lunch at one."
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "La negación se hace con <strong>don't</strong> + verbo: I <strong>don't</strong> work on Sundays. La pregunta con <strong>Do</strong> al inicio: <strong>Do</strong> you work on Saturdays? (Lo verás en detalle en el capítulo siguiente)."
+       }
+      ]
+     },
+     {
+      "title": "Cuándo se usa",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Rutina diaria",
+          "en": "I get up at six and I take the bus.",
+          "es": "Me levanto a las seis y tomo el bus."
+         },
+         {
+          "case": "Hábitos de trabajo",
+          "en": "We have a meeting every Monday.",
+          "es": "Tenemos reunión todos los lunes."
+         },
+         {
+          "case": "Hechos permanentes",
+          "en": "They live in Valparaíso.",
+          "es": "Viven en Valparaíso."
+         },
+         {
+          "case": "Horarios",
+          "en": "The lab opens at nine.",
+          "es": "El laboratorio abre a las nueve."
+         }
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "El presente simple <strong>no</strong> se usa para lo que está pasando en este momento; para eso está el presente continuo (capítulo B13)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "At, on, in para el tiempo",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Preposición",
+         "Se usa con",
+         "Ejemplos"
+        ],
+        "rows": [
+         [
+          "<strong>at</strong>",
+          "hora exacta, momentos puntuales",
+          "at 7:30, at noon, at night, at the weekend (británico)"
+         ],
+         [
+          "<strong>on</strong>",
+          "días y fechas",
+          "on Monday, on Mondays, on March 5th, on my birthday"
+         ],
+         [
+          "<strong>in</strong>",
+          "meses, años, estaciones, partes del día",
+          "in May, in 2026, in summer, in the morning, in the afternoon"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Piensa en un embudo: <strong>in</strong> es lo más amplio (un mes, un año), <strong>on</strong> es un día, <strong>at</strong> es un punto exacto."
+       },
+       {
+        "type": "note",
+        "items": [
+         "Excepciones útiles: <strong>at night</strong> (no «in the night»), <strong>on Monday morning</strong> (día + parte del día → on)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Decir la hora",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "It's eight o'clock.",
+          "es": "Son las ocho en punto."
+         },
+         {
+          "en": "It's half past nine.",
+          "es": "Son las nueve y media."
+         },
+         {
+          "en": "It's a quarter to five.",
+          "es": "Son un cuarto para las cinco."
+         },
+         {
+          "en": "The class starts at 10:15 (ten fifteen).",
+          "es": "La clase empieza a las 10:15."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I work in Monday.",
+          "good": "I work on Monday.",
+          "why": "Con días se usa on."
+         },
+         {
+          "bad": "The meeting is in 3 o'clock.",
+          "good": "The meeting is at 3 o'clock.",
+          "why": "Hora exacta: at."
+         },
+         {
+          "bad": "I am work at a hospital.",
+          "good": "I work at a hospital.",
+          "why": "No se mezcla am con otro verbo en presente simple."
+         },
+         {
+          "bad": "in the night",
+          "good": "at night",
+          "why": "Expresión fija."
+         },
+         {
+          "bad": "We start the class at the 8.",
+          "good": "We start the class at 8.",
+          "why": "Las horas no llevan artículo."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Completa: «I have English class ___ Tuesdays ___ 6 p.m.»",
+          "a": "<strong>on</strong> Tuesdays <strong>at</strong> 6 p.m."
+         },
+         {
+          "q": "Completa: «I was born ___ 1985, ___ July.»",
+          "a": "<strong>in</strong> 1985, <strong>in</strong> July."
+         },
+         {
+          "q": "¿Cómo dices «Trabajamos en la mañana»?",
+          "a": "<strong>We work in the morning.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -926,6 +1137,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

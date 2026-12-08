@@ -1,7 +1,7 @@
 {
  "id": "D16",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Pasiva en pasado: así se hizo el estudio",
  "day": 16,
@@ -296,6 +296,205 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D16",
+    "idea": "Para contar lo que <strong>se hizo</strong> en un estudio o proyecto terminado se usa la pasiva en pasado: <strong>was / were + participio</strong>. Es la forma principal de la sección de <strong>métodos</strong> de un paper o informe.",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Sujeto",
+         "be",
+         "participio",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "singular",
+          "<strong>was</strong>",
+          "+ participio",
+          "The survey <strong>was conducted</strong> in 2024."
+         ],
+         [
+          "plural",
+          "<strong>were</strong>",
+          "+ participio",
+          "Three sawmills <strong>were selected</strong>."
+         ],
+         [
+          "negativa",
+          "wasn't / weren't",
+          "",
+          "Humidity <strong>wasn't measured</strong>."
+         ],
+         [
+          "pregunta",
+          "Was / Were + sujeto",
+          "+ participio?",
+          "<strong>Were</strong> the samples <strong>dried</strong>?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Cuatro pasos para transformar",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Paso",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Activa",
+          "<strong>We selected</strong> three sawmills."
+         ],
+         [
+          "1. El objeto pasa a sujeto",
+          "Three sawmills…"
+         ],
+         [
+          "2. was / were según número",
+          "Three sawmills <strong>were</strong>…"
+         ],
+         [
+          "3. Participio del verbo",
+          "Three sawmills were <strong>selected</strong>."
+         ],
+         [
+          "4. by + agente solo si importa",
+          "(by us → se omite)"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Verbos típicos de la sección de métodos",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Pasiva",
+         "Español"
+        ],
+        "rows": [
+         [
+          "was conducted / carried out",
+          "se realizó, se llevó a cabo"
+         ],
+         [
+          "were collected / obtained",
+          "se recogieron / se obtuvieron"
+         ],
+         [
+          "were selected / chosen",
+          "se seleccionaron / se eligieron"
+         ],
+         [
+          "was measured / recorded",
+          "se midió / se registró"
+         ],
+         [
+          "were analysed using…",
+          "se analizaron con…"
+         ],
+         [
+          "was approved by…",
+          "fue aprobado por…"
+         ],
+         [
+          "were interviewed",
+          "fueron entrevistados"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Sección de métodos",
+          "en": "Data were collected every hour and were analysed using R.",
+          "es": "Los datos se recogieron cada hora y se analizaron con R."
+         },
+         {
+          "case": "Informe de un incidente",
+          "en": "The leak was detected at 3 a.m. and the line was shut down.",
+          "es": "La fuga se detectó a las 3 y se detuvo la línea."
+         },
+         {
+          "case": "Historia de una obra",
+          "en": "The bridge was built in 1960 and was repaired in 2010.",
+          "es": "El puente se construyó en 1960 y se reparó en 2010."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "The samples was dried.",
+          "good": "The samples were dried.",
+          "why": "Plural: were."
+         },
+         {
+          "bad": "The survey was conduct in May.",
+          "good": "The survey was conducted in May.",
+          "why": "Falta el participio."
+         },
+         {
+          "bad": "Was selected three companies.",
+          "good": "Three companies were selected.",
+          "why": "Falta el sujeto al inicio."
+         },
+         {
+          "bad": "The data were analysed by us using R.",
+          "good": "The data were analysed using R.",
+          "why": "«By us» sobra: es obvio."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Pasa a pasiva: «We interviewed twelve managers.»",
+          "a": "<strong>Twelve managers were interviewed.</strong>"
+         },
+         {
+          "q": "«El experimento se repitió tres veces.»",
+          "a": "<strong>The experiment was repeated three times.</strong>"
+         },
+         {
+          "q": "¿was o were? «The equipment ___ calibrated.»",
+          "a": "<strong>was</strong> (equipment es incontable, va en singular)."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -904,6 +1103,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

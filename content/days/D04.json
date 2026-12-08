@@ -1,7 +1,7 @@
 {
  "id": "D04",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Lo que estoy haciendo ahora",
  "day": 4,
@@ -296,6 +296,195 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D04",
+    "idea": "Usa el <strong>presente continuo</strong> (am/is/are + -ing) para lo que ocurre <strong>ahora</strong> o es <strong>temporal</strong> (un proyecto actual), y el <strong>presente simple</strong> para lo <strong>habitual o permanente</strong>.",
+    "sections": [
+     {
+      "title": "Las dos formas lado a lado",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Presente simple",
+         "Presente continuo"
+        ],
+        "rows": [
+         [
+          "Forma",
+          "I work · she works",
+          "I'm working · she's working"
+         ],
+         [
+          "Negativa",
+          "I don't work",
+          "I'm not working"
+         ],
+         [
+          "Pregunta",
+          "Do you work…?",
+          "Are you working…?"
+         ],
+         [
+          "Idea",
+          "siempre, habitualmente, en general",
+          "ahora, en este período, temporalmente"
+         ],
+         [
+          "Señales",
+          "usually, every day, always",
+          "now, currently, at the moment, this month"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Contrastes típicos en el trabajo",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "I teach statistics. This semester I'm teaching two extra courses.",
+          "es": "Hago clases de estadística. Este semestre estoy dictando dos cursos extra."
+         },
+         {
+          "en": "The plant usually produces 200 tons a day, but this week it's producing less.",
+          "es": "La planta normalmente produce 200 toneladas al día, pero esta semana está produciendo menos."
+         },
+         {
+          "en": "We work with local companies. Currently we're working on a new project.",
+          "es": "Trabajamos con empresas locales. Actualmente estamos trabajando en un proyecto nuevo."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Presentarte profesionalmente",
+          "en": "I work at the University of Talca and I'm currently working on a solar energy project.",
+          "es": "Trabajo en la U. de Talca y actualmente estoy en un proyecto de energía solar."
+         },
+         {
+          "case": "Informar el estado de algo",
+          "en": "The technicians are repairing the boiler.",
+          "es": "Los técnicos están reparando la caldera."
+         },
+         {
+          "case": "Hablar de tendencias actuales",
+          "en": "More companies are using AI tools.",
+          "es": "Cada vez más empresas están usando herramientas de IA."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Verbos que no van en continuo",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Los verbos que expresan <strong>estados</strong> (no acciones) se usan en presente simple aunque hablemos de ahora:"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Tipo",
+         "Verbos"
+        ],
+        "rows": [
+         [
+          "mente",
+          "know, understand, believe, think (= opinar), remember, mean"
+         ],
+         [
+          "gustos",
+          "like, love, hate, prefer, want, need"
+         ],
+         [
+          "posesión y relación",
+          "have (= poseer), own, belong, contain, consist of, depend on"
+         ]
+        ]
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "I understand the problem now.",
+          "es": "Ahora entiendo el problema."
+         },
+         {
+          "en": "This file contains the raw data.",
+          "es": "Este archivo contiene los datos brutos."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Actually I'm working on a project.",
+          "good": "Currently I'm working on a project.",
+          "why": "«Actually» significa «en realidad», no «actualmente»."
+         },
+         {
+          "bad": "I'm working here since 2020.",
+          "good": "I've worked here since 2020.",
+          "why": "Con since se usa present perfect (capítulo D12)."
+         },
+         {
+          "bad": "The file is containing errors.",
+          "good": "The file contains errors.",
+          "why": "Contain es un verbo de estado."
+         },
+         {
+          "bad": "Now I work on the report.",
+          "good": "I'm working on the report now.",
+          "why": "Acción en curso: continuo."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Normalmente uso R, pero esta semana estoy usando Python.»",
+          "a": "<strong>I usually use R, but this week I'm using Python.</strong>"
+         },
+         {
+          "q": "¿Correcto o no? «I'm needing more time.»",
+          "a": "Incorrecto: <strong>I need more time.</strong> (need es de estado)."
+         },
+         {
+          "q": "¿Cómo dices «actualmente» en inglés?",
+          "a": "<strong>currently</strong> / <strong>at the moment</strong> (no actually)."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -932,6 +1121,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

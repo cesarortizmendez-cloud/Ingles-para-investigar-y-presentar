@@ -1,7 +1,7 @@
 {
  "id": "B18",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Planes e invitaciones: going to y will",
  "day": 18,
@@ -300,6 +300,205 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B18",
+    "idea": "Para el futuro hay dos formas principales: <strong>be going to</strong> para <strong>planes ya decididos</strong> y predicciones con evidencia, y <strong>will</strong> para <strong>decisiones del momento</strong>, ofrecimientos, promesas y predicciones de opinión.",
+    "sections": [
+     {
+      "title": "Be going to",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Forma",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "am / is / are + <strong>going to</strong> + verbo",
+          "I'm going to visit my sister."
+         ],
+         [
+          "Negativa",
+          "am / is / are + not + going to",
+          "We aren't going to travel."
+         ],
+         [
+          "Pregunta",
+          "Am / Is / Are + sujeto + going to…?",
+          "Are you going to buy it?"
+         ]
+        ]
+       },
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Plan decidido antes",
+          "en": "I'm going to start an English course in March.",
+          "es": "Voy a empezar un curso de inglés en marzo."
+         },
+         {
+          "case": "Predicción con evidencia",
+          "en": "Look at the clouds. It's going to rain.",
+          "es": "Mira las nubes. Va a llover."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Will",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Forma",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Afirmativa",
+          "<strong>will</strong> ('ll) + verbo",
+          "I'll help you."
+         ],
+         [
+          "Negativa",
+          "<strong>won't</strong> (will not) + verbo",
+          "It won't take long."
+         ],
+         [
+          "Pregunta",
+          "<strong>Will</strong> + sujeto + verbo?",
+          "Will you be there?"
+         ]
+        ]
+       },
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Decisión en el momento",
+          "en": "The phone is ringing. I'll answer it.",
+          "es": "Suena el teléfono. Yo contesto."
+         },
+         {
+          "case": "Ofrecimiento",
+          "en": "I'll carry your bag.",
+          "es": "Yo te llevo el bolso."
+         },
+         {
+          "case": "Promesa",
+          "en": "I'll send it tomorrow, I promise.",
+          "es": "Lo envío mañana, lo prometo."
+         },
+         {
+          "case": "Predicción u opinión",
+          "en": "I think it will be a good year.",
+          "es": "Creo que será un buen año."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Cómo elegir",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Pregúntate…",
+         "Usa",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "¿Lo decidí antes de hablar?",
+          "going to",
+          "I'm going to call him tonight. (ya lo había pensado)"
+         ],
+         [
+          "¿Lo decido ahora mismo?",
+          "will",
+          "Oh, I forgot! I'll call him now."
+         ],
+         [
+          "¿Veo pruebas ahora?",
+          "going to",
+          "She's going to fall!"
+         ],
+         [
+          "¿Es mi opinión o creencia?",
+          "will",
+          "I think prices will go up."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Con <strong>I think / I'm sure / probably</strong> se usa casi siempre will: «I think <strong>she'll</strong> like it»."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I going to travel.",
+          "good": "I'm going to travel.",
+          "why": "Falta am/is/are."
+         },
+         {
+          "bad": "I will to call you.",
+          "good": "I'll call you.",
+          "why": "Después de will no va «to»."
+         },
+         {
+          "bad": "She wills come.",
+          "good": "She will come.",
+          "why": "Will nunca cambia."
+         },
+         {
+          "bad": "I'm going to answer the phone (al sonar de repente)",
+          "good": "I'll answer it.",
+          "why": "Decisión espontánea: will."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Ya compraste los pasajes: «Viajo a Lima en julio.»",
+          "a": "<strong>I'm going to travel to Lima in July.</strong>"
+         },
+         {
+          "q": "Ofrécete a ayudar: «Yo te ayudo.»",
+          "a": "<strong>I'll help you.</strong>"
+         },
+         {
+          "q": "Opinión: «Creo que va a ganar.»",
+          "a": "<strong>I think she'll win.</strong> (o he'll)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -961,6 +1160,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

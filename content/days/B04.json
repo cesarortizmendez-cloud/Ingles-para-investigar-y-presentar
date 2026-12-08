@@ -1,7 +1,7 @@
 {
  "id": "B04",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "La familia y las personas",
  "day": 4,
@@ -300,6 +300,231 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B04",
+    "idea": "Para decir de quién es algo se usan los <strong>adjetivos posesivos</strong> (my, your, his, her…) antes del sustantivo, o <strong>'s</strong> después del nombre del dueño: <strong>Linda's car</strong> = el auto de Linda.",
+    "sections": [
+     {
+      "title": "Adjetivos posesivos",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Sujeto",
+         "Posesivo",
+         "Español",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "I",
+          "<strong>my</strong>",
+          "mi, mis",
+          "my sister, my sisters"
+         ],
+         [
+          "you",
+          "<strong>your</strong>",
+          "tu, su (de usted), su (de ustedes)",
+          "your office"
+         ],
+         [
+          "he",
+          "<strong>his</strong>",
+          "su (de él)",
+          "his wife"
+         ],
+         [
+          "she",
+          "<strong>her</strong>",
+          "su (de ella)",
+          "her husband"
+         ],
+         [
+          "it",
+          "<strong>its</strong>",
+          "su (de una cosa)",
+          "The company and its workers"
+         ],
+         [
+          "we",
+          "<strong>our</strong>",
+          "nuestro/a/os/as",
+          "our project"
+         ],
+         [
+          "they",
+          "<strong>their</strong>",
+          "su (de ellos)",
+          "their children"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "El posesivo <strong>no cambia</strong> si la cosa poseída es plural: my brother, <strong>my</strong> brothers. Lo que cambia es <strong>el dueño</strong>: si es hombre, his; si es mujer, her."
+       },
+       {
+        "type": "note",
+        "items": [
+         "El español «su» es ambiguo; el inglés no: «su libro» puede ser <strong>his</strong> book, <strong>her</strong> book, <strong>your</strong> book o <strong>their</strong> book."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "El 's (genitivo sajón)",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "En vez de «el libro <strong>de</strong> Tomás», el inglés pone primero al dueño + <strong>'s</strong> + la cosa: <strong>Tomás's book</strong>."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Caso",
+         "Forma",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "dueño singular",
+          "+ <strong>'s</strong>",
+          "my brother<strong>'s</strong> car (el auto de mi hermano)"
+         ],
+         [
+          "dueño plural terminado en s",
+          "solo <strong>'</strong>",
+          "my parents<strong>'</strong> house (la casa de mis padres)"
+         ],
+         [
+          "plural irregular",
+          "+ <strong>'s</strong>",
+          "the children<strong>'s</strong> room"
+         ],
+         [
+          "dos dueños juntos",
+          "'s al final",
+          "Tomás and Ana<strong>'s</strong> son"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "No confundas: <strong>it's</strong> = it is · <strong>its</strong> = su (de una cosa). The lab has its own budget."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Hablar de la familia",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "This is my sister. Her name is Carla.",
+          "es": "Esta es mi hermana. Se llama Carla."
+         },
+         {
+          "en": "My father's name is Jorge.",
+          "es": "Mi papá se llama Jorge."
+         },
+         {
+          "en": "Their son is an engineer.",
+          "es": "Su hijo (de ellos) es ingeniero."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Presentar a tu familia",
+          "en": "These are my parents, and this is my brother's daughter.",
+          "es": "Estos son mis padres y esta es la hija de mi hermano."
+         },
+         {
+          "case": "Aclarar de quién es algo",
+          "en": "Is this your laptop? No, it's Linda's.",
+          "es": "¿Es tu notebook? No, es de Linda."
+         },
+         {
+          "case": "Hablar de una institución",
+          "en": "The university and its students",
+          "es": "La universidad y sus estudiantes."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Linda and his husband",
+          "good": "Linda and her husband",
+          "why": "El posesivo concuerda con el dueño (Linda → her), no con la cosa."
+         },
+         {
+          "bad": "mys books",
+          "good": "my books",
+          "why": "El posesivo nunca va en plural."
+         },
+         {
+          "bad": "the car of my brother",
+          "good": "my brother's car",
+          "why": "Con personas se prefiere 's."
+         },
+         {
+          "bad": "The company changed it's logo.",
+          "good": "The company changed its logo.",
+          "why": "Its (posesivo) no lleva apóstrofo."
+         },
+         {
+          "bad": "Is the house of Ana.",
+          "good": "It's Ana's house.",
+          "why": "Falta el sujeto y se usa 's."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Carmen y su hijo»",
+          "a": "<strong>Carmen and her son</strong> (Carmen es mujer → her)."
+         },
+         {
+          "q": "«El laboratorio de los ingenieros»",
+          "a": "<strong>the engineers' lab</strong> (plural en -s → solo apóstrofo)."
+         },
+         {
+          "q": "¿its o it's? «___ a good idea» / «the city and ___ history»",
+          "a": "<strong>It's</strong> a good idea · the city and <strong>its</strong> history."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -932,6 +1157,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

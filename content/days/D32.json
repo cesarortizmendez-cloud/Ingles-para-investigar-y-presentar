@@ -1,7 +1,7 @@
 {
  "id": "D32",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Condicionales reales: if + presente",
  "day": 32,
@@ -296,6 +296,193 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D32",
+    "idea": "El <strong>condicional cero</strong> (<strong>If + presente, presente</strong>) describe hechos que <strong>siempre</strong> se cumplen. El <strong>primer condicional</strong> (<strong>If + presente, will + verbo</strong>) describe un resultado <strong>probable en el futuro</strong>. Después de <strong>if</strong> nunca va will.",
+    "sections": [
+     {
+      "title": "Las dos estructuras",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Tipo",
+         "If… (condición)",
+         "Resultado",
+         "Uso"
+        ],
+        "rows": [
+         [
+          "Cero",
+          "If + presente simple",
+          "presente simple",
+          "regla, hecho general, ley física"
+         ],
+         [
+          "Primero",
+          "If + presente simple",
+          "will / can / may + verbo",
+          "situación real y posible en el futuro"
+         ]
+        ]
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "If the temperature falls, energy use rises.",
+          "es": "Si la temperatura baja, el consumo de energía sube. (siempre)"
+         },
+         {
+          "en": "If other sawmills adopt the schedule, they will save energy.",
+          "es": "Si otros aserraderos adoptan el horario, ahorrarán energía. (probable)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Variantes útiles",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Forma",
+         "Significado",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>unless</strong> = if… not",
+          "a menos que",
+          "Unless we fix it, the line will stop."
+         ],
+         [
+          "<strong>as long as / provided that</strong>",
+          "siempre que, con tal de que",
+          "It will work as long as the pressure stays below 5 bar."
+         ],
+         [
+          "<strong>when</strong> (en vez de if)",
+          "cuando, es seguro que pasará",
+          "When the test finishes, I'll send you the data."
+         ],
+         [
+          "imperativo en el resultado",
+          "instrucción",
+          "If the alarm sounds, leave the building."
+         ],
+         [
+          "may / might / could en el resultado",
+          "menos seguro",
+          "If we reduce the speed, defects may fall."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Orden y coma",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Las dos partes pueden ir en cualquier orden. Si <strong>if va primero</strong>, se pone <strong>coma</strong>; si va segundo, no."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "If it rains, we will postpone the test.",
+          "es": "Si llueve, posponemos la prueba."
+         },
+         {
+          "en": "We will postpone the test if it rains.",
+          "es": "Posponemos la prueba si llueve."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Normas y procedimientos",
+          "en": "If the pressure exceeds 6 bar, the valve opens automatically.",
+          "es": "Si la presión supera 6 bar, la válvula se abre sola."
+         },
+         {
+          "case": "Recomendaciones en un informe",
+          "en": "If the company invests in insulation, it will reduce heating costs.",
+          "es": "Si la empresa invierte en aislación, reducirá los costos de calefacción."
+         },
+         {
+          "case": "Negociar",
+          "en": "If you confirm the order today, we can deliver on Monday.",
+          "es": "Si confirma el pedido hoy, podemos entregar el lunes."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "If it will rain, we will cancel.",
+          "good": "If it rains, we will cancel.",
+          "why": "Después de if: presente."
+         },
+         {
+          "bad": "If you will send it, I will check it.",
+          "good": "If you send it, I will check it.",
+          "why": "Igual: presente después de if."
+         },
+         {
+          "bad": "Unless you don't call, I'll wait.",
+          "good": "Unless you call, I'll wait.",
+          "why": "Unless ya es negativo."
+         },
+         {
+          "bad": "If the temperature falls energy use rises.",
+          "good": "If the temperature falls, energy use rises.",
+          "why": "Coma tras la parte con if."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Si mezclas agua y aceite, no se combinan.»",
+          "a": "<strong>If you mix water and oil, they don't combine.</strong>"
+         },
+         {
+          "q": "«Si terminamos a tiempo, enviaremos el informe el viernes.»",
+          "a": "<strong>If we finish on time, we will send the report on Friday.</strong>"
+         },
+         {
+          "q": "Con unless: «Si no lo reparamos, fallará.»",
+          "a": "<strong>Unless we repair it, it will fail.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -890,6 +1077,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

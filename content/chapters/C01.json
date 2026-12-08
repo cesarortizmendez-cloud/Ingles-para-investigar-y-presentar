@@ -1,7 +1,7 @@
 {
   "id": "C01",
   "kind": "chapter",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "status": "borrador",
   "title": "Identidad académica",
   "stage": "E1",
@@ -266,6 +266,224 @@
         "year": 2026,
         "adaptation": "personas ficticias"
       }
+    },
+    {
+      "id": "C01-RG",
+      "type": "capsule",
+      "title": "Presentarse profesionalmente: tiempos y preposiciones",
+      "guide": {
+        "code": "C01",
+        "idea": "Una buena presentación profesional combina <strong>presente simple</strong> (lo estable: cargo, institución, área) y <strong>presente continuo</strong> (lo actual: el proyecto de ahora), con las <strong>preposiciones</strong> correctas: work <strong>as</strong> (cargo), <strong>at</strong> (institución), <strong>in</strong> (área o ciudad), <strong>on</strong> (proyecto).",
+        "sections": [
+          {
+            "title": "La estructura de una presentación profesional",
+            "blocks": [
+              {
+                "type": "table",
+                "head": [
+                  "Paso",
+                  "Qué dices",
+                  "Ejemplo"
+                ],
+                "rows": [
+                  [
+                    "1. Nombre",
+                    "quién eres",
+                    "Hi, I'm Carla Pérez."
+                  ],
+                  [
+                    "2. Cargo e institución",
+                    "presente simple + as / at",
+                    "I work as a lecturer at the University of Santiago."
+                  ],
+                  [
+                    "3. Área",
+                    "presente simple + in",
+                    "I specialise in logistics."
+                  ],
+                  [
+                    "4. Proyecto actual",
+                    "presente continuo + on",
+                    "I'm currently working on a simulation model for ports."
+                  ],
+                  [
+                    "5. Interés o propósito",
+                    "interested in / looking for",
+                    "I'm interested in meeting people who work with port data."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Las preposiciones que más se confunden",
+            "blocks": [
+              {
+                "type": "table",
+                "head": [
+                  "Expresión",
+                  "Uso",
+                  "Ejemplo"
+                ],
+                "rows": [
+                  [
+                    "work <strong>as</strong>",
+                    "cargo o rol",
+                    "I work as a project engineer."
+                  ],
+                  [
+                    "work <strong>at / for</strong>",
+                    "institución (at) o empleador (for)",
+                    "She works at INIA. He works for a mining company."
+                  ],
+                  [
+                    "<strong>in</strong>",
+                    "área, departamento, ciudad, país",
+                    "I work in quality control. Our office is in Concepción."
+                  ],
+                  [
+                    "work <strong>on</strong>",
+                    "proyecto o tarea concreta",
+                    "We're working on a new dashboard."
+                  ],
+                  [
+                    "focus <strong>on</strong>",
+                    "centrarse en",
+                    "My research focuses on supply chains."
+                  ],
+                  [
+                    "interested <strong>in</strong>",
+                    "interesado en",
+                    "I'm interested in simulation."
+                  ],
+                  [
+                    "responsible <strong>for</strong>",
+                    "a cargo de",
+                    "I'm responsible for safety training."
+                  ],
+                  [
+                    "specialise <strong>in</strong>",
+                    "especializarse en",
+                    "She specialises in hydraulics."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Presente simple + presente continuo",
+            "blocks": [
+              {
+                "type": "p",
+                "items": [],
+                "html": "El presente simple da el marco estable; el continuo muestra lo que estás haciendo ahora. Juntos suenan naturales y profesionales."
+              },
+              {
+                "type": "ex",
+                "items": [
+                  {
+                    "en": "I teach operations research and I'm currently supervising three theses.",
+                    "es": "Enseño investigación de operaciones y actualmente dirijo tres tesis."
+                  },
+                  {
+                    "en": "Our group develops sensors for agriculture. This year we're testing them in the field.",
+                    "es": "Nuestro grupo desarrolla sensores agrícolas. Este año los estamos probando en terreno."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Casos de uso",
+            "blocks": [
+              {
+                "type": "use",
+                "items": [
+                  {
+                    "case": "En un congreso",
+                    "en": "I'm a researcher at the University of Bío-Bío and I work on timber structures.",
+                    "es": "Soy investigador de la U. del Bío-Bío y trabajo en estructuras de madera."
+                  },
+                  {
+                    "case": "En una reunión con una empresa",
+                    "en": "I'm responsible for the maintenance team at the plant.",
+                    "es": "Estoy a cargo del equipo de mantenimiento de la planta."
+                  },
+                  {
+                    "case": "En un correo",
+                    "en": "I am writing to introduce myself. I am a civil engineer working in water management.",
+                    "es": "Le escribo para presentarme. Soy ingeniero civil y trabajo en gestión hídrica."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Errores típicos de hispanohablantes",
+            "blocks": [
+              {
+                "type": "err",
+                "items": [
+                  {
+                    "bad": "I work like a teacher.",
+                    "good": "I work as a teacher.",
+                    "why": "Para el cargo: as. «Like» significa «al modo de»."
+                  },
+                  {
+                    "bad": "I work in the University of Chile.",
+                    "good": "I work at the University of Chile.",
+                    "why": "Institución: at."
+                  },
+                  {
+                    "bad": "My research focuses in energy.",
+                    "good": "My research focuses on energy.",
+                    "why": "Focus on."
+                  },
+                  {
+                    "bad": "I'm interested on robotics.",
+                    "good": "I'm interested in robotics.",
+                    "why": "Interested in."
+                  },
+                  {
+                    "bad": "Actually I'm working on a model.",
+                    "good": "Currently I'm working on a model.",
+                    "why": "Actually = en realidad."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Compruébalo tú",
+            "blocks": [
+              {
+                "type": "quiz",
+                "items": [
+                  {
+                    "q": "«Trabajo como analista en una empresa minera.»",
+                    "a": "<strong>I work as an analyst at a mining company.</strong> (o for)"
+                  },
+                  {
+                    "q": "«Mi investigación se centra en el agua.»",
+                    "a": "<strong>My research focuses on water.</strong>"
+                  },
+                  {
+                    "q": "«Actualmente estoy escribiendo un artículo.»",
+                    "a": "<strong>I'm currently writing a paper.</strong>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "fictional_data": false,
+      "provenance": {
+        "author": "Equipo editorial del curso (Claude, revisión pendiente)",
+        "license": "Original del proyecto",
+        "year": 2026,
+        "adaptation": "texto didáctico original"
+      }
     }
   ],
   "lessons": [
@@ -389,6 +607,7 @@
       "title": "Descubrir el lenguaje de una presentación profesional",
       "intro": "Fíjate en las preposiciones y en el orden de las palabras. Explicación breve: 'at' + institución, 'in' + ciudad o área, 'on' + proyecto.",
       "resources": [
+        "C01-RG",
         "C01-R01"
       ],
       "activities": [

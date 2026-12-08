@@ -1,7 +1,7 @@
 {
  "id": "B01",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Hola: saludar y presentarte",
  "day": 1,
@@ -300,6 +300,254 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B01",
+    "idea": "En inglés <strong>la oración siempre lleva sujeto</strong> (I, you, he…). El verbo <strong>to be</strong> significa a la vez «ser» y «estar», y solo tiene tres formas en presente: <strong>am, is, are</strong>.",
+    "sections": [
+     {
+      "title": "Los pronombres sujeto",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "El pronombre sujeto dice <strong>quién</strong> hace la acción. En español lo podemos omitir («Soy Tomás») porque el verbo ya indica la persona; en inglés el verbo casi no cambia, así que <strong>el pronombre es obligatorio</strong>."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Pronombre",
+         "Significado",
+         "Ojo con…"
+        ],
+        "rows": [
+         [
+          "<strong>I</strong>",
+          "yo",
+          "siempre con mayúscula, aunque esté a mitad de la oración"
+         ],
+         [
+          "<strong>you</strong>",
+          "tú, usted, ustedes",
+          "la misma palabra para singular, plural, formal e informal"
+         ],
+         [
+          "<strong>he</strong>",
+          "él",
+          "solo personas (y a veces mascotas)"
+         ],
+         [
+          "<strong>she</strong>",
+          "ella",
+          "solo personas"
+         ],
+         [
+          "<strong>it</strong>",
+          "eso (cosas, animales, ideas)",
+          "no tiene equivalente en español: «Es grande» → <strong>It is big.</strong>"
+         ],
+         [
+          "<strong>we</strong>",
+          "nosotros, nosotras",
+          ""
+         ],
+         [
+          "<strong>they</strong>",
+          "ellos, ellas",
+          "también para cosas en plural"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Las formas de to be",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Forma completa",
+         "Contracción (al hablar)",
+         "Español"
+        ],
+        "rows": [
+         [
+          "I <strong>am</strong>",
+          "I'm",
+          "yo soy / estoy"
+         ],
+         [
+          "you <strong>are</strong>",
+          "you're",
+          "tú eres / estás; usted es; ustedes son"
+         ],
+         [
+          "he / she / it <strong>is</strong>",
+          "he's / she's / it's",
+          "él / ella es / está; eso es"
+         ],
+         [
+          "we <strong>are</strong>",
+          "we're",
+          "somos / estamos"
+         ],
+         [
+          "they <strong>are</strong>",
+          "they're",
+          "son / están"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Truco para recordarlo: <strong>am</strong> va solo con I; <strong>is</strong> con una sola persona o cosa (he, she, it, Linda, the airport); <strong>are</strong> con todo lo demás (you, we, they, plurales)."
+       },
+       {
+        "type": "note",
+        "items": [
+         "Las contracciones (I'm, she's) son lo normal al hablar y en mensajes. En un informe formal se escriben completas (I am, she is)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Ser y estar: una sola palabra",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "To be cubre los dos verbos del español. El contexto aclara el significado:"
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "I am an engineer.",
+          "es": "Soy ingeniero. (identidad, profesión)"
+         },
+         {
+          "en": "I am tired.",
+          "es": "Estoy cansado. (estado)"
+         },
+         {
+          "en": "The lab is on the second floor.",
+          "es": "El laboratorio está en el segundo piso. (ubicación)"
+         },
+         {
+          "en": "It is cold today.",
+          "es": "Hoy hace frío. (clima: «it» como sujeto vacío)"
+         },
+         {
+          "en": "I am 35 years old.",
+          "es": "Tengo 35 años. (¡la edad va con to be, no con have!)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Presentarte",
+          "en": "Hello, I'm Tomás. I'm an engineer from Chile.",
+          "es": "Hola, soy Tomás. Soy ingeniero de Chile."
+         },
+         {
+          "case": "Presentar a otra persona",
+          "en": "This is Linda. She's my colleague.",
+          "es": "Ella es Linda. Es mi colega."
+         },
+         {
+          "case": "Decir cómo estás",
+          "en": "I'm fine, thanks. And you?",
+          "es": "Bien, gracias. ¿Y tú?"
+         },
+         {
+          "case": "Hablar de una cosa",
+          "en": "It's a big airport.",
+          "es": "Es un aeropuerto grande."
+         },
+         {
+          "case": "Hablar de un grupo",
+          "en": "We're from the University of Concepción.",
+          "es": "Somos de la Universidad de Concepción."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "Am Tomás.",
+          "good": "I am Tomás.",
+          "why": "Falta el sujeto. En inglés nunca se omite."
+         },
+         {
+          "bad": "Is my friend.",
+          "good": "He is my friend.",
+          "why": "Hay que decir quién: he, she o it."
+         },
+         {
+          "bad": "Is cold.",
+          "good": "It is cold.",
+          "why": "Para el clima y la hora se usa «it» como sujeto."
+         },
+         {
+          "bad": "I have 35 years.",
+          "good": "I am 35 years old.",
+          "why": "La edad se dice con to be."
+         },
+         {
+          "bad": "i am an engineer.",
+          "good": "I am an engineer.",
+          "why": "«I» va siempre con mayúscula."
+         },
+         {
+          "bad": "They is engineers.",
+          "good": "They are engineers.",
+          "why": "Con they siempre are."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "¿Cómo dices «Es tarde»?",
+          "a": "<strong>It is late.</strong> (o It's late.) «It» es el sujeto vacío."
+         },
+         {
+          "q": "Completa: «Linda and I ___ colleagues.»",
+          "a": "<strong>are</strong>: Linda and I = we → are."
+         },
+         {
+          "q": "¿Cómo dices «Tengo 40 años»?",
+          "a": "<strong>I am 40 years old.</strong> (o simplemente I'm 40.)"
+         },
+         {
+          "q": "¿Qué pronombre usas para «el laboratorio»?",
+          "a": "<strong>it</strong>: The lab is new → It is new."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -965,6 +1213,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

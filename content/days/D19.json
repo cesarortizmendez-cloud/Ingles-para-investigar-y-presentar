@@ -1,7 +1,7 @@
 {
  "id": "D19",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Pasiva en present perfect: has been / have been",
  "day": 19,
@@ -296,6 +296,189 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D19",
+    "idea": "<strong>has / have been + participio</strong> cuenta lo que <strong>se ha hecho hasta ahora</strong>, sin decir quién. Es la forma típica de la <strong>introducción</strong> de un paper: qué se ha estudiado, qué se ha propuesto y qué <strong>no</strong> (la brecha).",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Sujeto",
+         "Forma",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "singular o incontable",
+          "<strong>has been</strong> + participio",
+          "This topic <strong>has been studied</strong> widely."
+         ],
+         [
+          "plural",
+          "<strong>have been</strong> + participio",
+          "Several methods <strong>have been proposed</strong>."
+         ],
+         [
+          "negativa",
+          "has not / have not been",
+          "The effect <strong>has not been measured</strong>."
+         ],
+         [
+          "pregunta",
+          "Has / Have + sujeto + been…?",
+          "<strong>Has</strong> the issue <strong>been solved</strong>?"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "La estructura de la «brecha» en una introducción",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Paso",
+         "Frase",
+         "Español"
+        ],
+        "rows": [
+         [
+          "1. Lo que se sabe",
+          "X <strong>has been widely studied</strong>.",
+          "X se ha estudiado ampliamente."
+         ],
+         [
+          "2. Lo que se ha hecho",
+          "Several models <strong>have been proposed</strong>.",
+          "Se han propuesto varios modelos."
+         ],
+         [
+          "3. La brecha",
+          "<strong>However</strong>, Y <strong>has not been examined</strong> in…",
+          "Sin embargo, Y no se ha examinado en…"
+         ],
+         [
+          "4. Tu aporte",
+          "This study <strong>addresses</strong> this gap.",
+          "Este estudio aborda esa brecha."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Introducción de un artículo",
+          "en": "Timber drying has been studied extensively; however, energy use in small sawmills has received little attention.",
+          "es": "El secado de madera se ha estudiado mucho; sin embargo, el consumo de energía en aserraderos pequeños ha recibido poca atención."
+         },
+         {
+          "case": "Informe de avance",
+          "en": "Twenty interviews have been completed so far.",
+          "es": "Hasta ahora se han completado veinte entrevistas."
+         },
+         {
+          "case": "Comunicación a clientes",
+          "en": "Your order has been shipped.",
+          "es": "Su pedido ha sido despachado."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Comparación con otras pasivas",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Pasiva",
+         "Idea",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "is / are + participio",
+          "general, siempre",
+          "The data are stored in the cloud."
+         ],
+         [
+          "was / were + participio",
+          "terminado, con momento",
+          "The data were collected in 2023."
+         ],
+         [
+          "has / have been + participio",
+          "hasta ahora, sin fecha",
+          "The data have been published."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "This topic has studied.",
+          "good": "This topic has been studied.",
+          "why": "Falta been."
+         },
+         {
+          "bad": "Many studies has been done.",
+          "good": "Many studies have been done.",
+          "why": "Plural: have."
+         },
+         {
+          "bad": "It has been studied in 2015.",
+          "good": "It was studied in 2015.",
+          "why": "Con fecha terminada: pasado."
+         },
+         {
+          "bad": "Has not been measure.",
+          "good": "It has not been measured.",
+          "why": "Falta el sujeto y el participio."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Se han propuesto varias soluciones.»",
+          "a": "<strong>Several solutions have been proposed.</strong>"
+         },
+         {
+          "q": "«Este problema no se ha resuelto.»",
+          "a": "<strong>This problem has not been solved.</strong>"
+         },
+         {
+          "q": "Escribe la brecha: «Se ha estudiado en Europa, pero no en Chile.»",
+          "a": "<strong>It has been studied in Europe, but it has not been examined in Chile.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -894,6 +1077,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

@@ -31,7 +31,7 @@ from learning_core import contract  # noqa: E402
 import meta  # noqa: E402
 
 PREFIX = "B"
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 b40.MINUTES = {"vocabulario": 15, "gramatica": 15, "escucha": 10, "lectura": 10, "habla": 10, "escritura": 5}
 b40.REGISTER = "cotidiano"
 b40.QUALITY = {"authors": ["Claude (redacción inicial)"], "reviewed_by": "", "license": "Original del proyecto",
@@ -40,7 +40,9 @@ b40.QUALITY = {"authors": ["Claude (redacción inicial)"], "reviewed_by": "", "l
                                                   {"version": "1.1.0", "date": "2026-12-07",
                                                    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."},
                                                   {"version": "1.2.0", "date": "2026-12-08",
-                                                   "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."}]}
+                                                   "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."},
+                {"version": "1.3.0", "date": "2026-12-08",
+                 "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."}]}
 
 UNITS = [importlib.import_module(f"unit{i}").DAYS for i in range(1, 5)]
 

@@ -1,7 +1,7 @@
 {
  "id": "B17",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Lo que hice: el pasado simple",
  "day": 17,
@@ -300,6 +300,246 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B17",
+    "idea": "El <strong>pasado simple</strong> cuenta acciones terminadas. Los verbos regulares agregan <strong>-ed</strong> (worked); los irregulares tienen forma propia (went, saw). En negativas y preguntas se usa <strong>did / didn't</strong> + verbo en forma base.",
+    "sections": [
+     {
+      "title": "Verbos regulares: -ed",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Verbo",
+         "Regla",
+         "Ejemplos"
+        ],
+        "rows": [
+         [
+          "la mayoría",
+          "+ ed",
+          "work → worked, visit → visited"
+         ],
+         [
+          "termina en -e",
+          "+ d",
+          "live → lived, arrive → arrived"
+         ],
+         [
+          "consonante + y",
+          "y → ied",
+          "study → studied, try → tried"
+         ],
+         [
+          "una sílaba consonante-vocal-consonante",
+          "duplica",
+          "stop → stopped, plan → planned"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Pronunciación de -ed: /t/ después de sonidos sordos (worked, stopped), /d/ después de sonoros (lived, played), /ɪd/ —una sílaba extra— solo tras t o d (visited, needed)."
+       }
+      ]
+     },
+     {
+      "title": "Verbos irregulares frecuentes",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Verbo",
+         "Pasado",
+         "Español"
+        ],
+        "rows": [
+         [
+          "go",
+          "<strong>went</strong>",
+          "fui, fue"
+         ],
+         [
+          "have",
+          "<strong>had</strong>",
+          "tuve"
+         ],
+         [
+          "get",
+          "<strong>got</strong>",
+          "obtuve, llegué"
+         ],
+         [
+          "make",
+          "<strong>made</strong>",
+          "hice (fabricar)"
+         ],
+         [
+          "do",
+          "<strong>did</strong>",
+          "hice (realizar)"
+         ],
+         [
+          "see",
+          "<strong>saw</strong>",
+          "vi"
+         ],
+         [
+          "take",
+          "<strong>took</strong>",
+          "tomé"
+         ],
+         [
+          "come",
+          "<strong>came</strong>",
+          "vine"
+         ],
+         [
+          "buy",
+          "<strong>bought</strong>",
+          "compré"
+         ],
+         [
+          "say / tell",
+          "<strong>said / told</strong>",
+          "dije"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Aprende los irregulares en frases cortas, no en listas sueltas: «I went to Lima», «I took a taxi», «I bought a ticket»."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Negativas y preguntas con did",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "",
+         "Forma",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Negativa",
+          "sujeto + <strong>didn't</strong> + verbo base",
+          "I didn't go. She didn't work."
+         ],
+         [
+          "Pregunta",
+          "<strong>Did</strong> + sujeto + verbo base?",
+          "Did you see the email?"
+         ],
+         [
+          "Con palabra interrogativa",
+          "Wh- + did + sujeto + verbo base",
+          "Where did you go? What did she say?"
+         ],
+         [
+          "Respuesta corta",
+          "Yes, I did. / No, I didn't.",
+          ""
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Did ya marca el pasado, así que el verbo vuelve a la forma base: «Did you <strong>go</strong>?» (no «Did you went?»)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Contar tu fin de semana",
+          "en": "I visited my parents and we cooked together.",
+          "es": "Visité a mis padres y cocinamos juntos."
+         },
+         {
+          "case": "Contar un viaje",
+          "en": "We went to Cusco and saw Machu Picchu.",
+          "es": "Fuimos a Cusco y vimos Machu Picchu."
+         },
+         {
+          "case": "Preguntar por un hecho",
+          "en": "Did you send the invoice? Yes, I sent it yesterday.",
+          "es": "¿Enviaste la factura? Sí, la envié ayer."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I go to the cinema yesterday.",
+          "good": "I went to the cinema yesterday.",
+          "why": "Hecho terminado: pasado simple."
+         },
+         {
+          "bad": "Did you went?",
+          "good": "Did you go?",
+          "why": "Después de did, forma base."
+         },
+         {
+          "bad": "I didn't saw him.",
+          "good": "I didn't see him.",
+          "why": "Después de didn't, forma base."
+         },
+         {
+          "bad": "Where you went?",
+          "good": "Where did you go?",
+          "why": "Falta el auxiliar did."
+         },
+         {
+          "bad": "I studyed.",
+          "good": "I studied.",
+          "why": "Consonante + y → ied."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Pasa al pasado: «We take a taxi.»",
+          "a": "<strong>We took a taxi.</strong>"
+         },
+         {
+          "q": "Pregunta: «¿Qué compraste?»",
+          "a": "<strong>What did you buy?</strong>"
+         },
+         {
+          "q": "Niega: «She called me.»",
+          "a": "<strong>She didn't call me.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -930,6 +1170,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

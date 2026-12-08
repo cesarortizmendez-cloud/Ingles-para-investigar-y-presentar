@@ -1,7 +1,7 @@
 {
  "id": "D02",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Lo que hago cada semana",
  "day": 2,
@@ -300,6 +300,170 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D02",
+    "idea": "El <strong>presente simple</strong> describe hábitos, procesos que se repiten, horarios y <strong>hechos que son verdad en general</strong>. Con he/she/it el verbo lleva <strong>-s</strong>.",
+    "sections": [
+     {
+      "title": "Cómo se forma",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Sujeto",
+         "Verbo",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "I / you / we / they",
+          "forma base",
+          "We <strong>test</strong> every sample."
+         ],
+         [
+          "he / she / it",
+          "base + <strong>-s / -es</strong>",
+          "The system <strong>records</strong> the temperature."
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Reglas de la -s: works · watches, fixes, goes · studies (consonante + y) · has (irregular)."
+       }
+      ]
+     },
+     {
+      "title": "Cuándo se usa",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Hábitos y rutinas",
+          "en": "I check my email at eight.",
+          "es": "Reviso mi correo a las ocho."
+         },
+         {
+          "case": "Hechos y verdades generales",
+          "en": "Steel expands when it heats up.",
+          "es": "El acero se dilata cuando se calienta."
+         },
+         {
+          "case": "Funcionamiento de un sistema",
+          "en": "The sensor measures the flow and sends the data to the server.",
+          "es": "El sensor mide el caudal y envía los datos al servidor."
+         },
+         {
+          "case": "Descripción de tu trabajo",
+          "en": "My team designs water treatment plants.",
+          "es": "Mi equipo diseña plantas de tratamiento de agua."
+         },
+         {
+          "case": "Horarios y programas",
+          "en": "The seminar starts at 3 p.m.",
+          "es": "El seminario empieza a las 15:00."
+         }
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "En documentos técnicos y manuales, el presente simple es el tiempo principal: describe cómo funcionan las cosas."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Palabras que lo acompañan",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Expresión",
+         "Posición",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "always, usually, often, sometimes, never",
+          "antes del verbo",
+          "We usually meet on Mondays."
+         ],
+         [
+          "every day / week, once a month",
+          "al final",
+          "The system updates every hour."
+         ],
+         [
+          "in general, normally, as a rule",
+          "al inicio",
+          "In general, the process takes two days."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "The machine stop automatically.",
+          "good": "The machine stops automatically.",
+          "why": "Sujeto singular: -s."
+         },
+         {
+          "bad": "She is work in the lab.",
+          "good": "She works in the lab.",
+          "why": "No se combina is con otro verbo en presente."
+         },
+         {
+          "bad": "I am agree.",
+          "good": "I agree.",
+          "why": "Agree es un verbo, no un adjetivo."
+         },
+         {
+          "bad": "The water boil at 100 °C.",
+          "good": "The water boils at 100 °C.",
+          "why": "Hecho general con sujeto singular: -s."
+         },
+         {
+          "bad": "He haves a meeting.",
+          "good": "He has a meeting.",
+          "why": "Have → has."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Completa con «depend»: «The result ___ on the temperature.»",
+          "a": "<strong>depends</strong>."
+         },
+         {
+          "q": "Describe: «El programa calcula la carga y muestra un gráfico.»",
+          "a": "<strong>The program calculates the load and shows a graph.</strong>"
+         },
+         {
+          "q": "¿Por qué «Water boils at 100 °C» va en presente simple?",
+          "a": "Porque es un <strong>hecho general</strong>, siempre verdadero."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -937,6 +1101,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

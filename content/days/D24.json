@@ -1,7 +1,7 @@
 {
  "id": "D24",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "Verbos prudentes: suggest, indicate, appear",
  "day": 24,
@@ -296,6 +296,216 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D24",
+    "idea": "Al presentar resultados se elige el verbo según el <strong>grado de certeza</strong> (hedging): <strong>show</strong> y <strong>demonstrate</strong> son fuertes; <strong>indicate</strong> es medio; <strong>suggest, appear to, seem to</strong> son prudentes. Y <strong>asociación no es causalidad</strong>: di «is associated with», no «causes», si el diseño no lo prueba.",
+    "sections": [
+     {
+      "title": "La escala de certeza",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Fuerza",
+         "Verbo",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "Muy fuerte",
+          "<strong>demonstrate, prove</strong>",
+          "The experiment demonstrates that… (raro con un solo estudio)"
+         ],
+         [
+          "Fuerte",
+          "<strong>show</strong>",
+          "The results show that energy use fell."
+         ],
+         [
+          "Media",
+          "<strong>indicate</strong>",
+          "The data indicate a link between…"
+         ],
+         [
+          "Prudente",
+          "<strong>suggest</strong>",
+          "These findings suggest that…"
+         ],
+         [
+          "Prudente",
+          "<strong>appear to / seem to</strong> + verbo",
+          "The new schedule appears to reduce costs."
+         ],
+         [
+          "Prudente",
+          "<strong>tend to</strong> + verbo",
+          "Older machines tend to use more energy."
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "«Prove» casi nunca se usa para un solo estudio: suena exagerado. En ciencia se prefiere «support» o «provide evidence for»."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Estructuras de cautela",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Estructura",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "The results suggest <strong>that</strong> + oración",
+          "The results suggest that training improves safety."
+         ],
+         [
+          "X <strong>appears to / seems to</strong> + verbo",
+          "Humidity appears to affect drying time."
+         ],
+         [
+          "It <strong>is likely / unlikely that</strong>…",
+          "It is likely that the effect is seasonal."
+         ],
+         [
+          "X <strong>is likely to</strong> + verbo",
+          "Costs are likely to rise."
+         ],
+         [
+          "<strong>may / might / could</strong> + verbo",
+          "This may explain the difference."
+         ],
+         [
+          "adverbios: <strong>possibly, probably, generally, largely</strong>",
+          "The difference is largely due to…"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Asociación frente a causalidad",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Si tu diseño…",
+         "Puedes decir",
+         "Evita"
+        ],
+        "rows": [
+         [
+          "es observacional (encuestas, registros)",
+          "X <strong>was associated with</strong> Y · X <strong>is linked to</strong> Y · X <strong>correlated with</strong> Y",
+          "X <strong>caused</strong> Y"
+         ],
+         [
+          "es un experimento con asignación aleatoria",
+          "X <strong>led to</strong> Y · X <strong>reduced</strong> Y",
+          "X <strong>proves</strong> Y"
+         ]
+        ]
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Night shifts were associated with more errors.",
+          "es": "Los turnos de noche se asociaron con más errores."
+         },
+         {
+          "en": "Higher temperatures correlated with lower output.",
+          "es": "Temperaturas más altas se correlacionaron con menor producción."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Discusión de un paper",
+          "en": "Our findings suggest that smaller sawmills could save up to 15% of energy.",
+          "es": "Nuestros resultados sugieren que los aserraderos pequeños podrían ahorrar hasta un 15 % de energía."
+         },
+         {
+          "case": "Informe a una empresa",
+          "en": "The data indicate that most delays occur on Mondays.",
+          "es": "Los datos indican que la mayoría de los retrasos ocurren los lunes."
+         },
+         {
+          "case": "Responder una crítica",
+          "en": "We don't claim causality; we only report an association.",
+          "es": "No afirmamos causalidad; solo reportamos una asociación."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "The results suggest an increase of costs.",
+          "good": "The results suggest that costs increase.",
+          "why": "Suggest + that + oración (o + sustantivo correcto: an increase in costs)."
+         },
+         {
+          "bad": "This proves that X causes Y.",
+          "good": "This suggests that X is associated with Y.",
+          "why": "Un estudio observacional no prueba causalidad."
+         },
+         {
+          "bad": "It seems that reduces costs.",
+          "good": "It seems to reduce costs.",
+          "why": "Seem to + verbo, o «It seems that it reduces…»."
+         },
+         {
+          "bad": "The data indicates…",
+          "good": "The data indicate…",
+          "why": "En ciencia, data suele tratarse como plural."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Haz más prudente: «Remote work increases productivity.»",
+          "a": "<strong>Remote work appears to increase productivity.</strong> / <strong>may increase</strong>."
+         },
+         {
+          "q": "Estudio con encuestas: «El estrés causó más errores.»",
+          "a": "<strong>Stress was associated with more errors.</strong>"
+         },
+         {
+          "q": "Ordena de más fuerte a más prudente: suggest, show, indicate",
+          "a": "<strong>show → indicate → suggest</strong>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -896,6 +1106,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

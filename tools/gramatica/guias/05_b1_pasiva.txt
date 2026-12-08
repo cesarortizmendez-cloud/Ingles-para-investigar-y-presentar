@@ -1,0 +1,210 @@
+#! Nivel B1 · la voz pasiva, capítulos D15–D20
+
+@@ D15
+idea: En la **voz pasiva** el sujeto **recibe** la acción: «Energy use **is measured**» (el consumo **se mide**). Se forma con **is / are + participio**. Es la forma típica de manuales, procesos y métodos, porque importa **qué** se hace, no quién.
+## Activa y pasiva
+h: | Sujeto | Verbo | Idea
+t: Activa | The sensors | **measure** energy use. | los sensores hacen la acción
+t: Pasiva | Energy use | **is measured** (by the sensors). | el consumo recibe la acción
+p: El objeto de la activa (energy use) pasa a ser el sujeto de la pasiva. Quien hace la acción se puede agregar con **by**, pero casi siempre se omite.
+## Cómo se forma en presente
+h: Sujeto | be | participio | Ejemplo
+t: singular o incontable | **is** | + participio | The water **is filtered** twice.
+t: plural | **are** | + participio | The samples **are stored** at 4 °C.
+t: negativa | isn't / aren't | + participio | The data **aren't shared** publicly.
+t: pregunta | Is / Are + sujeto | + participio? | **Is** the report **reviewed** by the manager?
+## «Se» en español → pasiva en inglés
+p: Muchas oraciones con «se» del español se traducen con pasiva:
+e: Se usa en la industria del cemento. = It is used in the cement industry.
+e: Las piezas se pintan a mano. = The parts are painted by hand.
+e: Se recomienda usar guantes. = Gloves are recommended.
+e: ¿Cómo se dice esto en inglés? = How is this said in English?
+e: Se fabrica en Chile. = It is made in Chile.
+## Casos de uso
+u: Describir un proceso industrial = First, the logs are cut. Then they are dried and sorted. = Primero se cortan los troncos. Luego se secan y se clasifican.
+u: Manual o procedimiento = The valve is closed before maintenance. = La válvula se cierra antes de la mantención.
+u: Hechos generales = English is spoken in many countries. = El inglés se habla en muchos países.
+n: Para describir un proceso paso a paso, combina la pasiva con **first, then, next, after that, finally**.
+## Errores típicos de hispanohablantes
+x: The samples are store at 4 °C. => The samples are stored at 4 °C. = Falta el participio (-ed).
+x: It uses in mining. => It is used in mining. = Algo que recibe la acción: pasiva.
+x: The data is collect every hour. => The data are collected every hour. = Participio collected (y data suele ir en plural en ciencia).
+x: Se produce mucho cobre. → «Produces a lot of copper.» => A lot of copper is produced. = Falta sujeto; usa pasiva.
+## Compruébalo tú
+q: Pasa a pasiva: «Workers check the machines every day.» => **The machines are checked every day.**
+q: «Este software se usa en hospitales.» => **This software is used in hospitals.**
+q: ¿Por qué la pasiva es común en manuales? => Porque importa **la acción y el objeto**, no quién la hace.
+
+@@ D16
+idea: Para contar lo que **se hizo** en un estudio o proyecto terminado se usa la pasiva en pasado: **was / were + participio**. Es la forma principal de la sección de **métodos** de un paper o informe.
+## Cómo se forma
+h: Sujeto | be | participio | Ejemplo
+t: singular | **was** | + participio | The survey **was conducted** in 2024.
+t: plural | **were** | + participio | Three sawmills **were selected**.
+t: negativa | wasn't / weren't | | Humidity **wasn't measured**.
+t: pregunta | Was / Were + sujeto | + participio? | **Were** the samples **dried**?
+## Cuatro pasos para transformar
+h: Paso | Ejemplo
+t: Activa | **We selected** three sawmills.
+t: 1. El objeto pasa a sujeto | Three sawmills…
+t: 2. was / were según número | Three sawmills **were**…
+t: 3. Participio del verbo | Three sawmills were **selected**.
+t: 4. by + agente solo si importa | (by us → se omite)
+## Verbos típicos de la sección de métodos
+h: Pasiva | Español
+t: was conducted / carried out | se realizó, se llevó a cabo
+t: were collected / obtained | se recogieron / se obtuvieron
+t: were selected / chosen | se seleccionaron / se eligieron
+t: was measured / recorded | se midió / se registró
+t: were analysed using… | se analizaron con…
+t: was approved by… | fue aprobado por…
+t: were interviewed | fueron entrevistados
+## Casos de uso
+u: Sección de métodos = Data were collected every hour and were analysed using R. = Los datos se recogieron cada hora y se analizaron con R.
+u: Informe de un incidente = The leak was detected at 3 a.m. and the line was shut down. = La fuga se detectó a las 3 y se detuvo la línea.
+u: Historia de una obra = The bridge was built in 1960 and was repaired in 2010. = El puente se construyó en 1960 y se reparó en 2010.
+## Errores típicos de hispanohablantes
+x: The samples was dried. => The samples were dried. = Plural: were.
+x: The survey was conduct in May. => The survey was conducted in May. = Falta el participio.
+x: Was selected three companies. => Three companies were selected. = Falta el sujeto al inicio.
+x: The data were analysed by us using R. => The data were analysed using R. = «By us» sobra: es obvio.
+## Compruébalo tú
+q: Pasa a pasiva: «We interviewed twelve managers.» => **Twelve managers were interviewed.**
+q: «El experimento se repitió tres veces.» => **The experiment was repeated three times.**
+q: ¿was o were? «The equipment ___ calibrated.» => **was** (equipment es incontable, va en singular).
+
+@@ D17
+idea: La pasiva siempre usa el **participio** (tercera forma del verbo). En los regulares es igual al pasado (used–used), pero en muchos irregulares **cambia**: take–took–**taken**, write–wrote–**written**. Usar el pasado en vez del participio es el error más común.
+## Las tres formas
+h: Base | Pasado | Participio | Pasiva
+t: take | took | **taken** | Samples were **taken** every day.
+t: choose | chose | **chosen** | The site was **chosen** for its access.
+t: write | wrote | **written** | The code was **written** in Python.
+t: give | gave | **given** | Participants were **given** a form.
+t: show | showed | **shown** | The results are **shown** in Table 2.
+t: do | did | **done** | The analysis was **done** twice.
+t: see | saw | **seen** | No effect was **seen**.
+t: know | knew | **known** | It is **known** as…
+t: break | broke | **broken** | The seal was **broken**.
+t: drive | drove | **driven** | Growth is **driven** by demand.
+t: grow | grew | **grown** | Plants were **grown** in pots.
+t: draw | drew | **drawn** | Conclusions were **drawn**.
+## Irregulares con pasado y participio iguales
+h: Base | Pasado = participio | Ejemplo
+t: find | found | No errors were **found**.
+t: make | made | Several changes were **made**.
+t: build | built | The plant was **built** in 1998.
+t: send | sent | The forms were **sent** by email.
+t: hold | held | The meeting was **held** online.
+t: keep | kept | Samples were **kept** at 4 °C.
+t: set | set | The limit was **set** at 50 ppm.
+t: put | put | The sensors were **put** in place.
+## Frases fijas muy usadas
+e: The results are shown in Figure 3. = Los resultados se muestran en la figura 3.
+e: The study was carried out in Chile. = El estudio se llevó a cabo en Chile.
+e: The workshop was held in Santiago. = El taller se realizó en Santiago.
+e: As can be seen in Table 1… = Como se puede ver en la Tabla 1…
+## Errores típicos de hispanohablantes
+x: The samples were took daily. => The samples were taken daily. = Pasiva: participio (taken), no pasado (took).
+x: The code was wrote in Python. => The code was written in Python. = Participio: written.
+x: The results are showed in Table 2. => The results are shown in Table 2. = Participio preferido: shown.
+x: The meeting was make online. => The meeting was held online. = Para eventos: held; y make → made.
+## Compruébalo tú
+q: Participio de: choose, give, hold => **chosen, given, held**.
+q: «El informe fue escrito por dos ingenieros.» => **The report was written by two engineers.**
+q: Corrige: «Many mistakes were did.» => **Many mistakes were made.**
+
+@@ D18
+idea: Después de un modal (can, should, must, may, could, will) el verbo va en forma base. En pasiva ese verbo es **be**: **modal + be + participio**. Así se escriben recomendaciones, requisitos y limitaciones sin decir quién debe actuar.
+## Cómo se forma
+h: Modal | + be + participio | Significado
+t: **can** | can be reduced | puede reducirse (es posible)
+t: **could** | could be improved | podría mejorarse
+t: **should** | should be tested | debería probarse (recomendación)
+t: **must** | must be checked | debe revisarse (obligación)
+t: **may / might** | may be explained by… | puede explicarse por… (posibilidad)
+t: **will** | will be sent | se enviará
+t: negativa | should not be used · cannot be ignored | no debería usarse · no se puede ignorar
+## Cuándo se usa
+u: Recomendaciones = The results should be confirmed with a larger sample. = Los resultados deberían confirmarse con una muestra mayor.
+u: Normas y seguridad = Gloves must be worn at all times. = Se deben usar guantes en todo momento.
+u: Posibilidades = Costs can be reduced by 15%. = Los costos pueden reducirse en un 15 %.
+u: Explicaciones prudentes = The difference may be explained by the weather. = La diferencia puede explicarse por el clima.
+u: Planes = The final report will be sent on Friday. = El informe final se enviará el viernes.
+## Del español al inglés
+e: Hay que revisarlo. = It must be checked. / It needs to be checked.
+e: Se debería repetir la prueba. = The test should be repeated.
+e: No se puede usar con agua. = It cannot be used with water.
+## Errores típicos de hispanohablantes
+x: It should be test. => It should be tested. = Falta el participio.
+x: It must to be checked. => It must be checked. = Después del modal no va «to».
+x: It can reduced. => It can be reduced. = Falta be.
+x: The results should been confirmed. => The results should be confirmed. = Después del modal: be (no been).
+## Compruébalo tú
+q: «Este método podría mejorarse.» => **This method could be improved.**
+q: «Las muestras deben guardarse en frío.» => **The samples must be kept cold.**
+q: Corrige: «This effect cannot ignored.» => **This effect cannot be ignored.**
+
+@@ D19
+idea: **has / have been + participio** cuenta lo que **se ha hecho hasta ahora**, sin decir quién. Es la forma típica de la **introducción** de un paper: qué se ha estudiado, qué se ha propuesto y qué **no** (la brecha).
+## Cómo se forma
+h: Sujeto | Forma | Ejemplo
+t: singular o incontable | **has been** + participio | This topic **has been studied** widely.
+t: plural | **have been** + participio | Several methods **have been proposed**.
+t: negativa | has not / have not been | The effect **has not been measured**.
+t: pregunta | Has / Have + sujeto + been…? | **Has** the issue **been solved**?
+## La estructura de la «brecha» en una introducción
+h: Paso | Frase | Español
+t: 1. Lo que se sabe | X **has been widely studied**. | X se ha estudiado ampliamente.
+t: 2. Lo que se ha hecho | Several models **have been proposed**. | Se han propuesto varios modelos.
+t: 3. La brecha | **However**, Y **has not been examined** in… | Sin embargo, Y no se ha examinado en…
+t: 4. Tu aporte | This study **addresses** this gap. | Este estudio aborda esa brecha.
+## Casos de uso
+u: Introducción de un artículo = Timber drying has been studied extensively; however, energy use in small sawmills has received little attention. = El secado de madera se ha estudiado mucho; sin embargo, el consumo de energía en aserraderos pequeños ha recibido poca atención.
+u: Informe de avance = Twenty interviews have been completed so far. = Hasta ahora se han completado veinte entrevistas.
+u: Comunicación a clientes = Your order has been shipped. = Su pedido ha sido despachado.
+## Comparación con otras pasivas
+h: Pasiva | Idea | Ejemplo
+t: is / are + participio | general, siempre | The data are stored in the cloud.
+t: was / were + participio | terminado, con momento | The data were collected in 2023.
+t: has / have been + participio | hasta ahora, sin fecha | The data have been published.
+## Errores típicos de hispanohablantes
+x: This topic has studied. => This topic has been studied. = Falta been.
+x: Many studies has been done. => Many studies have been done. = Plural: have.
+x: It has been studied in 2015. => It was studied in 2015. = Con fecha terminada: pasado.
+x: Has not been measure. => It has not been measured. = Falta el sujeto y el participio.
+## Compruébalo tú
+q: «Se han propuesto varias soluciones.» => **Several solutions have been proposed.**
+q: «Este problema no se ha resuelto.» => **This problem has not been solved.**
+q: Escribe la brecha: «Se ha estudiado en Europa, pero no en Chile.» => **It has been studied in Europe, but it has not been examined in Chile.**
+
+@@ D20
+idea: Usa la **activa** cuando importa **quién** actúa o quieres ser directo (tu aporte: «We propose…»). Usa la **pasiva** cuando importa el **proceso o el objeto** («The data were collected…»). Menciona el agente con **by** solo si aporta información.
+## ¿Activa o pasiva?
+h: Situación | Mejor | Ejemplo
+t: Presentar tu aporte | activa (we) | **We propose** a new scheduling tool.
+t: Describir el método | pasiva | The samples **were dried** at 60 °C.
+t: Hechos generales | pasiva | Copper **is used** in electrical wiring.
+t: Atribuir una idea a un autor | activa | **Silva (2022) argues** that…
+t: Quién actúa es importante | pasiva + by o activa | The sensors were installed **by an external company**.
+t: Correos y conversación | activa | **We sent** you the quote yesterday.
+## Cuándo poner «by + agente»
+h: Agente | ¿Se menciona? | Ejemplo
+t: obvio (we, the researchers) | no | Twelve managers were interviewed.
+t: desconocido (someone) | no | The door was left open.
+t: información nueva o importante | sí | The bridge was designed **by Eiffel**.
+t: para dar crédito o responsabilidad | sí | The data were provided **by the National Weather Service**.
+## Casos de uso
+u: Resumen de un paper (mezcla) = This study examines… Data were collected from 40 plants. The results show… = Este estudio examina… Se recogieron datos de 40 plantas. Los resultados muestran…
+u: Reportar un error sin culpar = A mistake was made in the invoice. = Se cometió un error en la factura.
+u: Asumir responsabilidad = We made a mistake in the invoice. = Cometimos un error en la factura.
+n: La pasiva puede «esconder» al responsable. En un reclamo o una disculpa formal, la activa suena más honesta y directa.
+## Errores típicos de hispanohablantes
+x: The samples were collected by us. => The samples were collected. = El agente obvio se omite.
+x: It is proposed by this study a new tool. => This study proposes a new tool. = Para tu aporte, activa y directa.
+x: A new tool is presented by us in this paper. => In this paper we present a new tool. = Más claro y natural.
+x: The results were discussed by the authors in Section 4. => The results are discussed in Section 4. = El agente sobra.
+## Compruébalo tú
+q: ¿Activa o pasiva? Quieres destacar tu contribución. => **Activa**: «We develop a model that…»
+q: Mejora: «The interviews were done by us in May.» => **The interviews were conducted in May.**
+q: ¿Cuándo dejas el by? Escribe un ejemplo. => Cuando el agente es información útil: **The software was developed by NASA.**

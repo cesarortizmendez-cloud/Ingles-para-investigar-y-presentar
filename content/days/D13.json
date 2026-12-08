@@ -1,7 +1,7 @@
 {
  "id": "D13",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "¿Pasado simple o present perfect?",
  "day": 13,
@@ -296,6 +296,190 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "D13",
+    "idea": "<strong>Pasado simple</strong> = hecho terminado en un momento concreto (<strong>in 2015, two years ago</strong>). <strong>Present perfect</strong> = algo que empezó antes y <strong>sigue</strong>, o un resultado sin fecha. <strong>For</strong> mide duración, <strong>since</strong> marca el punto de inicio, <strong>ago</strong> cuenta hacia atrás desde hoy.",
+    "sections": [
+     {
+      "title": "La diferencia clave",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Pasado simple",
+         "Present perfect"
+        ],
+        "rows": [
+         [
+          "I joined the company in 2015. (hecho con fecha)",
+          "I have worked here since 2015. (y sigo trabajando aquí)"
+         ],
+         [
+          "I lived in Lima for two years. (ya no vivo ahí)",
+          "I have lived in Lima for two years. (todavía vivo ahí)"
+         ],
+         [
+          "Did you finish the report yesterday?",
+          "Have you finished the report? (¿está listo ahora?)"
+         ],
+         [
+          "Palabras: yesterday, last…, in 2020, ago, when…",
+          "Palabras: for, since, so far, already, yet, ever, never"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "For, since y ago",
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Palabra",
+         "Qué indica",
+         "Tiempo verbal",
+         "Ejemplo"
+        ],
+        "rows": [
+         [
+          "<strong>for</strong>",
+          "duración (cuánto tiempo)",
+          "ambos",
+          "for ten years, for three months"
+         ],
+         [
+          "<strong>since</strong>",
+          "punto de inicio (desde cuándo)",
+          "present perfect",
+          "since 2015, since March, since I was a student"
+         ],
+         [
+          "<strong>ago</strong>",
+          "hace (contando desde hoy), va al final",
+          "pasado simple",
+          "ten years ago, two days ago"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "title": "«Hace» en español: tres traducciones",
+      "blocks": [
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "Trabajo aquí hace diez años.",
+          "es": "I have worked here for ten years."
+         },
+         {
+          "en": "Llegué hace diez años.",
+          "es": "I arrived ten years ago."
+         },
+         {
+          "en": "No lo veo desde marzo.",
+          "es": "I haven't seen him since March."
+         },
+         {
+          "en": "¿Hace cuánto trabajas aquí?",
+          "es": "How long have you worked here?"
+         }
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Para traducir «hace»: si la acción <strong>sigue</strong> → present perfect + <strong>for</strong>; si <strong>terminó</strong> → pasado simple + <strong>ago</strong>."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Entrevista de trabajo",
+          "en": "I have worked in quality control for six years. Before that, I worked in a lab.",
+          "es": "Llevo seis años en control de calidad. Antes trabajé en un laboratorio."
+         },
+         {
+          "case": "Informe de avance",
+          "en": "Since January we have reduced waste by 12%.",
+          "es": "Desde enero hemos reducido los desechos en un 12 %."
+         },
+         {
+          "case": "Contar el origen",
+          "en": "The plant opened twenty years ago.",
+          "es": "La planta abrió hace veinte años."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "I work here since 2015.",
+          "good": "I have worked here since 2015.",
+          "why": "Acción que sigue + since: present perfect."
+         },
+         {
+          "bad": "I have worked here since ten years.",
+          "good": "I have worked here for ten years.",
+          "why": "Duración: for."
+         },
+         {
+          "bad": "I arrived since two years.",
+          "good": "I arrived two years ago.",
+          "why": "Hace + tiempo terminado: ago."
+         },
+         {
+          "bad": "How long do you work here?",
+          "good": "How long have you worked here?",
+          "why": "Duración hasta hoy: present perfect."
+         },
+         {
+          "bad": "I have finished it ago two days.",
+          "good": "I finished it two days ago.",
+          "why": "Ago va al final y con pasado simple."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "«Conozco a Ana hace cinco años.»",
+          "a": "<strong>I have known Ana for five years.</strong>"
+         },
+         {
+          "q": "«Terminé la tesis hace un año.»",
+          "a": "<strong>I finished my thesis a year ago.</strong>"
+         },
+         {
+          "q": "¿for o since? «___ 2019», «___ six months», «___ last week»",
+          "a": "<strong>since</strong> 2019 · <strong>for</strong> six months · <strong>since</strong> last week."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -918,6 +1102,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }

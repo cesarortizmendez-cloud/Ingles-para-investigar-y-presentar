@@ -420,6 +420,27 @@ class ChapterTests(TestCase):
         self.assertEqual(self.client.get("/plan/").status_code, 302)
         self.assertEqual(self.client.get("/plan/dia/41/").status_code, 404)
 
+    def test_every_grammar_lesson_has_a_collapsible_guide(self):
+        capsules = 0
+        for pkg in ContentPackage.objects.filter(is_current=True, kind__in=["day", "chapter"]):
+            for r in pkg.data["resources"]:
+                if r["type"] == "capsule":
+                    capsules += 1
+                    g = r.get("guide") or {}
+                    self.assertTrue(g.get("idea"), pkg.code)
+                    titles = [s["title"] for s in g["sections"]]
+                    self.assertGreaterEqual(len(titles), 4, pkg.code)
+                    kinds = {b["type"] for s in g["sections"] for b in s["blocks"]}
+                    self.assertTrue({"table", "err", "quiz"} <= kinds, pkg.code)
+        self.assertEqual(capsules, 52)
+        page = self.client.get(reverse("lesson", args=["B01", "B01.2"]))
+        for txt in ("data-guide", "La idea", "Abrir todas", "Cerrar todas", "Errores típicos",
+                    "Compruébalo tú", "guide-part", "I have 35 years."):
+            self.assertContains(page, txt)
+        page = self.client.get(reverse("lesson", args=["C11", "C11.2"]))
+        self.assertContains(page, "percentage points")
+        self.assertContains(page, "guide-part")
+
     def test_cloze_answers_in_place_with_unlimited_attempts(self):
         pkg = ContentPackage.objects.get(code="B01", is_current=True)
         act = next(a for l in pkg.data["lessons"] for a in l["activities"] if a["type"] == "cloze")
@@ -544,7 +565,8 @@ class PronunciationTests(TestCase):
         pkg = ContentPackage.objects.get(code="B01", is_current=True)
         gram = next(l for l in pkg.data["lessons"] if l["kind"] == "gramatica")
         html = self.client.get(reverse("lesson", args=["B01", gram["id"]])).content.decode()
-        self.assertIn('data-speak data-text="I am Tomás. I&#x27;m from Chile."', html)
+        self.assertIn('data-speak data-text="I am an engineer."', html)          # ejemplos de la guía
+        self.assertIn('data-speak data-text="Hello, I&#x27;m Tomás. I&#x27;m an engineer from Chile."', html)
 
 
 @override_settings(**STATIC)

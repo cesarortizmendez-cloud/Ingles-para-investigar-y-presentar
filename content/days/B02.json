@@ -1,7 +1,7 @@
 {
  "id": "B02",
  "kind": "day",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "borrador",
  "title": "El alfabeto, los números y tus datos",
  "day": 2,
@@ -300,6 +300,222 @@
     "license": "Original del proyecto",
     "year": 2026,
     "adaptation": "texto didáctico original; personajes y datos ficticios"
+   },
+   "guide": {
+    "code": "B02",
+    "idea": "Para negar con to be solo agregas <strong>not</strong> después del verbo. Para preguntar, <strong>inviertes el orden</strong>: el verbo va antes del sujeto (<strong>Are you…?</strong>). No se usa do/does con to be.",
+    "sections": [
+     {
+      "title": "Oraciones negativas",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Pones <strong>not</strong> justo después de am / is / are. Al hablar casi siempre se contrae."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Completa",
+         "Contracción frecuente",
+         "Español"
+        ],
+        "rows": [
+         [
+          "I am <strong>not</strong>",
+          "I'm not",
+          "no soy / no estoy"
+         ],
+         [
+          "you are <strong>not</strong>",
+          "you aren't · you're not",
+          "no eres / no estás"
+         ],
+         [
+          "he / she / it is <strong>not</strong>",
+          "he isn't · it's not",
+          "no es / no está"
+         ],
+         [
+          "we / they are <strong>not</strong>",
+          "we aren't · they're not",
+          "no somos / no son"
+         ]
+        ]
+       },
+       {
+        "type": "note",
+        "items": [
+         "Con I no existe «amn't»: se dice <strong>I'm not</strong>."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Preguntas de sí o no",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Cambias el orden: <strong>verbo + sujeto + resto + ?</strong>. En español solo cambia la entonación; en inglés cambia el orden."
+       },
+       {
+        "type": "table",
+        "head": [
+         "Afirmación",
+         "Pregunta"
+        ],
+        "rows": [
+         [
+          "You are a student.",
+          "<strong>Are you</strong> a student?"
+         ],
+         [
+          "She is from Peru.",
+          "<strong>Is she</strong> from Peru?"
+         ],
+         [
+          "They are at the hotel.",
+          "<strong>Are they</strong> at the hotel?"
+         ]
+        ]
+       },
+       {
+        "type": "p",
+        "items": [],
+        "html": "Las respuestas cortas repiten el verbo: <strong>Yes, I am. / No, I'm not. · Yes, she is. / No, she isn't.</strong>"
+       },
+       {
+        "type": "note",
+        "items": [
+         "En una respuesta corta afirmativa <strong>no se contrae</strong>: «Yes, I am» (nunca «Yes, I'm»)."
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Preguntas con palabra interrogativa",
+      "blocks": [
+       {
+        "type": "p",
+        "items": [],
+        "html": "Orden: <strong>palabra interrogativa + am/is/are + sujeto</strong>."
+       },
+       {
+        "type": "ex",
+        "items": [
+         {
+          "en": "What is your name?",
+          "es": "¿Cómo te llamas? (lit. ¿Cuál es tu nombre?)"
+         },
+         {
+          "en": "Where are you from?",
+          "es": "¿De dónde eres?"
+         },
+         {
+          "en": "How old is she?",
+          "es": "¿Cuántos años tiene ella?"
+         },
+         {
+          "en": "What is your phone number?",
+          "es": "¿Cuál es tu número de teléfono?"
+         },
+         {
+          "en": "How do you spell that?",
+          "es": "¿Cómo se escribe eso? (esta lleva do porque el verbo es spell)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Casos de uso",
+      "blocks": [
+       {
+        "type": "use",
+        "items": [
+         {
+          "case": "Confirmar datos en una recepción",
+          "en": "Are you Mr. Muñoz? Yes, I am.",
+          "es": "¿Es usted el señor Muñoz? Sí, soy yo."
+         },
+         {
+          "case": "Corregir un dato",
+          "en": "No, I'm not from Spain. I'm from Chile.",
+          "es": "No, no soy de España. Soy de Chile."
+         },
+         {
+          "case": "Llenar un formulario hablando",
+          "en": "What's your email address?",
+          "es": "¿Cuál es tu correo?"
+         },
+         {
+          "case": "Preguntar por alguien",
+          "en": "Is Dr. Smith in her office?",
+          "es": "¿Está la Dra. Smith en su oficina?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Errores típicos de hispanohablantes",
+      "blocks": [
+       {
+        "type": "err",
+        "items": [
+         {
+          "bad": "You are a student?",
+          "good": "Are you a student?",
+          "why": "En inglés la pregunta exige invertir el orden, no solo la entonación."
+         },
+         {
+          "bad": "Do you are from Chile?",
+          "good": "Are you from Chile?",
+          "why": "Con to be no se usa do."
+         },
+         {
+          "bad": "I no am tired.",
+          "good": "I am not tired.",
+          "why": "La negación es not y va después de am/is/are."
+         },
+         {
+          "bad": "Yes, I'm.",
+          "good": "Yes, I am.",
+          "why": "La respuesta corta afirmativa no se contrae."
+         },
+         {
+          "bad": "Where you are from?",
+          "good": "Where are you from?",
+          "why": "Después de la palabra interrogativa va el verbo, luego el sujeto."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Compruébalo tú",
+      "blocks": [
+       {
+        "type": "quiz",
+        "items": [
+         {
+          "q": "Haz la pregunta: «They are engineers.»",
+          "a": "<strong>Are they engineers?</strong>"
+         },
+         {
+          "q": "Niega: «She is my boss.»",
+          "a": "<strong>She isn't my boss.</strong> (o She's not my boss.)"
+         },
+         {
+          "q": "Responde corto y negativo: «Are you tired?»",
+          "a": "<strong>No, I'm not.</strong>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -987,6 +1203,11 @@
     "version": "1.2.0",
     "date": "2026-12-08",
     "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
+   },
+   {
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "change": "Gramática: guía completa y desplegable por partes (forma, usos, errores típicos y autoevaluación)."
    }
   ]
  }
