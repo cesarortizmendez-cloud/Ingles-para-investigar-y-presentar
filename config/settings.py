@@ -1,4 +1,4 @@
-"""Configuración Django de «Inglés gratis» (desde cero hasta C1).
+"""Configuración Django de «Vozly» (desde cero hasta C1).
 
 Variables de entorno (ver .env.example):
   DJANGO_SECRET_KEY   obligatoria en producción
@@ -147,7 +147,7 @@ REVIEW_DAILY_CAP = 20
 TUTOR_PROVIDER = os.environ.get("TUTOR_PROVIDER", "simulated")
 
 # Los videos de YouTube incrustados exigen saber desde qué sitio se reproducen: enviamos solo el origen
-# (https://inglesgratis.vercel.app), nunca la ruta completa. Con "same-origin" YouTube no muestra el video.
+# (por ejemplo https://vozly.vercel.app), nunca la ruta completa. Con "same-origin" YouTube no muestra el video.
 SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
 
 if not DEBUG:

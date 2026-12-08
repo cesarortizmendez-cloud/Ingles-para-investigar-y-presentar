@@ -1,4 +1,4 @@
-"""Inglés gratis: niveles A1 → C1 con capítulos con nombre (content/niveles.json) y el avance de cada alumno.
+"""Vozly: niveles A1 → C1 con capítulos con nombre (content/niveles.json) y el avance de cada alumno.
 
 Un capítulo es cualquier paquete de contenido (los antiguos días B01…B20 y D01…D40, y los capítulos C01, C11).
 Regla única de aprobación (learning_core.plan.day_progress): al menos el 80 % de los ejercicios respondidos y

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{% block title %}Inglés gratis{% endblock %}</title>
-  <meta name="description" content="Inglés gratis desde cero hasta el nivel avanzado C1, paso a paso, con capítulos, ejercicios, puntaje y certificado.">
+  <title>{% block title %}Vozly · inglés gratis{% endblock %}</title>
+  <meta name="description" content="Vozly: inglés gratis desde cero hasta el nivel avanzado C1, paso a paso, con capítulos, ejercicios, puntaje y certificado.">
   <meta name="theme-color" content="#0A3161">
   <link rel="manifest" href="{% url 'manifest' %}">
   <link rel="icon" type="image/png" sizes="32x32" href="{% static 'img/favicon-32.png' %}">
@@ -12,7 +12,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Inglés gratis">
+  <meta name="apple-mobile-web-app-title" content="Vozly">
   <link rel="stylesheet" href="{% static 'css/app.css' %}">
 </head>
 <body{% if user.is_authenticated %} data-accent="{{ user.profile.reference_voice|default:'en-US' }}"{% endif %}>
@@ -23,7 +23,7 @@
   <div class="topbar-inner">
     <a class="brand" href="{% url 'home' %}">
       <img src="{% static 'img/icon-192.png' %}" alt="" width="36" height="36">
-      <span class="brand-text"><strong>Inglés</strong> gratis</span>
+      <span class="brand-text"><strong>Vozly</strong> inglés gratis</span>
     </a>
     {% if user.is_authenticated %}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-nav-toggle>
@@ -62,7 +62,7 @@
 
 <footer class="footer">
   <div class="stars" aria-hidden="true">★ ★ ★</div>
-  <p>Inglés gratis · niveles MCER A1–C1 con puntaje estimado tipo TOEIC (no es una certificación oficial) · <a href="{% url 'certificate_verify_form' %}">Verificar un certificado</a></p>
+  <p>Vozly · inglés gratis · niveles MCER A1–C1 con puntaje estimado tipo TOEIC (no es una certificación oficial) · <a href="{% url 'certificate_verify_form' %}">Verificar un certificado</a></p>
   <p><a href="{% url 'privacy' %}">Privacidad y datos</a> · <button type="button" class="link" data-install-open>Instalar la app</button></p>
 </footer>
 

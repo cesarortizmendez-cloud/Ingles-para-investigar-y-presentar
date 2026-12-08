@@ -15,7 +15,7 @@
       <p>El certificado <span class="mono">{{ cert.code }}</span> fue anulado el {{ cert.revoked_at|date:"d-m-Y" }}{% if cert.revoked_reason %}: {{ cert.revoked_reason }}{% endif %}. No es válido.</p>
     {% else %}
       <h2>✓ Certificado válido</h2>
-      <p>El certificado <span class="mono">{{ cert.code }}</span> fue emitido por Inglés gratis el {{ cert.issued_at|date:"d-m-Y" }} y está vigente.</p>
+      <p>El certificado <span class="mono">{{ cert.code }}</span> fue emitido por Vozly el {{ cert.issued_at|date:"d-m-Y" }} y está vigente.</p>
     {% endif %}
     <dl class="verify-data">
       <dt>Nombre</dt><dd>{{ cert.full_name }}</dd>

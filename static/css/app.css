@@ -645,7 +645,7 @@ fieldset.evidence, fieldset.question { background: #F8FAFE; border-radius: 12px;
   .lt-submit .button.big { width: 100%; justify-content: center; }
 }
 
-/* ---------------------------------------------------------------- Inglés gratis: niveles y capítulos */
+/* ---------------------------------------------------------------- Vozly: niveles y capítulos */
 button.ghost { background: #fff; color: var(--blue); border: 2px solid var(--blue); box-shadow: none; }
 button.ghost:hover { background: var(--blue-soft); color: var(--navy); }
 button.danger { background: var(--red); } button.danger:hover { background: #8E1B29; }

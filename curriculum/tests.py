@@ -247,7 +247,7 @@ def _complete(user, code, score=1.0):
 
 @override_settings(**STATIC)
 class ChapterTests(TestCase):
-    """Inglés gratis: niveles A1 → C1 con capítulos con nombre, sin días ni calendario."""
+    """Vozly: niveles A1 → C1 con capítulos con nombre, sin días ni calendario."""
 
     @classmethod
     def setUpTestData(cls):

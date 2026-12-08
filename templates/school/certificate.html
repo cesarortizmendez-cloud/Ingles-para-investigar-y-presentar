@@ -7,7 +7,7 @@
 cada uno tiene un código que tu profesor/a (o cualquier persona) puede verificar en línea.</p>
 
 <section class="card cert-preview">
-  <p class="cert-kicker">Inglés gratis · vista previa</p>
+  <p class="cert-kicker">Vozly · vista previa</p>
   <h2>{{ snap.full_name }}</h2>
   <p class="small muted">{% if rut %}RUT {{ rut }}{% else %}<a href="{% url 'profile' %}">Agrega tu RUT en tu perfil</a>{% endif %}{% if snap.course_name %} · Curso: {{ snap.course_name }}{% endif %}</p>
   <p>{% if snap.reached_level %}Completó todos los capítulos del nivel <span class="lvl-badge small lvl-{{ snap.reached_level|lower }}">{{ snap.reached_level }}</span> y aprobó{% else %}Aprobó{% endif %}

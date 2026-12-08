@@ -148,7 +148,7 @@ def score_test(answers: list[dict], max_level: str | None = None) -> dict:
 
 
 # ------------------------------------------------------------ niveles del curso
-# Secciones del curso «Inglés gratis»: cada una lleva al nivel de su código (A1 → C1).
+# Secciones del curso «Vozly»: cada una lleva al nivel de su código (A1 → C1).
 PATH = (
     {"slug": "A1", "from": "PRE", "to": "A1", "name": "Nivel A1 · Principiante", "available": True},
     {"slug": "A2", "from": "A1", "to": "A2", "name": "Nivel A2 · Elemental", "available": True},

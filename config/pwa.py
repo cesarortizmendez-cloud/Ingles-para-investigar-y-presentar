@@ -9,15 +9,15 @@ from django.shortcuts import render
 from django.templatetags.static import static
 from django.views.decorators.cache import cache_control
 
-APP_VERSION = "v17"
+APP_VERSION = "v18"
 
 
 @cache_control(max_age=3600, public=True)
 def manifest(request):
     data = {
-        "name": "Inglés gratis",
-        "short_name": "Inglés gratis",
-        "description": "Inglés gratis desde cero hasta el nivel avanzado C1, paso a paso, con puntaje y certificado.",
+        "name": "Vozly · inglés gratis",
+        "short_name": "Vozly",
+        "description": "Vozly: inglés gratis desde cero hasta el nivel avanzado C1, paso a paso, con puntaje y certificado.",
         "lang": "es-CL",
         "id": "/",
         "start_url": "/?origen=app",

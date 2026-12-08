@@ -1,6 +1,6 @@
-# Inglés gratis
+# Vozly
 
-Aplicación Django para aprender inglés gratis **desde cero hasta el nivel avanzado C1, paso a paso**, pensada para
+Vozly es una aplicación Django para aprender inglés gratis **desde cero hasta el nivel avanzado C1, paso a paso**, pensada para
 quienes pasaron por muchos cursos y todavía no logran leer ni hablar (en especial profesores e ingenieros).
 
 - **Capítulos por nivel** (`content/niveles.json`): A1 (10), A2 (17), B1 (15), B2 (20) y C1 (en preparación).

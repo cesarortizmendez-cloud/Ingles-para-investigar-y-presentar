@@ -89,8 +89,8 @@ def render(cert, verify_url: str) -> bytes:
     buf = io.BytesIO()
     W, H = landscape(A4)
     c = canvas.Canvas(buf, pagesize=(W, H))
-    c.setTitle(f"Certificado de avance {cert.code} - Inglés gratis")
-    c.setAuthor("Inglés gratis")
+    c.setTitle(f"Certificado de avance {cert.code} - Vozly")
+    c.setAuthor("Vozly")
     c.setSubject("Certificado de avance")
 
     # ---------------------------------------------------------------- página 1
@@ -98,7 +98,7 @@ def render(cert, verify_url: str) -> bytes:
     cx = W / 2
     c.setFillColor(NAVY)
     c.setFont("Helvetica-Bold", 15)
-    c.drawCentredString(cx, H - 32 * mm, "INGLÉS GRATIS")
+    c.drawCentredString(cx, H - 32 * mm, "VOZLY")
     c.setFillColor(GREY)
     c.setFont("Helvetica", 10)
     c.drawCentredString(cx, H - 38 * mm, "Desde cero hasta el nivel avanzado C1, paso a paso")
