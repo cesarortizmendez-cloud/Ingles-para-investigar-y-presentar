@@ -25,6 +25,9 @@
       <img src="{% static 'img/icon-192.png' %}" alt="" width="36" height="36">
       <span class="brand-text"><strong>Vozly</strong> inglés gratis</span>
     </a>
+    <button class="trx-open" type="button" data-trx-open aria-expanded="false" title="Traductor (Alt+T)">
+      <span aria-hidden="true">🌐</span><span class="trx-open-text">Traductor</span>
+    </button>
     {% if user.is_authenticated %}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-nav-toggle>
       <span class="sr-only">Menú</span><span class="burger" aria-hidden="true"></span>
@@ -139,5 +142,7 @@
 <script src="{% static 'js/app.js' %}" defer></script>
 <script src="{% static 'js/pronounce.js' %}" defer></script>
 <script src="{% static 'js/pwa.js' %}" defer></script>
+{% include "_translator.html" %}
+<script src="{% static 'js/translator.js' %}" defer></script>
 </body>
 </html>

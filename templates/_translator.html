@@ -1,0 +1,54 @@
+{# Traductor flotante (static/js/translator.js). Se abre desde el botón «Traductor» de la barra superior. #}
+<section class="trx" data-trx data-email="{{ translator_email }}" role="dialog" aria-modal="false" aria-labelledby="trx-title" hidden>
+  <header class="trx-head" data-trx-head>
+    <h2 id="trx-title">🌐 Traductor</h2>
+    <span class="trx-hint">Alt+T</span>
+    <button type="button" class="trx-icon" data-trx-min aria-expanded="true" aria-label="Minimizar o abrir el traductor" title="Minimizar">–</button>
+    <button type="button" class="trx-icon" data-trx-close aria-label="Cerrar el traductor" title="Cerrar">×</button>
+  </header>
+  <div class="trx-body">
+    <div class="trx-langs">
+      <label class="sr-only" for="trx-dir">Idiomas</label>
+      <select id="trx-dir" data-trx-dir>
+        <option value="auto">Detectar idioma (inglés ⇄ español)</option>
+        <option value="en-es">Inglés → Español</option>
+        <option value="es-en">Español → Inglés</option>
+      </select>
+      <button type="button" class="trx-icon trx-swap" data-trx-swap aria-label="Intercambiar idiomas" title="Intercambiar idiomas">⇄</button>
+    </div>
+
+    <label class="sr-only" for="trx-src">Texto para traducir</label>
+    <textarea id="trx-src" data-trx-src maxlength="3000" rows="4" placeholder="Escribe o pega un texto en inglés o en español… También puedes seleccionar texto en la página y pulsar «Traducir»."></textarea>
+    <div class="trx-row">
+      <span class="trx-count" data-trx-count>0 / 3000</span>
+      <button type="button" class="trx-btn" data-trx-say-src title="Escuchar el texto original">🔊 Original</button>
+      <button type="button" class="trx-btn" data-trx-clear>Limpiar</button>
+      <button type="button" class="trx-btn trx-go" data-trx-go title="Ctrl+Enter">Traducir</button>
+    </div>
+
+    <p class="trx-status" data-trx-status aria-live="polite"></p>
+    <div class="trx-out empty" data-trx-out aria-live="polite" aria-label="Traducción" tabindex="0"></div>
+
+    <div class="trx-row trx-voice">
+      <button type="button" class="trx-btn trx-read" data-trx-say-out>🔊 Leer traducción</button>
+      <button type="button" class="trx-btn" data-trx-stop aria-label="Detener la lectura" title="Detener">⏹</button>
+      <label class="trx-rate">Velocidad
+        <select data-trx-rate>
+          <option value="0.7">Lenta</option>
+          <option value="0.9">Normal</option>
+          <option value="1">Rápida</option>
+          <option value="1.15">Muy rápida</option>
+        </select>
+      </label>
+      <button type="button" class="trx-btn" data-trx-copy>Copiar</button>
+    </div>
+    <p class="trx-foot">
+      <a href="https://translate.google.com/" target="_blank" rel="noopener" data-trx-google>Abrir en Google Traductor ↗</a>
+      <span class="trx-engine" data-trx-engine>Traducción automática: puede tener errores.</span>
+    </p>
+    <details class="trx-history">
+      <summary>Historial</summary>
+      <ul data-trx-hist></ul>
+    </details>
+  </div>
+</section>

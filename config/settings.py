@@ -77,6 +77,7 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
+                "config.context.site",
             ],
         },
     },
@@ -149,6 +150,9 @@ TUTOR_PROVIDER = os.environ.get("TUTOR_PROVIDER", "simulated")
 # Los videos de YouTube incrustados exigen saber desde qué sitio se reproducen: enviamos solo el origen
 # (por ejemplo https://vozly.vercel.app), nunca la ruta completa. Con "same-origin" YouTube no muestra el video.
 SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
+
+# Traductor flotante: correo opcional para el servicio gratuito MyMemory (sube su límite diario por red).
+TRANSLATOR_CONTACT_EMAIL = os.environ.get("TRANSLATOR_CONTACT_EMAIL", "")
 
 if not DEBUG:
     SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")

@@ -326,6 +326,13 @@ class ChapterTests(TestCase):
             kinds = [s["kind"] for s in songs.for_chapter(code)]
             self.assertEqual(kinds[0], "clasico", code)
 
+    def test_translator_in_every_page(self):
+        for url in (reverse("home"), reverse("chapter", args=["B01"])):
+            r = self.client.get(url)
+            self.assertContains(r, "data-trx-open")
+            self.assertContains(r, "data-trx-say-out")
+            self.assertContains(r, "js/translator.js")
+
     def test_chapter_page_shows_songs(self):
         r = self.client.get(reverse("chapter", args=["B01"]))
         self.assertContains(r, "Canciones del capítulo")
