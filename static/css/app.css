@@ -707,3 +707,35 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
   .filters label, .filters select, .filters input { width: 100%; }
 }
 .panel-table td.mono, .panel-table td:nth-child(2) { white-space: nowrap; }
+
+/* ---------- Canciones del capítulo ---------- */
+.songs { margin-top: 28px; }
+.song-card { margin: 14px 0; }
+.song-head h3 { margin: 6px 0 0; font-size: 1.25rem; }
+.song-head p { margin: 0; }
+.song-kind { display: inline-block; font-size: .78rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; }
+.song-kind.k-video { background: var(--blue-soft); color: var(--blue); }
+.song-kind.k-trad { background: var(--green-soft); color: var(--green); }
+.yt-facade { position: relative; aspect-ratio: 16 / 9; max-width: 640px; border-radius: 12px; overflow: hidden; background: #000; }
+.yt-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-play { all: unset; cursor: pointer; display: block; width: 100%; height: 100%; position: relative; }
+.yt-play img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .92; }
+.yt-play:hover img, .yt-play:focus-visible img { opacity: 1; }
+.yt-btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 72px; height: 50px; border-radius: 14px;
+  background: #E62117; color: #fff; font-size: 1.6rem; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+.yt-play:focus-visible { outline: 3px solid var(--green-bright); outline-offset: -3px; }
+.song-guide h4 { margin: 14px 0 4px; }
+.song-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 2px 16px; padding-left: 18px; margin: 0 0 10px; }
+.song-lines { padding-left: 22px; }
+.song-lines li { margin: 6px 0; }
+.song-lines .tts { margin-left: 4px; }
+.song-cloze { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.song-cloze summary { cursor: pointer; }
+.song-cloze li { margin: 8px 0; }
+.song-cloze input { font: inherit; padding: 2px 6px; margin: 0 3px; border: 1px solid var(--line); border-radius: 6px; min-width: 4ch; }
+.song-cloze input.ok { border-color: var(--green); background: var(--green-soft); }
+.song-cloze input.bad { border-color: var(--bad); background: #FDECEA; }
+.yt-facade.is-blocked { background: linear-gradient(135deg, var(--navy), var(--blue)); display: grid; place-items: center; text-align: center; }
+.yt-blocked { color: #fff; padding: 18px 22px; max-width: 460px; }
+.yt-blocked p { margin: 0 0 10px; }
+.yt-blocked .button { background: #E62117; color: #fff; }

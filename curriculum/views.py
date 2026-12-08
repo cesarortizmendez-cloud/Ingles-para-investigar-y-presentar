@@ -10,7 +10,7 @@ from activities.viewmodels import build
 
 from learning_core.presenters import pick_variant
 
-from . import course_map
+from . import course_map, songs
 from .services import (chapter_status, current_package, current_packages, lesson, mark_opened,
                        recovery_activities, resources_by_id)
 
@@ -69,6 +69,7 @@ def chapter_detail(request, code: str):
         "state": state,
         "recovery": recovery_activities(pkg.data, request.user) if state and state["recovery_needed"] else [],
         "rule": course_map.load_map()["rule"],
+        "songs": songs.for_chapter(code),
     })
 
 

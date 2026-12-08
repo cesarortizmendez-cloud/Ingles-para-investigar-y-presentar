@@ -1,0 +1,51 @@
+{% load static %}
+{# Canciones del capítulo (curriculum/songs.py). Opcionales: no cuentan para el avance. #}
+<section class="songs" id="canciones" aria-labelledby="canciones-titulo">
+  <h2 class="section-title" id="canciones-titulo">🎵 Canciones del capítulo</h2>
+  <p class="small muted">Opcional y no cuenta para el avance. Escuchar canciones entrena el oído y fija palabras sin esfuerzo.</p>
+  {% for s in songs %}
+  <article class="card song-card" data-song>
+    <header class="song-head">
+      <span class="song-kind {% if s.kind == 'clasico' %}k-video{% else %}k-trad{% endif %}">{% if s.kind == 'clasico' %}Clásico · video oficial{% else %}Tradicional · letra y traducción{% endif %}</span>
+      <h3 lang="en">{{ s.title }}</h3>
+      <p class="muted small">{{ s.artist }}</p>
+    </header>
+    <p>{{ s.about }}</p>
+
+    {% if s.kind == 'clasico' %}
+    <div class="yt-facade" data-yt data-id="{{ s.youtube }}" data-watch="{{ s.watch_url }}" data-embed="{{ s.embed_url }}">
+      <button type="button" class="yt-play" aria-label="Reproducir el video de «{{ s.title }}» aquí mismo">
+        <img src="{{ s.thumb_url }}" alt="" loading="lazy" width="480" height="360">
+        <span class="yt-btn" aria-hidden="true">▶</span>
+      </button>
+    </div>
+    <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Ver en YouTube ↗</a> <span class="muted">· el video se carga solo cuando lo pides</span></p>
+    <div class="song-guide">
+      <h4>Palabras que vas a escuchar</h4>
+      <ul class="song-words">{% for w in s.words %}<li><strong lang="en">{{ w.en }}</strong> <span class="muted">— {{ w.es }}</span></li>{% endfor %}</ul>
+      <p><strong>Gramática:</strong> {{ s.grammar }}</p>
+      <p><strong>🎧 Tarea:</strong> {{ s.task }}</p>
+      <p class="small muted">Busca la letra oficial en el mismo video (subtítulos) o en un sitio con licencia, por ejemplo la app de música que uses.</p>
+    </div>
+    {% else %}
+    <p class="small"><a href="{{ s.watch_url }}" target="_blank" rel="noopener">Buscar versiones en YouTube ↗</a> <span class="muted">· o escucha cada línea con la voz de la app</span></p>
+    <ol class="song-lines">
+      {% for l in s.lines %}
+      <li><span class="en" lang="en">{{ l.en }}</span> {% include "activities/_tts.html" with text=l.en label="" %}<br><span class="es muted small">{{ l.es }}</span></li>
+      {% endfor %}
+    </ol>
+    <p><strong>Gramática:</strong> {{ s.grammar }}</p>
+    <details class="song-cloze" data-cloze>
+      <summary><strong>✍️ Completa la canción</strong> <span class="muted small">({{ s.cloze_rows|length }} palabras)</span></summary>
+      <ol>
+        {% for c in s.cloze_rows %}
+        <li lang="en">{{ c.before }}<input type="text" data-answer="{{ c.answer }}" size="{{ c.answer|length|add:2 }}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Palabra que falta">{{ c.after }}</li>
+        {% endfor %}
+      </ol>
+      <p><button type="button" class="button green" data-cloze-check>Revisar</button> <span class="small" data-cloze-result aria-live="polite"></span></p>
+    </details>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+<script src="{% static 'js/songs.js' %}" defer></script>

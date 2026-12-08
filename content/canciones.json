@@ -1,0 +1,4939 @@
+{
+ "version": 1,
+ "chapters": {
+  "B01": [
+   {
+    "kind": "clasico",
+    "title": "Hello, Goodbye",
+    "artist": "The Beatles",
+    "youtube": "BDfRcL1ytzc",
+    "about": "Canción de The Beatles (1967) construida casi entera con opuestos: sí/no, alto/bajo, hola/adiós.",
+    "grammar": "Opuestos básicos: yes/no, stop/go, high/low, hello/goodbye. Aprende las palabras en parejas.",
+    "task": "Anota cada par de opuestos que reconozcas. ¿Cuántos encuentras?",
+    "words": [
+     {
+      "en": "hello",
+      "es": "hola"
+     },
+     {
+      "en": "goodbye",
+      "es": "adiós"
+     },
+     {
+      "en": "yes",
+      "es": "sí"
+     },
+     {
+      "en": "no",
+      "es": "no"
+     },
+     {
+      "en": "stop",
+      "es": "parar"
+     },
+     {
+      "en": "go",
+      "es": "ir"
+     },
+     {
+      "en": "high",
+      "es": "alto"
+     },
+     {
+      "en": "low",
+      "es": "bajo"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "are_you_sleeping",
+    "title": "Are You Sleeping? (Brother John)",
+    "artist": "Tradicional (dominio público)",
+    "about": "Versión inglesa de la canción francesa «Frère Jacques». Se canta en canon: un grupo empieza y el otro entra después.",
+    "grammar": "Pregunta con el verbo to be + -ing: «Are you sleeping?» = ¿Estás durmiendo? Fíjate en que «are» va antes de «you».",
+    "lines": [
+     {
+      "en": "Are you sleeping, are you sleeping,",
+      "es": "¿Estás durmiendo?, ¿estás durmiendo?,"
+     },
+     {
+      "en": "Brother John, Brother John?",
+      "es": "¿hermano Juan, hermano Juan?"
+     },
+     {
+      "en": "Morning bells are ringing, morning bells are ringing,",
+      "es": "Las campanas de la mañana están sonando, las campanas de la mañana están sonando,"
+     },
+     {
+      "en": "Ding, dang, dong. Ding, dang, dong.",
+      "es": "Din, dan, don. Din, dan, don."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "Are you ",
+      "answer": "sleeping",
+      "after": ", are you sleeping,"
+     },
+     {
+      "line": 1,
+      "before": "",
+      "answer": "Brother",
+      "after": " John, Brother John?"
+     },
+     {
+      "line": 2,
+      "before": "Morning bells are ",
+      "answer": "ringing",
+      "after": ", morning bells are ringing,"
+     },
+     {
+      "line": 3,
+      "before": "",
+      "answer": "Ding",
+      "after": ", dang, dong. Ding, dang, dong."
+     }
+    ],
+    "search": "Are You Sleeping Brother John nursery rhyme"
+   }
+  ],
+  "B02": [
+   {
+    "kind": "clasico",
+    "title": "ABC",
+    "artist": "The Jackson 5",
+    "youtube": "niXNQ5dEcEA",
+    "about": "Éxito de The Jackson 5 (1970) que compara el amor con aprender el abecedario y a contar.",
+    "grammar": "Las letras A, B, C y los números 1, 2, 3 en inglés: escucha cómo se pronuncian rápido y unidos.",
+    "task": "Escucha el coro: ¿qué letras y qué números se repiten?",
+    "words": [
+     {
+      "en": "easy",
+      "es": "fácil"
+     },
+     {
+      "en": "letters",
+      "es": "letras"
+     },
+     {
+      "en": "school",
+      "es": "escuela"
+     },
+     {
+      "en": "teacher",
+      "es": "profesor/a"
+     },
+     {
+      "en": "learn",
+      "es": "aprender"
+     },
+     {
+      "en": "count",
+      "es": "contar"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "alphabet_song",
+    "title": "The Alphabet Song (ABC)",
+    "artist": "Tradicional (dominio público)",
+    "about": "La canción tradicional para aprender el abecedario en inglés. Usa la misma melodía que «Twinkle, Twinkle, Little Star».",
+    "grammar": "Ojo con las letras que suenan distinto en español: E (/iː/), G (/dʒiː/), I (/aɪ/), J (/dʒeɪ/), R (/ɑːr/), Y (/waɪ/) y Z (/ziː/ en EE. UU.).",
+    "lines": [
+     {
+      "en": "A, B, C, D, E, F, G,",
+      "es": "A, B, C, D, E, F, G,"
+     },
+     {
+      "en": "H, I, J, K, L, M, N, O, P,",
+      "es": "H, I, J, K, L, M, N, O, P,"
+     },
+     {
+      "en": "Q, R, S, T, U, V,",
+      "es": "Q, R, S, T, U, V,"
+     },
+     {
+      "en": "W, X, Y and Z.",
+      "es": "W, X, Y y Z."
+     },
+     {
+      "en": "Now I know my ABCs,",
+      "es": "Ahora me sé el abecedario,"
+     },
+     {
+      "en": "Next time won't you sing with me?",
+      "es": "la próxima vez, ¿no cantas conmigo?"
+     }
+    ],
+    "cloze": [
+     {
+      "line": 4,
+      "before": "Now I ",
+      "answer": "know",
+      "after": " my ABCs,"
+     },
+     {
+      "line": 5,
+      "before": "Next time won't you ",
+      "answer": "sing",
+      "after": " with me?"
+     }
+    ],
+    "search": "ABC alphabet song traditional"
+   }
+  ],
+  "B03": [
+   {
+    "kind": "clasico",
+    "title": "Englishman in New York",
+    "artist": "Sting",
+    "youtube": "d27gTrPPAyk",
+    "about": "Sting (1987) canta sobre un inglés que vive en Nueva York y se siente extranjero por sus costumbres.",
+    "grammar": "Nacionalidades: English, American, Chilean, Spanish… En inglés van siempre con mayúscula.",
+    "task": "¿Qué bebida prefiere el protagonista: té o café? Escucha la primera estrofa.",
+    "words": [
+     {
+      "en": "Englishman",
+      "es": "inglés (hombre)"
+     },
+     {
+      "en": "alien",
+      "es": "extranjero"
+     },
+     {
+      "en": "legal",
+      "es": "legal"
+     },
+     {
+      "en": "tea",
+      "es": "té"
+     },
+     {
+      "en": "coffee",
+      "es": "café"
+     },
+     {
+      "en": "toast",
+      "es": "tostada"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "my_bonnie",
+    "title": "My Bonnie Lies over the Ocean",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción popular escocesa del siglo XIX. «Bonnie» significa «bonito/a» en escocés y aquí es el nombre de la persona amada, que está lejos, al otro lado del mar.",
+    "grammar": "Preposiciones de lugar: «over the ocean» (al otro lado del océano), «to me» (a mí). Y un imperativo: «bring back» = trae de vuelta.",
+    "lines": [
+     {
+      "en": "My Bonnie lies over the ocean,",
+      "es": "Mi Bonnie está al otro lado del océano,"
+     },
+     {
+      "en": "My Bonnie lies over the sea,",
+      "es": "mi Bonnie está al otro lado del mar,"
+     },
+     {
+      "en": "My Bonnie lies over the ocean,",
+      "es": "mi Bonnie está al otro lado del océano,"
+     },
+     {
+      "en": "Oh, bring back my Bonnie to me.",
+      "es": "oh, tráeme de vuelta a mi Bonnie."
+     },
+     {
+      "en": "Bring back, bring back,",
+      "es": "Trae de vuelta, trae de vuelta,"
+     },
+     {
+      "en": "Oh, bring back my Bonnie to me, to me.",
+      "es": "oh, tráeme de vuelta a mi Bonnie, a mí."
+     },
+     {
+      "en": "Bring back, bring back,",
+      "es": "Trae de vuelta, trae de vuelta,"
+     },
+     {
+      "en": "Oh, bring back my Bonnie to me.",
+      "es": "oh, tráeme de vuelta a mi Bonnie."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "My Bonnie lies over the ",
+      "answer": "ocean",
+      "after": ","
+     },
+     {
+      "line": 1,
+      "before": "My Bonnie lies over the ",
+      "answer": "sea",
+      "after": ","
+     },
+     {
+      "line": 3,
+      "before": "Oh, ",
+      "answer": "bring",
+      "after": " back my Bonnie to me."
+     }
+    ],
+    "search": "My Bonnie Lies over the Ocean traditional song"
+   }
+  ],
+  "B04": [
+   {
+    "kind": "clasico",
+    "title": "We Are Family",
+    "artist": "Sister Sledge",
+    "youtube": "uyGY2NfYpeE",
+    "about": "Himno disco de Sister Sledge (1979) sobre la unión de una familia de hermanas.",
+    "grammar": "El verbo to be en plural: we are (nosotros somos/estamos). Contracción: we're.",
+    "task": "Cuenta cuántas veces escuchas «family» en el coro.",
+    "words": [
+     {
+      "en": "family",
+      "es": "familia"
+     },
+     {
+      "en": "sisters",
+      "es": "hermanas"
+     },
+     {
+      "en": "together",
+      "es": "juntos/as"
+     },
+     {
+      "en": "all",
+      "es": "todos/as"
+     },
+     {
+      "en": "get up",
+      "es": "levantarse"
+     },
+     {
+      "en": "sing",
+      "es": "cantar"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "clementine",
+    "title": "Oh My Darling, Clementine",
+    "artist": "Tradicional (dominio público)",
+    "about": "Balada del oeste de Estados Unidos (hacia 1884), de la época de la fiebre del oro. Cuenta, con humor triste, la historia de la hija de un minero.",
+    "grammar": "La familia: «his daughter» (su hija, de él). «Dwelt» es el pasado antiguo de «dwell» (vivir, habitar); hoy se dice «lived».",
+    "lines": [
+     {
+      "en": "In a cavern, in a canyon,",
+      "es": "En una caverna, en un cañón,"
+     },
+     {
+      "en": "Excavating for a mine,",
+      "es": "excavando para una mina,"
+     },
+     {
+      "en": "Dwelt a miner forty-niner,",
+      "es": "vivía un minero del cuarenta y nueve,"
+     },
+     {
+      "en": "And his daughter Clementine.",
+      "es": "y su hija Clementine."
+     },
+     {
+      "en": "Oh my darling, oh my darling,",
+      "es": "Oh, querida mía, oh, querida mía,"
+     },
+     {
+      "en": "Oh my darling Clementine,",
+      "es": "oh, mi querida Clementine,"
+     },
+     {
+      "en": "You are lost and gone forever,",
+      "es": "estás perdida y te has ido para siempre,"
+     },
+     {
+      "en": "Dreadful sorry, Clementine.",
+      "es": "lo siento muchísimo, Clementine."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 2,
+      "before": "Dwelt a ",
+      "answer": "miner",
+      "after": " forty-niner,"
+     },
+     {
+      "line": 3,
+      "before": "And his ",
+      "answer": "daughter",
+      "after": " Clementine."
+     },
+     {
+      "line": 4,
+      "before": "Oh my ",
+      "answer": "darling",
+      "after": ", oh my darling,"
+     },
+     {
+      "line": 6,
+      "before": "You are lost and gone ",
+      "answer": "forever",
+      "after": ","
+     }
+    ],
+    "search": "Oh My Darling Clementine folk song"
+   }
+  ],
+  "B05": [
+   {
+    "kind": "clasico",
+    "title": "Hello",
+    "artist": "Lionel Richie",
+    "youtube": "1VjdWmvJDSA",
+    "about": "Balada de Lionel Richie (1984): alguien llama por teléfono y no se atreve a confesar su amor.",
+    "grammar": "Preguntas simples con to be: «Is it you?», «Are you there?». El verbo va antes del sujeto.",
+    "task": "Escucha el comienzo del coro: ¿qué pregunta hace el cantante?",
+    "words": [
+     {
+      "en": "hello",
+      "es": "hola"
+     },
+     {
+      "en": "looking for",
+      "es": "buscar"
+     },
+     {
+      "en": "phone",
+      "es": "teléfono"
+     },
+     {
+      "en": "door",
+      "es": "puerta"
+     },
+     {
+      "en": "smile",
+      "es": "sonrisa"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "twinkle",
+    "title": "Twinkle, Twinkle, Little Star",
+    "artist": "Tradicional (dominio público)",
+    "about": "Poema inglés de Jane Taylor (1806) cantado con una melodía francesa del siglo XVIII. Es la canción infantil más conocida en inglés.",
+    "grammar": "Adjetivos antes del sustantivo: «little star» (estrellita), no «star little». Y una exclamación: «How I wonder what you are!» = ¡cómo me pregunto qué eres!",
+    "lines": [
+     {
+      "en": "Twinkle, twinkle, little star,",
+      "es": "Brilla, brilla, estrellita,"
+     },
+     {
+      "en": "How I wonder what you are!",
+      "es": "¡cómo me pregunto qué eres!"
+     },
+     {
+      "en": "Up above the world so high,",
+      "es": "Allá arriba, tan alto sobre el mundo,"
+     },
+     {
+      "en": "Like a diamond in the sky.",
+      "es": "como un diamante en el cielo."
+     },
+     {
+      "en": "Twinkle, twinkle, little star,",
+      "es": "Brilla, brilla, estrellita,"
+     },
+     {
+      "en": "How I wonder what you are!",
+      "es": "¡cómo me pregunto qué eres!"
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "Twinkle, twinkle, little ",
+      "answer": "star",
+      "after": ","
+     },
+     {
+      "line": 1,
+      "before": "How I ",
+      "answer": "wonder",
+      "after": " what you are!"
+     },
+     {
+      "line": 2,
+      "before": "Up above the ",
+      "answer": "world",
+      "after": " so high,"
+     },
+     {
+      "line": 3,
+      "before": "Like a ",
+      "answer": "diamond",
+      "after": " in the sky."
+     }
+    ],
+    "search": "Twinkle Twinkle Little Star traditional"
+   }
+  ],
+  "B06": [
+   {
+    "kind": "clasico",
+    "title": "Friday I'm in Love",
+    "artist": "The Cure",
+    "youtube": "mGgMZpGYiy8",
+    "about": "The Cure (1992): una canción alegre que recorre los días de la semana hasta llegar al viernes.",
+    "grammar": "Días de la semana con mayúscula. «On Monday» = el lunes (con la preposición on).",
+    "task": "Ordena los días en el orden en que los oyes en la canción.",
+    "words": [
+     {
+      "en": "Monday",
+      "es": "lunes"
+     },
+     {
+      "en": "Tuesday",
+      "es": "martes"
+     },
+     {
+      "en": "Wednesday",
+      "es": "miércoles"
+     },
+     {
+      "en": "Thursday",
+      "es": "jueves"
+     },
+     {
+      "en": "Friday",
+      "es": "viernes"
+     },
+     {
+      "en": "Saturday",
+      "es": "sábado"
+     },
+     {
+      "en": "Sunday",
+      "es": "domingo"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "mulberry_bush",
+    "title": "Here We Go Round the Mulberry Bush",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción-juego inglesa del siglo XIX: se baila en ronda y cada estrofa es una tarea de la rutina asociada a un día de la semana.",
+    "grammar": "Rutinas en presente simple: «we wash our clothes», «we iron our clothes». Los días van con mayúscula en inglés: Monday, Tuesday.",
+    "lines": [
+     {
+      "en": "Here we go round the mulberry bush,",
+      "es": "Aquí damos vueltas alrededor de la morera,"
+     },
+     {
+      "en": "The mulberry bush, the mulberry bush.",
+      "es": "la morera, la morera."
+     },
+     {
+      "en": "Here we go round the mulberry bush,",
+      "es": "Aquí damos vueltas alrededor de la morera,"
+     },
+     {
+      "en": "So early in the morning.",
+      "es": "tan temprano en la mañana."
+     },
+     {
+      "en": "This is the way we wash our clothes,",
+      "es": "Así es como lavamos la ropa,"
+     },
+     {
+      "en": "Wash our clothes, wash our clothes.",
+      "es": "lavamos la ropa, lavamos la ropa."
+     },
+     {
+      "en": "This is the way we wash our clothes,",
+      "es": "Así es como lavamos la ropa,"
+     },
+     {
+      "en": "So early Monday morning.",
+      "es": "tan temprano el lunes en la mañana."
+     },
+     {
+      "en": "This is the way we iron our clothes,",
+      "es": "Así es como planchamos la ropa,"
+     },
+     {
+      "en": "Iron our clothes, iron our clothes.",
+      "es": "planchamos la ropa, planchamos la ropa."
+     },
+     {
+      "en": "This is the way we iron our clothes,",
+      "es": "Así es como planchamos la ropa,"
+     },
+     {
+      "en": "So early Tuesday morning.",
+      "es": "tan temprano el martes en la mañana."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 3,
+      "before": "So ",
+      "answer": "early",
+      "after": " in the morning."
+     },
+     {
+      "line": 4,
+      "before": "This is the way we ",
+      "answer": "wash",
+      "after": " our clothes,"
+     },
+     {
+      "line": 7,
+      "before": "So early ",
+      "answer": "Monday",
+      "after": " morning."
+     },
+     {
+      "line": 11,
+      "before": "So early ",
+      "answer": "Tuesday",
+      "after": " morning."
+     }
+    ],
+    "search": "Here We Go Round the Mulberry Bush song"
+   }
+  ],
+  "B07": [
+   {
+    "kind": "clasico",
+    "title": "She Works Hard for the Money",
+    "artist": "Donna Summer",
+    "youtube": "N8EkGUm9q_A",
+    "about": "Donna Summer (1983) canta sobre una mujer que trabaja muchísimo y merece un mejor trato.",
+    "grammar": "Tercera persona: she works (con -s). Compara: I work / she works.",
+    "task": "¿Cuántas veces escuchas «works»? Fíjate en la -s final.",
+    "words": [
+     {
+      "en": "work",
+      "es": "trabajar"
+     },
+     {
+      "en": "hard",
+      "es": "duro, mucho"
+     },
+     {
+      "en": "money",
+      "es": "dinero"
+     },
+     {
+      "en": "job",
+      "es": "trabajo"
+     },
+     {
+      "en": "tired",
+      "es": "cansada"
+     },
+     {
+      "en": "treat",
+      "es": "tratar"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "farmer_in_the_dell",
+    "title": "The Farmer in the Dell",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción-juego tradicional (Alemania e Inglaterra, siglo XIX). Cada estrofa suma un personaje: el granjero, su esposa, el niño…",
+    "grammar": "Tercera persona del presente simple: «the farmer takes», «the wife takes». Con he/she/it el verbo lleva -s.",
+    "lines": [
+     {
+      "en": "The farmer in the dell,",
+      "es": "El granjero en el valle,"
+     },
+     {
+      "en": "The farmer in the dell,",
+      "es": "el granjero en el valle,"
+     },
+     {
+      "en": "Hi-ho, the derry-o,",
+      "es": "hai-ho, la derri-o,"
+     },
+     {
+      "en": "The farmer in the dell.",
+      "es": "el granjero en el valle."
+     },
+     {
+      "en": "The farmer takes a wife,",
+      "es": "El granjero toma una esposa,"
+     },
+     {
+      "en": "The farmer takes a wife,",
+      "es": "el granjero toma una esposa,"
+     },
+     {
+      "en": "Hi-ho, the derry-o,",
+      "es": "hai-ho, la derri-o,"
+     },
+     {
+      "en": "The farmer takes a wife.",
+      "es": "el granjero toma una esposa."
+     },
+     {
+      "en": "The wife takes a child,",
+      "es": "La esposa toma un niño,"
+     },
+     {
+      "en": "The wife takes a child,",
+      "es": "la esposa toma un niño,"
+     },
+     {
+      "en": "Hi-ho, the derry-o,",
+      "es": "hai-ho, la derri-o,"
+     },
+     {
+      "en": "The wife takes a child.",
+      "es": "la esposa toma un niño."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "The ",
+      "answer": "farmer",
+      "after": " in the dell,"
+     },
+     {
+      "line": 4,
+      "before": "The farmer ",
+      "answer": "takes",
+      "after": " a wife,"
+     },
+     {
+      "line": 5,
+      "before": "The farmer takes a ",
+      "answer": "wife",
+      "after": ","
+     },
+     {
+      "line": 8,
+      "before": "The wife takes a ",
+      "answer": "child",
+      "after": ","
+     }
+    ],
+    "search": "The Farmer in the Dell song"
+   }
+  ],
+  "B08": [
+   {
+    "kind": "clasico",
+    "title": "Banana Pancakes",
+    "artist": "Jack Johnson",
+    "youtube": "Q68fvnJimn8",
+    "about": "Jack Johnson (2005): un día de lluvia para quedarse en casa preparando panqueques de plátano.",
+    "grammar": "Comida contable: pancakes (con -s plural). Expresión: make pancakes = hacer panqueques.",
+    "task": "¿Qué tiempo hace afuera? Escucha y busca palabras del clima.",
+    "words": [
+     {
+      "en": "banana",
+      "es": "plátano"
+     },
+     {
+      "en": "pancakes",
+      "es": "panqueques"
+     },
+     {
+      "en": "rain",
+      "es": "lluvia"
+     },
+     {
+      "en": "stay",
+      "es": "quedarse"
+     },
+     {
+      "en": "weekend",
+      "es": "fin de semana"
+     },
+     {
+      "en": "wake up",
+      "es": "despertar"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "polly_kettle",
+    "title": "Polly Put the Kettle On",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción infantil inglesa del siglo XVIII sobre preparar el té: una niña pone la tetera y otra la saca cuando las visitas se van.",
+    "grammar": "Verbos con partícula (phrasal verbs): «put on» (poner al fuego), «take off» (sacar). Y futuro con will: «We'll all have tea».",
+    "lines": [
+     {
+      "en": "Polly put the kettle on,",
+      "es": "Polly, pon la tetera,"
+     },
+     {
+      "en": "Polly put the kettle on,",
+      "es": "Polly, pon la tetera,"
+     },
+     {
+      "en": "Polly put the kettle on,",
+      "es": "Polly, pon la tetera,"
+     },
+     {
+      "en": "We'll all have tea.",
+      "es": "todos tomaremos té."
+     },
+     {
+      "en": "Sukey take it off again,",
+      "es": "Sukey, sácala otra vez,"
+     },
+     {
+      "en": "Sukey take it off again,",
+      "es": "Sukey, sácala otra vez,"
+     },
+     {
+      "en": "Sukey take it off again,",
+      "es": "Sukey, sácala otra vez,"
+     },
+     {
+      "en": "They've all gone away.",
+      "es": "todos se han ido."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "Polly put the ",
+      "answer": "kettle",
+      "after": " on,"
+     },
+     {
+      "line": 3,
+      "before": "We'll all have ",
+      "answer": "tea",
+      "after": "."
+     },
+     {
+      "line": 4,
+      "before": "Sukey take it ",
+      "answer": "off",
+      "after": " again,"
+     }
+    ],
+    "search": "Polly Put the Kettle On nursery rhyme"
+   }
+  ],
+  "B09": [
+   {
+    "kind": "clasico",
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "youtube": "KQetemT1sWc",
+    "about": "Canción de George Harrison con The Beatles (1969) sobre el final del invierno y la llegada del sol.",
+    "grammar": "El clima: sunny (soleado), cold (frío), warm (templado). «It's sunny today» = hoy está soleado.",
+    "task": "¿Qué estación del año se termina? Escucha la primera estrofa.",
+    "words": [
+     {
+      "en": "sun",
+      "es": "sol"
+     },
+     {
+      "en": "winter",
+      "es": "invierno"
+     },
+     {
+      "en": "cold",
+      "es": "frío"
+     },
+     {
+      "en": "smile",
+      "es": "sonrisa"
+     },
+     {
+      "en": "ice",
+      "es": "hielo"
+     },
+     {
+      "en": "here comes",
+      "es": "aquí viene"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "ball_game",
+    "title": "Take Me Out to the Ball Game (1908)",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción de 1908 (Jack Norworth y Albert Von Tilzer), hoy de dominio público. Se canta en los partidos de béisbol de Estados Unidos.",
+    "grammar": "Imperativos para pedir: «Take me out», «Buy me», «Let me». Y «I don't care if…» = no me importa si…",
+    "lines": [
+     {
+      "en": "Take me out to the ball game,",
+      "es": "Llévame al partido de béisbol,"
+     },
+     {
+      "en": "Take me out with the crowd;",
+      "es": "llévame con la multitud;"
+     },
+     {
+      "en": "Buy me some peanuts and Cracker Jack,",
+      "es": "cómprame maní y Cracker Jack (palomitas acarameladas),"
+     },
+     {
+      "en": "I don't care if I never get back.",
+      "es": "no me importa si nunca vuelvo."
+     },
+     {
+      "en": "Let me root, root, root for the home team,",
+      "es": "Déjame alentar, alentar, alentar al equipo local,"
+     },
+     {
+      "en": "If they don't win, it's a shame.",
+      "es": "si no ganan, es una lástima."
+     },
+     {
+      "en": "For it's one, two, three strikes, you're out,",
+      "es": "porque es uno, dos, tres strikes, y estás fuera,"
+     },
+     {
+      "en": "At the old ball game.",
+      "es": "en el viejo partido de béisbol."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 1,
+      "before": "Take me out with the ",
+      "answer": "crowd",
+      "after": ";"
+     },
+     {
+      "line": 2,
+      "before": "Buy me some ",
+      "answer": "peanuts",
+      "after": " and Cracker Jack,"
+     },
+     {
+      "line": 3,
+      "before": "I don't ",
+      "answer": "care",
+      "after": " if I never get back."
+     },
+     {
+      "line": 4,
+      "before": "Let me root, root, root for the home ",
+      "answer": "team",
+      "after": ","
+     },
+     {
+      "line": 5,
+      "before": "If they don't ",
+      "answer": "win",
+      "after": ", it's a shame."
+     }
+    ],
+    "search": "Take Me Out to the Ball Game 1908 recording"
+   }
+  ],
+  "B10": [
+   {
+    "kind": "clasico",
+    "title": "Eight Days a Week",
+    "artist": "The Beatles",
+    "youtube": "XTfmuDjwQTw",
+    "about": "The Beatles (1964): el cantante dice que ama tanto que la semana se le queda corta.",
+    "grammar": "Frecuencia: «a week» = a la semana (eight days a week = ocho días a la semana).",
+    "task": "Escucha y anota todos los números que aparecen.",
+    "words": [
+     {
+      "en": "eight",
+      "es": "ocho"
+     },
+     {
+      "en": "day",
+      "es": "día"
+     },
+     {
+      "en": "week",
+      "es": "semana"
+     },
+     {
+      "en": "love",
+      "es": "amar"
+     },
+     {
+      "en": "hold",
+      "es": "sostener"
+     },
+     {
+      "en": "need",
+      "es": "necesitar"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "row_your_boat",
+    "title": "Row, Row, Row Your Boat",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción tradicional estadounidense (siglo XIX) que se canta en canon. Muy útil para practicar el ritmo del inglés.",
+    "grammar": "Imperativo: «Row your boat» = rema tu bote. Los adverbios en -ly: «gently» (suavemente), «merrily» (alegremente).",
+    "lines": [
+     {
+      "en": "Row, row, row your boat,",
+      "es": "Rema, rema, rema tu bote,"
+     },
+     {
+      "en": "Gently down the stream.",
+      "es": "suavemente río abajo."
+     },
+     {
+      "en": "Merrily, merrily, merrily, merrily,",
+      "es": "Alegremente, alegremente, alegremente, alegremente,"
+     },
+     {
+      "en": "Life is but a dream.",
+      "es": "la vida no es más que un sueño."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "Row, row, row your ",
+      "answer": "boat",
+      "after": ","
+     },
+     {
+      "line": 1,
+      "before": "Gently down the ",
+      "answer": "stream",
+      "after": "."
+     },
+     {
+      "line": 2,
+      "before": "",
+      "answer": "Merrily",
+      "after": ", merrily, merrily, merrily,"
+     },
+     {
+      "line": 3,
+      "before": "Life is but a ",
+      "answer": "dream",
+      "after": "."
+     }
+    ],
+    "search": "Row Row Row Your Boat round"
+   }
+  ],
+  "B11": [
+   {
+    "kind": "clasico",
+    "title": "Downtown",
+    "artist": "Petula Clark",
+    "youtube": "cieS-GgnV7Q",
+    "about": "Petula Clark (1964) invita a ir al centro de la ciudad para olvidar los problemas.",
+    "grammar": "Lugares de la ciudad y la invitación con imperativo: «go downtown» = ve al centro.",
+    "task": "Anota los lugares o cosas de la ciudad que se mencionan.",
+    "words": [
+     {
+      "en": "downtown",
+      "es": "el centro"
+     },
+     {
+      "en": "city",
+      "es": "ciudad"
+     },
+     {
+      "en": "lights",
+      "es": "luces"
+     },
+     {
+      "en": "traffic",
+      "es": "tráfico"
+     },
+     {
+      "en": "movie show",
+      "es": "función de cine"
+     },
+     {
+      "en": "go",
+      "es": "ir"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "london_bridge",
+    "title": "London Bridge Is Falling Down",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción-juego inglesa muy antigua sobre el Puente de Londres, que se cae y hay que reconstruir con distintos materiales.",
+    "grammar": "Presente continuo: «is falling down» = se está cayendo. Y materiales: «iron bars» (barras de hierro).",
+    "lines": [
+     {
+      "en": "London Bridge is falling down,",
+      "es": "El Puente de Londres se está cayendo,"
+     },
+     {
+      "en": "Falling down, falling down.",
+      "es": "se está cayendo, se está cayendo."
+     },
+     {
+      "en": "London Bridge is falling down,",
+      "es": "El Puente de Londres se está cayendo,"
+     },
+     {
+      "en": "My fair lady.",
+      "es": "mi bella dama."
+     },
+     {
+      "en": "Build it up with iron bars,",
+      "es": "Constrúyelo con barras de hierro,"
+     },
+     {
+      "en": "Iron bars, iron bars.",
+      "es": "barras de hierro, barras de hierro."
+     },
+     {
+      "en": "Build it up with iron bars,",
+      "es": "Constrúyelo con barras de hierro,"
+     },
+     {
+      "en": "My fair lady.",
+      "es": "mi bella dama."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "London ",
+      "answer": "Bridge",
+      "after": " is falling down,"
+     },
+     {
+      "line": 1,
+      "before": "Falling down, ",
+      "answer": "falling",
+      "after": " down."
+     },
+     {
+      "line": 4,
+      "before": "",
+      "answer": "Build",
+      "after": " it up with iron bars,"
+     },
+     {
+      "line": 5,
+      "before": "Iron bars, ",
+      "answer": "iron",
+      "after": " bars."
+     }
+    ],
+    "search": "London Bridge Is Falling Down traditional"
+   }
+  ],
+  "B12": [
+   {
+    "kind": "clasico",
+    "title": "Money, Money, Money",
+    "artist": "ABBA",
+    "youtube": "LFol5te5uC8",
+    "about": "ABBA (1976): una mujer que trabaja todo el día sueña con tener mucho dinero.",
+    "grammar": "Precios y compras: How much…? / pay the bills = pagar las cuentas.",
+    "task": "¿Qué tiene que pagar la cantante? Escucha la primera estrofa.",
+    "words": [
+     {
+      "en": "money",
+      "es": "dinero"
+     },
+     {
+      "en": "rich",
+      "es": "rico/a"
+     },
+     {
+      "en": "pay",
+      "es": "pagar"
+     },
+     {
+      "en": "bills",
+      "es": "cuentas"
+     },
+     {
+      "en": "work all day",
+      "es": "trabajar todo el día"
+     },
+     {
+      "en": "funny",
+      "es": "gracioso"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "hot_cross_buns",
+    "title": "Hot Cross Buns",
+    "artist": "Tradicional (dominio público)",
+    "about": "Pregón callejero inglés del siglo XVIII: así anunciaban los vendedores los panes dulces con una cruz que se comen en Semana Santa.",
+    "grammar": "Precios: «one a penny» = uno por un penique. Y un condicional real: «If you have no daughters, give them to your sons».",
+    "lines": [
+     {
+      "en": "Hot cross buns! Hot cross buns!",
+      "es": "¡Panes de cruz calientes! ¡Panes de cruz calientes!"
+     },
+     {
+      "en": "One a penny, two a penny,",
+      "es": "Uno por un penique, dos por un penique,"
+     },
+     {
+      "en": "Hot cross buns!",
+      "es": "¡panes de cruz calientes!"
+     },
+     {
+      "en": "If you have no daughters,",
+      "es": "Si no tienes hijas,"
+     },
+     {
+      "en": "Give them to your sons.",
+      "es": "dáselos a tus hijos."
+     },
+     {
+      "en": "One a penny, two a penny,",
+      "es": "Uno por un penique, dos por un penique,"
+     },
+     {
+      "en": "Hot cross buns!",
+      "es": "¡panes de cruz calientes!"
+     }
+    ],
+    "cloze": [
+     {
+      "line": 1,
+      "before": "One a ",
+      "answer": "penny",
+      "after": ", two a penny,"
+     },
+     {
+      "line": 3,
+      "before": "If you have no ",
+      "answer": "daughters",
+      "after": ","
+     },
+     {
+      "line": 4,
+      "before": "Give them to your ",
+      "answer": "sons",
+      "after": "."
+     }
+    ],
+    "search": "Hot Cross Buns nursery rhyme"
+   }
+  ],
+  "B13": [
+   {
+    "kind": "clasico",
+    "title": "Leaving on a Jet Plane",
+    "artist": "Peter, Paul and Mary",
+    "youtube": "3yD0yQXfeac",
+    "about": "Canción de John Denver popularizada por Peter, Paul and Mary (1969): una despedida en el aeropuerto.",
+    "grammar": "Presente continuo para algo que ocurre ahora o pronto: «I'm leaving» = me voy.",
+    "task": "¿Cuándo vuelve el viajero? Escucha si lo sabe o no.",
+    "words": [
+     {
+      "en": "leave",
+      "es": "irse, partir"
+     },
+     {
+      "en": "plane",
+      "es": "avión"
+     },
+     {
+      "en": "bags",
+      "es": "maletas"
+     },
+     {
+      "en": "packed",
+      "es": "listas, empacadas"
+     },
+     {
+      "en": "door",
+      "es": "puerta"
+     },
+     {
+      "en": "come back",
+      "es": "volver"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "railroad",
+    "title": "I've Been Working on the Railroad",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción popular estadounidense (publicada en 1894) de los trabajadores que construyeron los ferrocarriles.",
+    "grammar": "Present perfect continuo: «I've been working» = he estado trabajando (y sigo). «Can't you hear…?» = ¿no oyes…?",
+    "lines": [
+     {
+      "en": "I've been working on the railroad",
+      "es": "He estado trabajando en el ferrocarril"
+     },
+     {
+      "en": "All the live-long day.",
+      "es": "todo el santo día."
+     },
+     {
+      "en": "I've been working on the railroad",
+      "es": "He estado trabajando en el ferrocarril"
+     },
+     {
+      "en": "Just to pass the time away.",
+      "es": "solo para pasar el tiempo."
+     },
+     {
+      "en": "Can't you hear the whistle blowing?",
+      "es": "¿No oyes el silbato sonar?"
+     },
+     {
+      "en": "Rise up so early in the morn.",
+      "es": "Levántate tan temprano en la mañana."
+     },
+     {
+      "en": "Can't you hear the captain shouting,",
+      "es": "¿No oyes al capitán gritar:"
+     },
+     {
+      "en": "\"Dinah, blow your horn!\"",
+      "es": "«¡Dinah, toca tu bocina!»?"
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "I've been ",
+      "answer": "working",
+      "after": " on the railroad"
+     },
+     {
+      "line": 2,
+      "before": "I've been working on the ",
+      "answer": "railroad",
+      "after": ""
+     },
+     {
+      "line": 3,
+      "before": "Just to pass the ",
+      "answer": "time",
+      "after": " away."
+     },
+     {
+      "line": 4,
+      "before": "Can't you hear the ",
+      "answer": "whistle",
+      "after": " blowing?"
+     },
+     {
+      "line": 6,
+      "before": "Can't you hear the ",
+      "answer": "captain",
+      "after": " shouting,"
+     }
+    ],
+    "search": "I've Been Working on the Railroad traditional"
+   }
+  ],
+  "B14": [
+   {
+    "kind": "clasico",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "youtube": "dLl4PZtxia8",
+    "about": "Eagles (1976): un viajero llega de noche a un hotel misterioso del que no puede salir.",
+    "grammar": "Vocabulario de hotel: check in (registrarse), check out (salir), room (habitación).",
+    "task": "Escucha el coro: ¿qué palabra de bienvenida oyes al principio?",
+    "words": [
+     {
+      "en": "hotel",
+      "es": "hotel"
+     },
+     {
+      "en": "room",
+      "es": "habitación"
+     },
+     {
+      "en": "check out",
+      "es": "dejar el hotel"
+     },
+     {
+      "en": "desert",
+      "es": "desierto"
+     },
+     {
+      "en": "night",
+      "es": "noche"
+     },
+     {
+      "en": "welcome",
+      "es": "bienvenido"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "home_sweet_home",
+    "title": "Home! Sweet Home! (1823)",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción de 1823 (letra de John Howard Payne, música de Henry Bishop). Su frase «There's no place like home» se volvió un dicho en inglés.",
+    "grammar": "«There's no place like home» = no hay lugar como el hogar. Lenguaje antiguo: «'mid» = amid (entre), «ne'er» = never.",
+    "lines": [
+     {
+      "en": "'Mid pleasures and palaces though we may roam,",
+      "es": "Aunque vaguemos entre placeres y palacios,"
+     },
+     {
+      "en": "Be it ever so humble, there's no place like home;",
+      "es": "por humilde que sea, no hay lugar como el hogar;"
+     },
+     {
+      "en": "A charm from the skies seems to hallow us there,",
+      "es": "un encanto del cielo parece santificarnos allí,"
+     },
+     {
+      "en": "Which, seek through the world, is ne'er met with elsewhere.",
+      "es": "que, aunque lo busques por el mundo, nunca se encuentra en otra parte."
+     },
+     {
+      "en": "Home! Home! Sweet, sweet home!",
+      "es": "¡Hogar! ¡Hogar! ¡Dulce, dulce hogar!"
+     },
+     {
+      "en": "There's no place like home, oh, there's no place like home!",
+      "es": "¡No hay lugar como el hogar, oh, no hay lugar como el hogar!"
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "'Mid pleasures and ",
+      "answer": "palaces",
+      "after": " though we may roam,"
+     },
+     {
+      "line": 1,
+      "before": "Be it ever so ",
+      "answer": "humble",
+      "after": ", there's no place like home;"
+     },
+     {
+      "line": 3,
+      "before": "Which, seek through the ",
+      "answer": "world",
+      "after": ", is ne'er met with elsewhere."
+     },
+     {
+      "line": 4,
+      "before": "Home! Home! ",
+      "answer": "Sweet",
+      "after": ", sweet home!"
+     },
+     {
+      "line": 5,
+      "before": "There's no ",
+      "answer": "place",
+      "after": " like home, oh, there's no place like home!"
+     }
+    ],
+    "search": "Home Sweet Home 1823 song"
+   }
+  ],
+  "B15": [
+   {
+    "kind": "clasico",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "youtube": "1vrEljMfXYo",
+    "about": "John Denver (1971): el deseo de volver a casa por los caminos rurales de West Virginia.",
+    "grammar": "Imperativo con pronombre: «take me home» = llévame a casa.",
+    "task": "¿Qué elementos del paisaje se mencionan (montañas, ríos…)?",
+    "words": [
+     {
+      "en": "home",
+      "es": "casa, hogar"
+     },
+     {
+      "en": "road",
+      "es": "camino"
+     },
+     {
+      "en": "mountain",
+      "es": "montaña"
+     },
+     {
+      "en": "river",
+      "es": "río"
+     },
+     {
+      "en": "belong",
+      "es": "pertenecer"
+     },
+     {
+      "en": "take me",
+      "es": "llévame"
+     }
+    ]
+   },
+   {
+    "kind": "tradicional",
+    "key": "oh_susanna",
+    "title": "Oh! Susanna (1848)",
+    "artist": "Tradicional (dominio público)",
+    "about": "Canción de Stephen Foster (1848), muy popular durante la fiebre del oro. Aquí va la primera estrofa y el coro, llenos de contradicciones a propósito.",
+    "grammar": "Pasado simple con contradicciones graciosas: «It rained all night… the weather it was dry», «The sun so hot I froze to death». «Froze» es el pasado de «freeze».",
+    "lines": [
+     {
+      "en": "I come from Alabama with my banjo on my knee,",
+      "es": "Vengo de Alabama con mi banjo sobre la rodilla,"
+     },
+     {
+      "en": "I'm going to Louisiana, my true love for to see.",
+      "es": "voy a Luisiana a ver a mi verdadero amor."
+     },
+     {
+      "en": "It rained all night the day I left, the weather it was dry,",
+      "es": "Llovió toda la noche el día que me fui, el tiempo estaba seco,"
+     },
+     {
+      "en": "The sun so hot I froze to death; Susanna, don't you cry.",
+      "es": "el sol tan caliente que me morí de frío; Susanna, no llores."
+     },
+     {
+      "en": "Oh! Susanna, oh don't you cry for me,",
+      "es": "¡Oh, Susanna!, oh, no llores por mí,"
+     },
+     {
+      "en": "For I come from Alabama with my banjo on my knee.",
+      "es": "porque vengo de Alabama con mi banjo sobre la rodilla."
+     }
+    ],
+    "cloze": [
+     {
+      "line": 0,
+      "before": "I come from Alabama with my banjo on my ",
+      "answer": "knee",
+      "after": ","
+     },
+     {
+      "line": 1,
+      "before": "I'm ",
+      "answer": "going",
+      "after": " to Louisiana, my true love for to see."
+     },
+     {
+      "line": 2,
+      "before": "It ",
+      "answer": "rained",
+      "after": " all night the day I left, the weather it was dry,"
+     },
+     {
+      "line": 3,
+      "before": "The sun so hot I froze to death; Susanna, don't you ",
+      "answer": "cry",
+      "after": "."
+     }
+    ],
+    "search": "Oh Susanna Stephen Foster"
+   }
+  ],
+  "B16": [
+   {
+    "kind": "clasico",
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "youtube": "NrgmdOz227I",
+    "about": "Paul McCartney con The Beatles (1965): todo era fácil ayer; hoy los problemas parecen quedarse.",
+    "grammar": "Pasado de be: was / were. «I was» = yo era/estaba.",
+    "task": "Cada vez que oigas «yesterday», ¿la frase habla del pasado o del presente?",
+    "words": [
+     {
+      "en": "yesterday",
+      "es": "ayer"
+     },
+     {
+      "en": "troubles",
+      "es": "problemas"
+     },
+     {
+      "en": "far away",
+      "es": "lejos"
+     },
+     {
+      "en": "suddenly",
+      "es": "de repente"
+     },
+     {
+      "en": "believe",
+      "es": "creer"
+     },
+     {
+      "en": "say",
+      "es": "decir"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Summer of '69",
+    "artist": "Bryan Adams",
+    "youtube": "9f06QZCVUHg",
+    "about": "Bryan Adams (1985) recuerda un verano de juventud: la primera guitarra, la banda y los amigos.",
+    "grammar": "Pasado simple irregular: got (obtuve), had (tenía), played (tocaba).",
+    "task": "Anota los verbos en pasado que puedas reconocer.",
+    "words": [
+     {
+      "en": "summer",
+      "es": "verano"
+     },
+     {
+      "en": "guitar",
+      "es": "guitarra"
+     },
+     {
+      "en": "band",
+      "es": "banda"
+     },
+     {
+      "en": "friends",
+      "es": "amigos"
+     },
+     {
+      "en": "best days",
+      "es": "mejores días"
+     },
+     {
+      "en": "play",
+      "es": "tocar"
+     }
+    ]
+   }
+  ],
+  "B17": [
+   {
+    "kind": "clasico",
+    "title": "Yellow Submarine",
+    "artist": "The Beatles",
+    "youtube": "m2uTFF_3MaA",
+    "about": "The Beatles (1966): una historia infantil de un submarino amarillo y sus amigos bajo el mar.",
+    "grammar": "Pasado regular con -ed: lived, sailed. Escucha cómo suena la -ed final.",
+    "task": "Escucha la primera estrofa: ¿quién vivía en el pueblo donde nació el cantante?",
+    "words": [
+     {
+      "en": "yellow",
+      "es": "amarillo"
+     },
+     {
+      "en": "submarine",
+      "es": "submarino"
+     },
+     {
+      "en": "sea",
+      "es": "mar"
+     },
+     {
+      "en": "sailed",
+      "es": "navegó"
+     },
+     {
+      "en": "lived",
+      "es": "vivió"
+     },
+     {
+      "en": "friends",
+      "es": "amigos"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "I Saw Her Standing There",
+    "artist": "The Beatles",
+    "youtube": "oxwAB3SECtc",
+    "about": "The Beatles (1963): un chico ve a una chica en un baile y se enamora.",
+    "grammar": "Pasado irregular: see → saw. Números: seventeen (17).",
+    "task": "¿Qué edad tiene la chica? Escucha la primera estrofa.",
+    "words": [
+     {
+      "en": "saw",
+      "es": "vio"
+     },
+     {
+      "en": "standing",
+      "es": "de pie"
+     },
+     {
+      "en": "dance",
+      "es": "bailar"
+     },
+     {
+      "en": "heart",
+      "es": "corazón"
+     },
+     {
+      "en": "room",
+      "es": "sala"
+     },
+     {
+      "en": "seventeen",
+      "es": "diecisiete"
+     }
+    ]
+   }
+  ],
+  "B18": [
+   {
+    "kind": "clasico",
+    "title": "I'm Gonna Be (500 Miles)",
+    "artist": "The Proclaimers",
+    "youtube": "CUrYJTHMQ9Q",
+    "about": "The Proclaimers (1988): alguien promete caminar 500 millas por la persona que ama.",
+    "grammar": "Futuro con going to (gonna en lenguaje oral): «I'm gonna be» = voy a estar.",
+    "task": "Escucha cuántas veces aparece «gonna» y qué promete el cantante.",
+    "words": [
+     {
+      "en": "walk",
+      "es": "caminar"
+     },
+     {
+      "en": "miles",
+      "es": "millas"
+     },
+     {
+      "en": "wake up",
+      "es": "despertar"
+     },
+     {
+      "en": "go out",
+      "es": "salir"
+     },
+     {
+      "en": "come home",
+      "es": "volver a casa"
+     },
+     {
+      "en": "gonna",
+      "es": "going to"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "youtube": "6dYWe1c3OyU",
+    "about": "Gloria Gaynor (1978): tras una ruptura, una mujer decide seguir adelante con fuerza.",
+    "grammar": "Futuro con will para una decisión firme: «I will survive».",
+    "task": "Escucha el coro: ¿qué promesa hace la cantante sobre su futuro?",
+    "words": [
+     {
+      "en": "survive",
+      "es": "sobrevivir"
+     },
+     {
+      "en": "afraid",
+      "es": "asustada"
+     },
+     {
+      "en": "strong",
+      "es": "fuerte"
+     },
+     {
+      "en": "door",
+      "es": "puerta"
+     },
+     {
+      "en": "leave",
+      "es": "irse"
+     },
+     {
+      "en": "life",
+      "es": "vida"
+     }
+    ]
+   }
+  ],
+  "B19": [
+   {
+    "kind": "clasico",
+    "title": "Blowin' in the Wind",
+    "artist": "Bob Dylan",
+    "youtube": "MMFj8uDubsE",
+    "about": "Bob Dylan (1963): una serie de preguntas sobre la paz y la libertad, sin respuesta clara.",
+    "grammar": "Preguntas con How many…? (¿cuántos…?) y How long…? (¿cuánto tiempo…?).",
+    "task": "Cuenta cuántas preguntas empiezan con «How many».",
+    "words": [
+     {
+      "en": "wind",
+      "es": "viento"
+     },
+     {
+      "en": "answer",
+      "es": "respuesta"
+     },
+     {
+      "en": "road",
+      "es": "camino"
+     },
+     {
+      "en": "man",
+      "es": "hombre"
+     },
+     {
+      "en": "sea",
+      "es": "mar"
+     },
+     {
+      "en": "how many",
+      "es": "cuántos"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Where Is the Love?",
+    "artist": "The Black Eyed Peas",
+    "youtube": "WpYeekQkAdc",
+    "about": "The Black Eyed Peas (2003): preguntas sobre la violencia y el egoísmo del mundo: ¿dónde está el amor?",
+    "grammar": "Preguntas con wh-: Where…? What…? Why…? El verbo to be va después de la palabra interrogativa.",
+    "task": "Escucha el coro: ¿qué otras preguntas acompañan a «where is the love»?",
+    "words": [
+     {
+      "en": "where",
+      "es": "dónde"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     },
+     {
+      "en": "world",
+      "es": "mundo"
+     },
+     {
+      "en": "people",
+      "es": "gente"
+     },
+     {
+      "en": "wrong",
+      "es": "mal"
+     },
+     {
+      "en": "father",
+      "es": "padre"
+     }
+    ]
+   }
+  ],
+  "B20": [
+   {
+    "kind": "clasico",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "youtube": "rBrd_3VMC3c",
+    "about": "Louis Armstrong (1967): una mirada optimista a las cosas simples de la vida.",
+    "grammar": "Exclamación: What a + adjetivo + sustantivo: «What a wonderful world!»",
+    "task": "Anota los colores que se mencionan.",
+    "words": [
+     {
+      "en": "trees",
+      "es": "árboles"
+     },
+     {
+      "en": "roses",
+      "es": "rosas"
+     },
+     {
+      "en": "sky",
+      "es": "cielo"
+     },
+     {
+      "en": "friends",
+      "es": "amigos"
+     },
+     {
+      "en": "babies",
+      "es": "bebés"
+     },
+     {
+      "en": "wonderful",
+      "es": "maravilloso"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Don't Worry, Be Happy",
+    "artist": "Bobby McFerrin",
+    "youtube": "d-diB65scQU",
+    "about": "Bobby McFerrin (1988): una canción hecha solo con voces que aconseja no preocuparse.",
+    "grammar": "Consejos con imperativo: «Don't worry» (negativo) y «Be happy» (positivo).",
+    "task": "Escucha: ¿qué instrumentos oyes? (Pista: todos son voz y silbido).",
+    "words": [
+     {
+      "en": "worry",
+      "es": "preocuparse"
+     },
+     {
+      "en": "happy",
+      "es": "feliz"
+     },
+     {
+      "en": "trouble",
+      "es": "problema"
+     },
+     {
+      "en": "rent",
+      "es": "arriendo"
+     },
+     {
+      "en": "double",
+      "es": "doble"
+     },
+     {
+      "en": "smile",
+      "es": "sonreír"
+     }
+    ]
+   }
+  ],
+  "D01": [
+   {
+    "kind": "clasico",
+    "title": "Hello",
+    "artist": "Adele",
+    "youtube": "YQHsXMglC9A",
+    "about": "Adele (2015): una llamada telefónica a alguien del pasado, años después de separarse.",
+    "grammar": "Saludar por teléfono: «Hello, this is Ana» = hola, habla Ana. «It's me» = soy yo.",
+    "task": "Escucha el comienzo: ¿cuáles son las primeras palabras?",
+    "words": [
+     {
+      "en": "hello",
+      "es": "hola"
+     },
+     {
+      "en": "call",
+      "es": "llamar"
+     },
+     {
+      "en": "years",
+      "es": "años"
+     },
+     {
+      "en": "sorry",
+      "es": "lo siento"
+     },
+     {
+      "en": "heal",
+      "es": "sanar"
+     },
+     {
+      "en": "other side",
+      "es": "otro lado"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "youtube": "CGj85pVzRJs",
+    "about": "The Beatles (1970): un mensaje de calma ante los momentos difíciles.",
+    "grammar": "Imperativo con let: «let it be» = déjalo estar, acéptalo.",
+    "task": "Cuenta cuántas veces escuchas «let it be» en el coro.",
+    "words": [
+     {
+      "en": "trouble",
+      "es": "problema"
+     },
+     {
+      "en": "times",
+      "es": "tiempos"
+     },
+     {
+      "en": "wisdom",
+      "es": "sabiduría"
+     },
+     {
+      "en": "answer",
+      "es": "respuesta"
+     },
+     {
+      "en": "light",
+      "es": "luz"
+     },
+     {
+      "en": "let it be",
+      "es": "déjalo ser"
+     }
+    ]
+   }
+  ],
+  "D02": [
+   {
+    "kind": "clasico",
+    "title": "9 to 5",
+    "artist": "Dolly Parton",
+    "youtube": "UbxUSsFXYo4",
+    "about": "Dolly Parton (1980) canta sobre la jornada laboral de 9 a 5 y lo duro de la rutina de oficina.",
+    "grammar": "Rutinas laborales en presente simple: I get up, I go to work.",
+    "task": "¿Qué acciones de la mañana reconoces al inicio?",
+    "words": [
+     {
+      "en": "work",
+      "es": "trabajar"
+     },
+     {
+      "en": "job",
+      "es": "empleo"
+     },
+     {
+      "en": "boss",
+      "es": "jefe"
+     },
+     {
+      "en": "coffee",
+      "es": "café"
+     },
+     {
+      "en": "office",
+      "es": "oficina"
+     },
+     {
+      "en": "nine to five",
+      "es": "de 9 a 5"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "youtube": "OMOGaugKpzs",
+    "about": "The Police (1983): alguien observa cada movimiento de otra persona, una canción de amor obsesivo.",
+    "grammar": "Every + sustantivo singular: every day, every move (cada día, cada movimiento).",
+    "task": "Anota todas las combinaciones con «every» que escuches.",
+    "words": [
+     {
+      "en": "breath",
+      "es": "respiración"
+     },
+     {
+      "en": "move",
+      "es": "movimiento"
+     },
+     {
+      "en": "watch",
+      "es": "observar"
+     },
+     {
+      "en": "every",
+      "es": "cada"
+     },
+     {
+      "en": "day",
+      "es": "día"
+     },
+     {
+      "en": "step",
+      "es": "paso"
+     }
+    ]
+   }
+  ],
+  "D03": [
+   {
+    "kind": "clasico",
+    "title": "Does Your Mother Know",
+    "artist": "ABBA",
+    "youtube": "WkL7Fkigfn8",
+    "about": "ABBA (1979): alguien le dice a una persona muy joven que coquetea que es demasiado joven.",
+    "grammar": "Preguntas con does (tercera persona): «Does your mother know…?»",
+    "task": "Escucha la pregunta del coro: ¿con qué palabra empieza?",
+    "words": [
+     {
+      "en": "mother",
+      "es": "madre"
+     },
+     {
+      "en": "know",
+      "es": "saber"
+     },
+     {
+      "en": "young",
+      "es": "joven"
+     },
+     {
+      "en": "dance",
+      "es": "bailar"
+     },
+     {
+      "en": "play",
+      "es": "jugar"
+     },
+     {
+      "en": "out",
+      "es": "afuera"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Do You Believe in Magic",
+    "artist": "The Lovin' Spoonful",
+    "youtube": "JnbfuAcCqpY",
+    "about": "The Lovin' Spoonful (1965): sobre la magia de la música que hace bailar.",
+    "grammar": "Preguntas con do: «Do you believe…?» = ¿crees…?",
+    "task": "¿Qué responde el cantante a su propia pregunta?",
+    "words": [
+     {
+      "en": "believe",
+      "es": "creer"
+     },
+     {
+      "en": "magic",
+      "es": "magia"
+     },
+     {
+      "en": "music",
+      "es": "música"
+     },
+     {
+      "en": "dance",
+      "es": "bailar"
+     },
+     {
+      "en": "young",
+      "es": "joven"
+     },
+     {
+      "en": "feel",
+      "es": "sentir"
+     }
+    ]
+   }
+  ],
+  "D04": [
+   {
+    "kind": "clasico",
+    "title": "Walking on Sunshine",
+    "artist": "Katrina and the Waves",
+    "youtube": "iPUmE-tne5U",
+    "about": "Katrina and the Waves (1985): pura alegría porque la persona amada corresponde.",
+    "grammar": "Presente continuo para lo que pasa ahora: «I'm walking» = estoy caminando.",
+    "task": "Escucha el coro: ¿qué exclamación sigue a «walking on sunshine»?",
+    "words": [
+     {
+      "en": "walking",
+      "es": "caminando"
+     },
+     {
+      "en": "sunshine",
+      "es": "sol, luz del sol"
+     },
+     {
+      "en": "feel good",
+      "es": "sentirse bien"
+     },
+     {
+      "en": "sure",
+      "es": "seguro/a"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "(Sittin' On) The Dock of the Bay",
+    "artist": "Otis Redding",
+    "youtube": "rTVjnBo96Ug",
+    "about": "Otis Redding (1968): alguien mira el mar en un muelle y deja pasar el tiempo.",
+    "grammar": "Presente continuo: «sitting», «watching». Ojo: en inglés oral se pierde la g: sittin'.",
+    "task": "¿Qué mira el cantante mientras está sentado?",
+    "words": [
+     {
+      "en": "sitting",
+      "es": "sentado"
+     },
+     {
+      "en": "dock",
+      "es": "muelle"
+     },
+     {
+      "en": "bay",
+      "es": "bahía"
+     },
+     {
+      "en": "ships",
+      "es": "barcos"
+     },
+     {
+      "en": "tide",
+      "es": "marea"
+     },
+     {
+      "en": "waste time",
+      "es": "perder el tiempo"
+     }
+    ]
+   }
+  ],
+  "D05": [
+   {
+    "kind": "clasico",
+    "title": "Seasons of Love",
+    "artist": "Original Broadway Cast of Rent",
+    "youtube": "1xGUTW3C3gE",
+    "about": "Del musical Rent (1996): ¿cómo se mide un año? Con números… o con amor.",
+    "grammar": "Números grandes: five hundred twenty-five thousand six hundred (525.600 minutos de un año).",
+    "task": "Escucha el número del comienzo y escríbelo en cifras.",
+    "words": [
+     {
+      "en": "minutes",
+      "es": "minutos"
+     },
+     {
+      "en": "year",
+      "es": "año"
+     },
+     {
+      "en": "measure",
+      "es": "medir"
+     },
+     {
+      "en": "days",
+      "es": "días"
+     },
+     {
+      "en": "nights",
+      "es": "noches"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "When I'm Sixty-Four",
+    "artist": "The Beatles",
+    "youtube": "HCTunqv1Xt4",
+    "about": "The Beatles (1967): un joven pregunta si su pareja lo seguirá queriendo cuando tenga 64 años.",
+    "grammar": "Números y edad: «when I'm sixty-four» = cuando tenga 64 (en inglés se usa presente tras when).",
+    "task": "Anota los nombres de los nietos que se mencionan.",
+    "words": [
+     {
+      "en": "sixty-four",
+      "es": "sesenta y cuatro"
+     },
+     {
+      "en": "older",
+      "es": "mayor"
+     },
+     {
+      "en": "need",
+      "es": "necesitar"
+     },
+     {
+      "en": "feed",
+      "es": "alimentar"
+     },
+     {
+      "en": "hair",
+      "es": "pelo"
+     },
+     {
+      "en": "grandchildren",
+      "es": "nietos"
+     }
+    ]
+   }
+  ],
+  "D06": [
+   {
+    "kind": "clasico",
+    "title": "Stronger (What Doesn't Kill You)",
+    "artist": "Kelly Clarkson",
+    "youtube": "Xn676-fLq7I",
+    "about": "Kelly Clarkson (2011): una ruptura que te hace más fuerte.",
+    "grammar": "Comparativos con -er: strong → stronger, tall → taller.",
+    "task": "Escucha el coro y anota los comparativos con -er.",
+    "words": [
+     {
+      "en": "stronger",
+      "es": "más fuerte"
+     },
+     {
+      "en": "taller",
+      "es": "más alto/a"
+     },
+     {
+      "en": "alone",
+      "es": "sola"
+     },
+     {
+      "en": "lonely",
+      "es": "solitaria"
+     },
+     {
+      "en": "gone",
+      "es": "ido"
+     },
+     {
+      "en": "kill",
+      "es": "matar"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "The Best",
+    "artist": "Tina Turner",
+    "youtube": "GC5E8ie2pdM",
+    "about": "Tina Turner (1989): «eres simplemente el mejor», mejor que todos los demás.",
+    "grammar": "Superlativo: good → better → the best.",
+    "task": "¿Con qué palabra compara la cantante: «better than…»?",
+    "words": [
+     {
+      "en": "best",
+      "es": "el mejor"
+     },
+     {
+      "en": "better",
+      "es": "mejor"
+     },
+     {
+      "en": "anyone",
+      "es": "cualquiera"
+     },
+     {
+      "en": "heart",
+      "es": "corazón"
+     },
+     {
+      "en": "hold",
+      "es": "sostener"
+     },
+     {
+      "en": "simply",
+      "es": "simplemente"
+     }
+    ]
+   }
+  ],
+  "D07": [
+   {
+    "kind": "clasico",
+    "title": "Count on Me",
+    "artist": "Bruno Mars",
+    "youtube": "6k8cpUkKK4c",
+    "about": "Bruno Mars (2010): una promesa de amistad: cuenta conmigo, como 1, 2, 3.",
+    "grammar": "Condicional real: «If you…, I'll…» = si tú…, yo…",
+    "task": "Escucha los números del coro y la promesa que hace el cantante.",
+    "words": [
+     {
+      "en": "count on",
+      "es": "contar con"
+     },
+     {
+      "en": "friend",
+      "es": "amigo"
+     },
+     {
+      "en": "sea",
+      "es": "mar"
+     },
+     {
+      "en": "lost",
+      "es": "perdido"
+     },
+     {
+      "en": "find",
+      "es": "encontrar"
+     },
+     {
+      "en": "need",
+      "es": "necesitar"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Lovely Day",
+    "artist": "Bill Withers",
+    "youtube": "bEeaS6fuUoA",
+    "about": "Bill Withers (1977): un día puede ser horrible, pero con la persona amada se vuelve hermoso.",
+    "grammar": "Adjetivos con -ly que no son adverbios: lovely, friendly.",
+    "task": "Escucha la nota larga de «day»: ¿cuántos segundos la sostiene?",
+    "words": [
+     {
+      "en": "lovely",
+      "es": "precioso"
+     },
+     {
+      "en": "day",
+      "es": "día"
+     },
+     {
+      "en": "morning",
+      "es": "mañana"
+     },
+     {
+      "en": "sun",
+      "es": "sol"
+     },
+     {
+      "en": "look at",
+      "es": "mirar"
+     },
+     {
+      "en": "know",
+      "es": "saber"
+     }
+    ]
+   }
+  ],
+  "C01": [
+   {
+    "kind": "clasico",
+    "title": "Unwritten",
+    "artist": "Natasha Bedingfield",
+    "youtube": "b7k0a5hYnSI",
+    "about": "Natasha Bedingfield (2004): tu historia aún no está escrita; tú decides qué escribir.",
+    "grammar": "Prefijo un- para lo contrario: written → unwritten, known → unknown.",
+    "task": "¿Qué partes de un libro se mencionan (página, palabras…)?",
+    "words": [
+     {
+      "en": "unwritten",
+      "es": "sin escribir"
+     },
+     {
+      "en": "page",
+      "es": "página"
+     },
+     {
+      "en": "begin",
+      "es": "comenzar"
+     },
+     {
+      "en": "pen",
+      "es": "bolígrafo"
+     },
+     {
+      "en": "words",
+      "es": "palabras"
+     },
+     {
+      "en": "open",
+      "es": "abierto"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Lean on Me",
+    "artist": "Bill Withers",
+    "youtube": "gOZgo8gMIoM",
+    "about": "Bill Withers (1972): cuando estés débil, apóyate en mí; todos necesitamos a alguien.",
+    "grammar": "Presentarse como alguien que ayuda: «I'm a friend», «call me».",
+    "task": "Escucha el coro: ¿qué hay que hacer cuando no eres fuerte?",
+    "words": [
+     {
+      "en": "lean on",
+      "es": "apoyarse en"
+     },
+     {
+      "en": "strong",
+      "es": "fuerte"
+     },
+     {
+      "en": "help",
+      "es": "ayudar"
+     },
+     {
+      "en": "friend",
+      "es": "amigo"
+     },
+     {
+      "en": "carry on",
+      "es": "seguir adelante"
+     },
+     {
+      "en": "pain",
+      "es": "dolor"
+     }
+    ]
+   }
+  ],
+  "D08": [
+   {
+    "kind": "clasico",
+    "title": "I Just Called to Say I Love You",
+    "artist": "Stevie Wonder",
+    "youtube": "58RgLQ_0Ars",
+    "about": "Stevie Wonder (1984): no es una fecha especial; solo llamó para decir «te amo».",
+    "grammar": "Pasado regular con -ed: called. Para expresar propósito: «called to say» = llamé para decir.",
+    "task": "Anota las fiestas o fechas que se mencionan.",
+    "words": [
+     {
+      "en": "call",
+      "es": "llamar"
+     },
+     {
+      "en": "say",
+      "es": "decir"
+     },
+     {
+      "en": "holiday",
+      "es": "día festivo"
+     },
+     {
+      "en": "spring",
+      "es": "primavera"
+     },
+     {
+      "en": "New Year's Day",
+      "es": "Año Nuevo"
+     },
+     {
+      "en": "mean",
+      "es": "querer decir"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "youtube": "He2XpqNliFM",
+    "about": "Adele (2011): encontrar a la persona que amaste con otra vida, y desearle lo mejor.",
+    "grammar": "Pasado irregular: find → found, hear → heard.",
+    "task": "Escucha la primera estrofa: ¿qué noticia ha oído la cantante?",
+    "words": [
+     {
+      "en": "settled down",
+      "es": "asentado"
+     },
+     {
+      "en": "married",
+      "es": "casado"
+     },
+     {
+      "en": "find",
+      "es": "encontrar"
+     },
+     {
+      "en": "someone",
+      "es": "alguien"
+     },
+     {
+      "en": "regrets",
+      "es": "arrepentimientos"
+     },
+     {
+      "en": "remember",
+      "es": "recordar"
+     }
+    ]
+   }
+  ],
+  "D09": [
+   {
+    "kind": "clasico",
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "youtube": "8xg3vE8Ie_E",
+    "about": "Taylor Swift (2008): una versión moderna de Romeo y Julieta con final feliz.",
+    "grammar": "Pasado irregular para contar una historia: met, saw, said, knew.",
+    "task": "Anota los verbos en pasado de la primera estrofa.",
+    "words": [
+     {
+      "en": "young",
+      "es": "joven"
+     },
+     {
+      "en": "balcony",
+      "es": "balcón"
+     },
+     {
+      "en": "party",
+      "es": "fiesta"
+     },
+     {
+      "en": "father",
+      "es": "padre"
+     },
+     {
+      "en": "ring",
+      "es": "anillo"
+     },
+     {
+      "en": "princess",
+      "es": "princesa"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "youtube": "yKNxeF4KMsY",
+    "about": "Coldplay (2000): las estrellas brillan para ti, y todo es amarillo.",
+    "grammar": "Pasado irregular: write → wrote, do → did.",
+    "task": "¿Qué brilla al principio de la canción? Escucha la primera frase.",
+    "words": [
+     {
+      "en": "stars",
+      "es": "estrellas"
+     },
+     {
+      "en": "shine",
+      "es": "brillar"
+     },
+     {
+      "en": "yellow",
+      "es": "amarillo"
+     },
+     {
+      "en": "wrote",
+      "es": "escribió"
+     },
+     {
+      "en": "skin",
+      "es": "piel"
+     },
+     {
+      "en": "bones",
+      "es": "huesos"
+     }
+    ]
+   }
+  ],
+  "D10": [
+   {
+    "kind": "clasico",
+    "title": "Oops!... I Did It Again",
+    "artist": "Britney Spears",
+    "youtube": "CduA0TULnow",
+    "about": "Britney Spears (2000): ella juega con los sentimientos de alguien… y lo vuelve a hacer.",
+    "grammar": "Pasado de do: did. Pregunta y negación: Did you…? / I didn't…",
+    "task": "Cuenta las veces que escuchas «did».",
+    "words": [
+     {
+      "en": "again",
+      "es": "otra vez"
+     },
+     {
+      "en": "play",
+      "es": "jugar"
+     },
+     {
+      "en": "lost",
+      "es": "perdido"
+     },
+     {
+      "en": "innocent",
+      "es": "inocente"
+     },
+     {
+      "en": "heart",
+      "es": "corazón"
+     },
+     {
+      "en": "think",
+      "es": "pensar"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Did You Ever Have to Make Up Your Mind?",
+    "artist": "The Lovin' Spoonful",
+    "youtube": "txTEhgReZUA",
+    "about": "The Lovin' Spoonful (1966): elegir entre dos chicas es una decisión difícil.",
+    "grammar": "Pregunta en pasado con did: «Did you ever have to…?» = ¿alguna vez tuviste que…?",
+    "task": "Escucha la pregunta del título: ¿qué verbo va después de «did you ever»?",
+    "words": [
+     {
+      "en": "make up your mind",
+      "es": "decidirse"
+     },
+     {
+      "en": "pick",
+      "es": "elegir"
+     },
+     {
+      "en": "leave",
+      "es": "dejar"
+     },
+     {
+      "en": "easy",
+      "es": "fácil"
+     },
+     {
+      "en": "choose",
+      "es": "escoger"
+     },
+     {
+      "en": "mind",
+      "es": "mente"
+     }
+    ]
+   }
+  ],
+  "D11": [
+   {
+    "kind": "clasico",
+    "title": "Somebody That I Used to Know",
+    "artist": "Gotye feat. Kimbra",
+    "youtube": "8UVNT4wvIGY",
+    "about": "Gotye con Kimbra (2011): dos ex parejas recuerdan la relación, cada uno a su manera.",
+    "grammar": "Hábitos pasados con used to: «somebody that I used to know» = alguien a quien conocía.",
+    "task": "¿Cuántas voces hay? ¿Qué cambia cuando entra la segunda?",
+    "words": [
+     {
+      "en": "used to",
+      "es": "solía"
+     },
+     {
+      "en": "know",
+      "es": "conocer"
+     },
+     {
+      "en": "happy",
+      "es": "feliz"
+     },
+     {
+      "en": "sad",
+      "es": "triste"
+     },
+     {
+      "en": "lonely",
+      "es": "solo/a"
+     },
+     {
+      "en": "over",
+      "es": "terminado"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "While My Guitar Gently Weeps",
+    "artist": "The Beatles",
+    "youtube": "bI8P6ZSHSvE",
+    "about": "George Harrison con The Beatles (1968): mira el mundo y su guitarra llora suavemente.",
+    "grammar": "Mientras pasaba algo: while + presente continuo / pasado continuo.",
+    "task": "Escucha la guitarra solista: ¿cuándo «llora» la guitarra?",
+    "words": [
+     {
+      "en": "guitar",
+      "es": "guitarra"
+     },
+     {
+      "en": "gently",
+      "es": "suavemente"
+     },
+     {
+      "en": "weep",
+      "es": "llorar"
+     },
+     {
+      "en": "floor",
+      "es": "piso"
+     },
+     {
+      "en": "sweep",
+      "es": "barrer"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     }
+    ]
+   }
+  ],
+  "D12": [
+   {
+    "kind": "clasico",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "artist": "U2",
+    "youtube": "e3-5YC_oHjE",
+    "about": "U2 (1987): alguien ha buscado mucho y aún no encuentra lo que busca.",
+    "grammar": "Present perfect con still: «I still haven't found» = todavía no he encontrado.",
+    "task": "Anota los verbos en present perfect: have climbed, have run…",
+    "words": [
+     {
+      "en": "climb",
+      "es": "escalar"
+     },
+     {
+      "en": "run",
+      "es": "correr"
+     },
+     {
+      "en": "found",
+      "es": "encontrado"
+     },
+     {
+      "en": "looking for",
+      "es": "buscando"
+     },
+     {
+      "en": "mountains",
+      "es": "montañas"
+     },
+     {
+      "en": "walls",
+      "es": "murallas"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Have You Ever Seen the Rain",
+    "artist": "Creedence Clearwater Revival",
+    "youtube": "JKES3yfnD9U",
+    "about": "Creedence Clearwater Revival (1970): una pregunta curiosa: ¿has visto la lluvia en un día de sol?",
+    "grammar": "Present perfect para experiencias: «Have you ever seen…?» = ¿has visto alguna vez…?",
+    "task": "Escucha la pregunta del coro y responde: Yes, I have / No, I haven't.",
+    "words": [
+     {
+      "en": "rain",
+      "es": "lluvia"
+     },
+     {
+      "en": "sunny",
+      "es": "soleado"
+     },
+     {
+      "en": "calm",
+      "es": "calma"
+     },
+     {
+      "en": "storm",
+      "es": "tormenta"
+     },
+     {
+      "en": "ever",
+      "es": "alguna vez"
+     },
+     {
+      "en": "seen",
+      "es": "visto"
+     }
+    ]
+   }
+  ],
+  "D13": [
+   {
+    "kind": "clasico",
+    "title": "Since U Been Gone",
+    "artist": "Kelly Clarkson",
+    "youtube": "p0BiGek2bKA",
+    "about": "Kelly Clarkson (2004): desde que él se fue, ella por fin está bien.",
+    "grammar": "Since + momento: since you left. En la canción «U been gone» es inglés oral (= you've been gone).",
+    "task": "Escucha el coro: ¿qué puede hacer ella ahora?",
+    "words": [
+     {
+      "en": "since",
+      "es": "desde que"
+     },
+     {
+      "en": "gone",
+      "es": "ido"
+     },
+     {
+      "en": "breathe",
+      "es": "respirar"
+     },
+     {
+      "en": "free",
+      "es": "libre"
+     },
+     {
+      "en": "get",
+      "es": "obtener"
+     },
+     {
+      "en": "finally",
+      "es": "por fin"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "We've Only Just Begun",
+    "artist": "Carpenters",
+    "youtube": "uaqoQr-aCtQ",
+    "about": "Carpenters (1970): una pareja recién casada que apenas comienza su vida juntos.",
+    "grammar": "Present perfect con just: «We've only just begun» = recién hemos empezado.",
+    "task": "¿Qué palabras de boda reconoces?",
+    "words": [
+     {
+      "en": "begun",
+      "es": "comenzado"
+     },
+     {
+      "en": "only just",
+      "es": "recién"
+     },
+     {
+      "en": "white lace",
+      "es": "encaje blanco"
+     },
+     {
+      "en": "promises",
+      "es": "promesas"
+     },
+     {
+      "en": "together",
+      "es": "juntos"
+     },
+     {
+      "en": "grow",
+      "es": "crecer"
+     }
+    ]
+   }
+  ],
+  "D14": [
+   {
+    "kind": "clasico",
+    "title": "My Way",
+    "artist": "Frank Sinatra",
+    "youtube": "Qp6D71kQRhA",
+    "about": "Frank Sinatra (1969): un hombre mayor mira atrás y dice que vivió a su manera.",
+    "grammar": "Pasado simple para contar una vida: «I planned», «I travelled», «I did it».",
+    "task": "Anota los verbos en pasado de la primera estrofa.",
+    "words": [
+     {
+      "en": "way",
+      "es": "manera"
+     },
+     {
+      "en": "regrets",
+      "es": "arrepentimientos"
+     },
+     {
+      "en": "planned",
+      "es": "planeó"
+     },
+     {
+      "en": "travelled",
+      "es": "viajó"
+     },
+     {
+      "en": "end",
+      "es": "final"
+     },
+     {
+      "en": "did it",
+      "es": "lo hice"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "The Long and Winding Road",
+    "artist": "The Beatles",
+    "youtube": "fR4HjTH_fTM",
+    "about": "The Beatles (1970): el camino largo y sinuoso que lleva de vuelta a la persona amada.",
+    "grammar": "Adjetivos en cadena: «the long and winding road» (el largo y sinuoso camino).",
+    "task": "¿A dónde lleva el camino? Escucha la primera estrofa.",
+    "words": [
+     {
+      "en": "long",
+      "es": "largo"
+     },
+     {
+      "en": "winding",
+      "es": "sinuoso"
+     },
+     {
+      "en": "road",
+      "es": "camino"
+     },
+     {
+      "en": "door",
+      "es": "puerta"
+     },
+     {
+      "en": "lead",
+      "es": "llevar"
+     },
+     {
+      "en": "wind",
+      "es": "viento"
+     }
+    ]
+   }
+  ],
+  "D15": [
+   {
+    "kind": "clasico",
+    "title": "Born This Way",
+    "artist": "Lady Gaga",
+    "youtube": "wV1FrqwZyKw",
+    "about": "Lady Gaga (2011): un himno de aceptación: nací así y está bien.",
+    "grammar": "Voz pasiva: «I was born» = nací (literalmente «fui nacido»).",
+    "task": "Escucha el coro: ¿cuántas veces oyes «born»?",
+    "words": [
+     {
+      "en": "born",
+      "es": "nacido"
+     },
+     {
+      "en": "way",
+      "es": "manera"
+     },
+     {
+      "en": "mistakes",
+      "es": "errores"
+     },
+     {
+      "en": "love yourself",
+      "es": "quiérete"
+     },
+     {
+      "en": "perfect",
+      "es": "perfecto"
+     },
+     {
+      "en": "right",
+      "es": "correcto"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "youtube": "IxuThNgl3YA",
+    "about": "Bruce Springsteen (1975): dos jóvenes quieren escapar de su ciudad, nacidos para correr.",
+    "grammar": "Pasiva con born + to: «born to run» = nacidos para correr.",
+    "task": "¿Qué quieren hacer los protagonistas con su pueblo?",
+    "words": [
+     {
+      "en": "run",
+      "es": "correr"
+     },
+     {
+      "en": "town",
+      "es": "pueblo"
+     },
+     {
+      "en": "highway",
+      "es": "carretera"
+     },
+     {
+      "en": "tramps",
+      "es": "vagabundos"
+     },
+     {
+      "en": "escape",
+      "es": "escapar"
+     },
+     {
+      "en": "dream",
+      "es": "sueño"
+     }
+    ]
+   }
+  ],
+  "D16": [
+   {
+    "kind": "clasico",
+    "title": "Rome Wasn't Built in a Day",
+    "artist": "Morcheeba",
+    "youtube": "FLGJXbl6g8o",
+    "about": "Morcheeba (2000): el amor, como Roma, no se construyó en un día; requiere tiempo.",
+    "grammar": "Pasiva en pasado: «Rome wasn't built in a day» = Roma no se construyó en un día. Es también un refrán.",
+    "task": "Escucha el coro y fíjate en el verbo «wasn't built».",
+    "words": [
+     {
+      "en": "built",
+      "es": "construido"
+     },
+     {
+      "en": "day",
+      "es": "día"
+     },
+     {
+      "en": "time",
+      "es": "tiempo"
+     },
+     {
+      "en": "slowly",
+      "es": "lentamente"
+     },
+     {
+      "en": "wait",
+      "es": "esperar"
+     },
+     {
+      "en": "together",
+      "es": "juntos"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "I Was Made for Lovin' You",
+    "artist": "KISS",
+    "youtube": "ZhIsAZO5gl0",
+    "about": "KISS (1979): una canción de amor rock-disco: fui hecho para amarte.",
+    "grammar": "Pasiva en pasado: «I was made for…» = fui hecho para…",
+    "task": "Escucha el coro y cuenta cuántas veces se repite «I was made».",
+    "words": [
+     {
+      "en": "made",
+      "es": "hecho"
+     },
+     {
+      "en": "night",
+      "es": "noche"
+     },
+     {
+      "en": "feel",
+      "es": "sentir"
+     },
+     {
+      "en": "want",
+      "es": "querer"
+     },
+     {
+      "en": "need",
+      "es": "necesitar"
+     },
+     {
+      "en": "tonight",
+      "es": "esta noche"
+     }
+    ]
+   }
+  ],
+  "D17": [
+   {
+    "kind": "clasico",
+    "title": "Torn",
+    "artist": "Natalie Imbruglia",
+    "youtube": "VV1XWJN3nJo",
+    "about": "Natalie Imbruglia (1997): una relación que parecía perfecta y terminó; ella está destrozada.",
+    "grammar": "Participio irregular: tear → tore → torn. Pasiva: «I'm torn» = estoy destrozada.",
+    "task": "Escucha el coro y anota los adjetivos de sentimientos.",
+    "words": [
+     {
+      "en": "torn",
+      "es": "roto, desgarrado"
+     },
+     {
+      "en": "cold",
+      "es": "frío"
+     },
+     {
+      "en": "ashamed",
+      "es": "avergonzada"
+     },
+     {
+      "en": "naked",
+      "es": "desnuda"
+     },
+     {
+      "en": "told",
+      "es": "dicho"
+     },
+     {
+      "en": "floor",
+      "es": "piso"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Broken Wings",
+    "artist": "Mr. Mister",
+    "youtube": "nKhN1t_7PEY",
+    "about": "Mr. Mister (1985): aprender a volar con alas rotas, empezar de nuevo.",
+    "grammar": "Participio irregular: break → broke → broken. «Broken wings» = alas rotas.",
+    "task": "¿Qué tienen que aprender a hacer con las alas rotas?",
+    "words": [
+     {
+      "en": "broken",
+      "es": "roto"
+     },
+     {
+      "en": "wings",
+      "es": "alas"
+     },
+     {
+      "en": "fly",
+      "es": "volar"
+     },
+     {
+      "en": "learn",
+      "es": "aprender"
+     },
+     {
+      "en": "night",
+      "es": "noche"
+     },
+     {
+      "en": "free",
+      "es": "libre"
+     }
+    ]
+   }
+  ],
+  "D18": [
+   {
+    "kind": "clasico",
+    "title": "It Must Have Been Love",
+    "artist": "Roxette",
+    "youtube": "k2C5TjS2sh4",
+    "about": "Roxette (1987/1990): una mujer recuerda una relación que ya terminó y concluye que sí fue amor.",
+    "grammar": "Modal + have + participio para deducciones del pasado: «It must have been love».",
+    "task": "Escucha el coro: ¿qué dice después de «it must have been love»?",
+    "words": [
+     {
+      "en": "must have been",
+      "es": "debió de ser"
+     },
+     {
+      "en": "over",
+      "es": "terminado"
+     },
+     {
+      "en": "pillow",
+      "es": "almohada"
+     },
+     {
+      "en": "wake up",
+      "es": "despertar"
+     },
+     {
+      "en": "wind",
+      "es": "viento"
+     },
+     {
+      "en": "touch",
+      "es": "tocar"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Should I Stay or Should I Go",
+    "artist": "The Clash",
+    "youtube": "xMaE6toi4mk",
+    "about": "The Clash (1982): la gran duda: ¿me quedo o me voy?",
+    "grammar": "Modal should en preguntas: «Should I stay?» = ¿debería quedarme?",
+    "task": "Escucha el coro y anota qué pasará si se queda y si se va.",
+    "words": [
+     {
+      "en": "stay",
+      "es": "quedarse"
+     },
+     {
+      "en": "go",
+      "es": "irse"
+     },
+     {
+      "en": "trouble",
+      "es": "problemas"
+     },
+     {
+      "en": "double",
+      "es": "doble"
+     },
+     {
+      "en": "know",
+      "es": "saber"
+     },
+     {
+      "en": "let me",
+      "es": "déjame"
+     }
+    ]
+   }
+  ],
+  "D19": [
+   {
+    "kind": "clasico",
+    "title": "Hallelujah",
+    "artist": "Jeff Buckley",
+    "youtube": "y8AWFf7EAc4",
+    "about": "Canción de Leonard Cohen; esta es la versión de Jeff Buckley (1994), una de las más famosas.",
+    "grammar": "Present perfect: «I've heard», «I've seen». Fíjate en la forma has/have + participio.",
+    "task": "Cuenta cuántas veces se canta «Hallelujah» al final.",
+    "words": [
+     {
+      "en": "chord",
+      "es": "acorde"
+     },
+     {
+      "en": "played",
+      "es": "tocado"
+     },
+     {
+      "en": "secret",
+      "es": "secreto"
+     },
+     {
+      "en": "broken",
+      "es": "roto"
+     },
+     {
+      "en": "cold",
+      "es": "frío"
+     },
+     {
+      "en": "Lord",
+      "es": "Señor"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "I've Just Seen a Face",
+    "artist": "The Beatles",
+    "youtube": "m8LbJfC0SYM",
+    "about": "The Beatles (1965): acaba de ver un rostro que no puede olvidar.",
+    "grammar": "Present perfect con just: «I've just seen» = acabo de ver.",
+    "task": "Escucha el comienzo: ¿qué acaba de ver el cantante?",
+    "words": [
+     {
+      "en": "just",
+      "es": "recién"
+     },
+     {
+      "en": "seen",
+      "es": "visto"
+     },
+     {
+      "en": "face",
+      "es": "cara"
+     },
+     {
+      "en": "forget",
+      "es": "olvidar"
+     },
+     {
+      "en": "met",
+      "es": "conocí"
+     },
+     {
+      "en": "place",
+      "es": "lugar"
+     }
+    ]
+   }
+  ],
+  "D20": [
+   {
+    "kind": "clasico",
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "youtube": "-tJYN-eG1zk",
+    "about": "Queen (1977): el ritmo de dos golpes y una palmada que se canta en los estadios.",
+    "grammar": "Futuro con will: «We will rock you». Pasiva en la vida real: «the song is sung in stadiums».",
+    "task": "Marca el ritmo con las manos: pie, pie, palmada.",
+    "words": [
+     {
+      "en": "rock",
+      "es": "sacudir, hacer vibrar"
+     },
+     {
+      "en": "boy",
+      "es": "chico"
+     },
+     {
+      "en": "noise",
+      "es": "ruido"
+     },
+     {
+      "en": "street",
+      "es": "calle"
+     },
+     {
+      "en": "face",
+      "es": "cara"
+     },
+     {
+      "en": "mud",
+      "es": "barro"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Under Pressure",
+    "artist": "Queen & David Bowie",
+    "youtube": "a01QQZyl-_I",
+    "about": "Queen con David Bowie (1981): la presión de la vida moderna y la importancia del amor.",
+    "grammar": "Pasiva en present perfect para causas y efectos: «people have been…». Escucha los verbos en -ing.",
+    "task": "¿Con qué sonido característico empieza la canción?",
+    "words": [
+     {
+      "en": "pressure",
+      "es": "presión"
+     },
+     {
+      "en": "people",
+      "es": "gente"
+     },
+     {
+      "en": "streets",
+      "es": "calles"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     },
+     {
+      "en": "chance",
+      "es": "oportunidad"
+     },
+     {
+      "en": "burns",
+      "es": "quema"
+     }
+    ]
+   }
+  ],
+  "D21": [
+   {
+    "kind": "clasico",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "youtube": "dvgZkm1xWPE",
+    "about": "Coldplay (2008): un rey que antes gobernaba el mundo y ahora lo perdió todo.",
+    "grammar": "Pasado habitual: «The king used to rule…» = el rey antes gobernaba…",
+    "task": "Anota los verbos en pasado de la primera estrofa.",
+    "words": [
+     {
+      "en": "rule",
+      "es": "gobernar"
+     },
+     {
+      "en": "king",
+      "es": "rey"
+     },
+     {
+      "en": "seas",
+      "es": "mares"
+     },
+     {
+      "en": "sweep",
+      "es": "barrer"
+     },
+     {
+      "en": "streets",
+      "es": "calles"
+     },
+     {
+      "en": "owned",
+      "es": "poseía"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "youtube": "9eTdU9Iu9EM",
+    "about": "Coldplay (2005): cuando todo sale mal, alguien promete intentar ayudarte a sanar.",
+    "grammar": "Pasiva en el sentido de «ser ayudado»: you will be guided = serás guiado/a.",
+    "task": "Escucha el coro: ¿qué guiarán las luces?",
+    "words": [
+     {
+      "en": "fix",
+      "es": "arreglar"
+     },
+     {
+      "en": "try",
+      "es": "intentar"
+     },
+     {
+      "en": "tired",
+      "es": "cansado/a"
+     },
+     {
+      "en": "tears",
+      "es": "lágrimas"
+     },
+     {
+      "en": "lights",
+      "es": "luces"
+     },
+     {
+      "en": "home",
+      "es": "casa"
+     }
+    ]
+   }
+  ],
+  "D22": [
+   {
+    "kind": "clasico",
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "youtube": "3JWTaaS7LdU",
+    "about": "Canción de Dolly Parton; esta es la versión de Whitney Houston (1992) para la película «El guardaespaldas».",
+    "grammar": "Futuro con will para promesas: «I will always…» = siempre…",
+    "task": "Escucha el comienzo a capela: ¿cuánto tarda en entrar la música?",
+    "words": [
+     {
+      "en": "always",
+      "es": "siempre"
+     },
+     {
+      "en": "leave",
+      "es": "irse"
+     },
+     {
+      "en": "memories",
+      "es": "recuerdos"
+     },
+     {
+      "en": "joy",
+      "es": "alegría"
+     },
+     {
+      "en": "wish",
+      "es": "desear"
+     },
+     {
+      "en": "hope",
+      "es": "esperar"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Que Sera, Sera (Whatever Will Be, Will Be)",
+    "artist": "Doris Day",
+    "youtube": "r1C69fzfGBM",
+    "about": "Doris Day (1956): una niña pregunta qué será en el futuro; la respuesta es «lo que será, será».",
+    "grammar": "Predicciones con will: «Will I be happy?» = ¿seré feliz?",
+    "task": "Anota las preguntas que hace la niña a su madre.",
+    "words": [
+     {
+      "en": "future",
+      "es": "futuro"
+     },
+     {
+      "en": "pretty",
+      "es": "bonita"
+     },
+     {
+      "en": "rich",
+      "es": "rica"
+     },
+     {
+      "en": "mother",
+      "es": "madre"
+     },
+     {
+      "en": "teacher",
+      "es": "profesor/a"
+     },
+     {
+      "en": "whatever",
+      "es": "lo que sea"
+     }
+    ]
+   }
+  ],
+  "D23": [
+   {
+    "kind": "clasico",
+    "title": "Could You Be Loved",
+    "artist": "Bob Marley & The Wailers",
+    "youtube": "1ti2YCFgCoI",
+    "about": "Bob Marley & The Wailers (1980): ¿podrías ser amado y ser amado de verdad?",
+    "grammar": "Modal could para posibilidad: «Could you be loved?» = ¿podrías ser amado?",
+    "task": "Escucha el coro y anota cuántas veces aparece «could».",
+    "words": [
+     {
+      "en": "loved",
+      "es": "amado"
+     },
+     {
+      "en": "could",
+      "es": "podría"
+     },
+     {
+      "en": "road",
+      "es": "camino"
+     },
+     {
+      "en": "fool",
+      "es": "engañar"
+     },
+     {
+      "en": "life",
+      "es": "vida"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Maybe I'm Amazed",
+    "artist": "Paul McCartney",
+    "youtube": "cdDPR8GzXy8",
+    "about": "Paul McCartney (1970): quizá estoy asombrado de cómo me amas.",
+    "grammar": "Cautela con maybe: «Maybe I'm…» = quizás yo…",
+    "task": "Escucha el título: ¿qué emoción sigue a «maybe»?",
+    "words": [
+     {
+      "en": "maybe",
+      "es": "quizás"
+     },
+     {
+      "en": "amazed",
+      "es": "asombrado"
+     },
+     {
+      "en": "afraid",
+      "es": "asustado"
+     },
+     {
+      "en": "lonely",
+      "es": "solo"
+     },
+     {
+      "en": "help",
+      "es": "ayudar"
+     },
+     {
+      "en": "understand",
+      "es": "entender"
+     }
+    ]
+   }
+  ],
+  "D24": [
+   {
+    "kind": "clasico",
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "youtube": "xwtdhWltSIg",
+    "about": "R.E.M. (1991): la expresión del título es del sur de EE. UU. y significa perder la paciencia.",
+    "grammar": "Verbos prudentes: think, seem, guess. «I think I saw it» = creo que lo vi (sin estar seguro).",
+    "task": "Anota los verbos de pensamiento: think, thought, saw.",
+    "words": [
+     {
+      "en": "losing",
+      "es": "perdiendo"
+     },
+     {
+      "en": "corner",
+      "es": "rincón"
+     },
+     {
+      "en": "spotlight",
+      "es": "foco"
+     },
+     {
+      "en": "said",
+      "es": "dicho"
+     },
+     {
+      "en": "think",
+      "es": "pensar"
+     },
+     {
+      "en": "thought",
+      "es": "pensé"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "youtube": "fJ9rUzIMcZQ",
+    "about": "Queen (1975): una mini ópera rock en varias partes, de la balada al hard rock.",
+    "grammar": "Preguntas de cautela: «Is this real?», «Could this be…?». Útiles para dudar de un resultado.",
+    "task": "Cuenta cuántas partes distintas tiene la canción (balada, ópera, rock…).",
+    "words": [
+     {
+      "en": "real life",
+      "es": "vida real"
+     },
+     {
+      "en": "fantasy",
+      "es": "fantasía"
+     },
+     {
+      "en": "mama",
+      "es": "mamá"
+     },
+     {
+      "en": "killed",
+      "es": "mató"
+     },
+     {
+      "en": "escape",
+      "es": "escapar"
+     },
+     {
+      "en": "matter",
+      "es": "importar"
+     }
+    ]
+   }
+  ],
+  "D25": [
+   {
+    "kind": "clasico",
+    "title": "Ain't No Mountain High Enough",
+    "artist": "Marvin Gaye & Tammi Terrell",
+    "youtube": "eu2gAqn4I2A",
+    "about": "Marvin Gaye y Tammi Terrell (1967): ninguna montaña, valle o río impedirá llegar a ti.",
+    "grammar": "Adjetivo + enough: high enough = lo bastante alto. «Ain't» = isn't (inglés oral).",
+    "task": "Anota los tres accidentes geográficos y su adjetivo.",
+    "words": [
+     {
+      "en": "mountain",
+      "es": "montaña"
+     },
+     {
+      "en": "valley",
+      "es": "valle"
+     },
+     {
+      "en": "river",
+      "es": "río"
+     },
+     {
+      "en": "high",
+      "es": "alto"
+     },
+     {
+      "en": "low",
+      "es": "bajo"
+     },
+     {
+      "en": "wide",
+      "es": "ancho"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Higher Love",
+    "artist": "Steve Winwood",
+    "youtube": "k9olaIio3l8",
+    "about": "Steve Winwood (1986): la búsqueda de un amor más alto.",
+    "grammar": "Comparativos: high → higher. Tendencias: «go higher» = subir.",
+    "task": "Escucha el coro: ¿qué pide traer el cantante?",
+    "words": [
+     {
+      "en": "higher",
+      "es": "más alto"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     },
+     {
+      "en": "night",
+      "es": "noche"
+     },
+     {
+      "en": "world",
+      "es": "mundo"
+     },
+     {
+      "en": "bring",
+      "es": "traer"
+     },
+     {
+      "en": "somewhere",
+      "es": "en algún lugar"
+     }
+    ]
+   }
+  ],
+  "D26": [
+   {
+    "kind": "clasico",
+    "title": "All You Need Is Love",
+    "artist": "The Beatles",
+    "youtube": "_7xMfIp-irg",
+    "about": "The Beatles (1967): todo lo que necesitas es amor; se transmitió en vivo al mundo entero.",
+    "grammar": "Incontables: love, music, information. No llevan «a» ni plural.",
+    "task": "Escucha el coro: ¿cuántas veces oyes «love»?",
+    "words": [
+     {
+      "en": "need",
+      "es": "necesitar"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     },
+     {
+      "en": "easy",
+      "es": "fácil"
+     },
+     {
+      "en": "learn",
+      "es": "aprender"
+     },
+     {
+      "en": "nothing",
+      "es": "nada"
+     },
+     {
+      "en": "nowhere",
+      "es": "ninguna parte"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Can't Buy Me Love",
+    "artist": "The Beatles",
+    "youtube": "h3WJiqc_bEs",
+    "about": "The Beatles (1964): el dinero no puede comprar el amor.",
+    "grammar": "Incontables: money, love. Se dice «much money», no «many moneys».",
+    "task": "Escucha la primera estrofa: ¿qué objeto caro se menciona?",
+    "words": [
+     {
+      "en": "buy",
+      "es": "comprar"
+     },
+     {
+      "en": "money",
+      "es": "dinero"
+     },
+     {
+      "en": "diamond ring",
+      "es": "anillo de diamantes"
+     },
+     {
+      "en": "care",
+      "es": "importar"
+     },
+     {
+      "en": "feel",
+      "es": "sentir"
+     },
+     {
+      "en": "give",
+      "es": "dar"
+     }
+    ]
+   }
+  ],
+  "D27": [
+   {
+    "kind": "clasico",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "youtube": "4fWyzwo1xg0",
+    "about": "Simon & Garfunkel (1964): un sueño en el que la gente habla sin hablar y escucha sin oír.",
+    "grammar": "Artículos: «the sound of silence» (the + sustantivo concreto; silence sin artículo, en general).",
+    "task": "Escucha la primera línea: ¿a quién saluda el cantante?",
+    "words": [
+     {
+      "en": "silence",
+      "es": "silencio"
+     },
+     {
+      "en": "darkness",
+      "es": "oscuridad"
+     },
+     {
+      "en": "vision",
+      "es": "visión"
+     },
+     {
+      "en": "people",
+      "es": "gente"
+     },
+     {
+      "en": "talking",
+      "es": "hablando"
+     },
+     {
+      "en": "hearing",
+      "es": "oyendo"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "A Hard Day's Night",
+    "artist": "The Beatles",
+    "youtube": "zx2TFk0vh1I",
+    "about": "The Beatles (1964): después de un día de trabajo duro, llegar a casa lo compensa todo.",
+    "grammar": "El genitivo sajón: «a hard day's night» = la noche de un día duro.",
+    "task": "Escucha el acorde inicial: es uno de los más famosos del rock.",
+    "words": [
+     {
+      "en": "hard",
+      "es": "duro"
+     },
+     {
+      "en": "day",
+      "es": "día"
+     },
+     {
+      "en": "night",
+      "es": "noche"
+     },
+     {
+      "en": "work",
+      "es": "trabajar"
+     },
+     {
+      "en": "sleep",
+      "es": "dormir"
+     },
+     {
+      "en": "home",
+      "es": "casa"
+     }
+    ]
+   }
+  ],
+  "D28": [
+   {
+    "kind": "clasico",
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "youtube": "RB-RcX5DS5A",
+    "about": "Coldplay (2002): un científico arrepentido quiere volver al principio.",
+    "grammar": "Artículos con sustantivos generales: science, numbers (sin «the»). The scientist (uno concreto).",
+    "task": "Anota las palabras de ciencia que escuches.",
+    "words": [
+     {
+      "en": "science",
+      "es": "ciencia"
+     },
+     {
+      "en": "numbers",
+      "es": "números"
+     },
+     {
+      "en": "questions",
+      "es": "preguntas"
+     },
+     {
+      "en": "puzzles",
+      "es": "rompecabezas"
+     },
+     {
+      "en": "start",
+      "es": "comienzo"
+     },
+     {
+      "en": "apart",
+      "es": "separados"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "The Logical Song",
+    "artist": "Supertramp",
+    "youtube": "kln_bIndDJg",
+    "about": "Supertramp (1979): de niño todo era mágico; la escuela le enseñó a ser lógico… ¿y quién es él ahora?",
+    "grammar": "Adjetivos en -al e -ible: logical, practical, sensible, responsible.",
+    "task": "Anota los adjetivos terminados en -al.",
+    "words": [
+     {
+      "en": "logical",
+      "es": "lógico"
+     },
+     {
+      "en": "sensible",
+      "es": "sensato"
+     },
+     {
+      "en": "responsible",
+      "es": "responsable"
+     },
+     {
+      "en": "practical",
+      "es": "práctico"
+     },
+     {
+      "en": "clinical",
+      "es": "clínico"
+     },
+     {
+      "en": "intellectual",
+      "es": "intelectual"
+     }
+    ]
+   }
+  ],
+  "C11": [
+   {
+    "kind": "clasico",
+    "title": "She Blinded Me with Science",
+    "artist": "Thomas Dolby",
+    "youtube": "V83JR2IoI8k",
+    "about": "Thomas Dolby (1982): una parodia sobre un científico deslumbrado por una colega.",
+    "grammar": "Pasado regular: blind → blinded. Vocabulario de laboratorio.",
+    "task": "¿Qué palabra se grita varias veces en la canción?",
+    "words": [
+     {
+      "en": "science",
+      "es": "ciencia"
+     },
+     {
+      "en": "blinded",
+      "es": "cegó"
+     },
+     {
+      "en": "technology",
+      "es": "tecnología"
+     },
+     {
+      "en": "laboratory",
+      "es": "laboratorio"
+     },
+     {
+      "en": "lesson",
+      "es": "lección"
+     },
+     {
+      "en": "Doctor",
+      "es": "doctor"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "youtube": "iYYRH4apXDo",
+    "about": "David Bowie (1969): el astronauta Major Tom se despide de la Tierra desde el espacio.",
+    "grammar": "Resultados y datos: la cuenta regresiva (ten, nine…) y el lenguaje técnico de la misión.",
+    "task": "Escucha la cuenta regresiva: ¿desde qué número empieza?",
+    "words": [
+     {
+      "en": "ground control",
+      "es": "control de tierra"
+     },
+     {
+      "en": "countdown",
+      "es": "cuenta regresiva"
+     },
+     {
+      "en": "engines",
+      "es": "motores"
+     },
+     {
+      "en": "spaceship",
+      "es": "nave"
+     },
+     {
+      "en": "floating",
+      "es": "flotando"
+     },
+     {
+      "en": "Earth",
+      "es": "Tierra"
+     }
+    ]
+   }
+  ],
+  "D29": [
+   {
+    "kind": "clasico",
+    "title": "You're the One That I Want",
+    "artist": "John Travolta & Olivia Newton-John",
+    "youtube": "e__Pp4FxsjU",
+    "about": "John Travolta y Olivia Newton-John (1978), del musical Grease.",
+    "grammar": "Oración relativa: «the one that I want» = la persona que quiero.",
+    "task": "Escucha el título: ¿qué pronombre relativo usa (that, who, which)?",
+    "words": [
+     {
+      "en": "one",
+      "es": "el/la indicado/a"
+     },
+     {
+      "en": "want",
+      "es": "querer"
+     },
+     {
+      "en": "chills",
+      "es": "escalofríos"
+     },
+     {
+      "en": "control",
+      "es": "control"
+     },
+     {
+      "en": "power",
+      "es": "poder"
+     },
+     {
+      "en": "need",
+      "es": "necesitar"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "The Man Who Sold the World",
+    "artist": "David Bowie",
+    "youtube": "u3MX-rUtS6M",
+    "about": "David Bowie (1970): un encuentro misterioso con «el hombre que vendió el mundo».",
+    "grammar": "Oración relativa con who para personas: «the man who sold the world».",
+    "task": "Escucha el título y fíjate en «who».",
+    "words": [
+     {
+      "en": "man",
+      "es": "hombre"
+     },
+     {
+      "en": "sold",
+      "es": "vendió"
+     },
+     {
+      "en": "world",
+      "es": "mundo"
+     },
+     {
+      "en": "stairs",
+      "es": "escaleras"
+     },
+     {
+      "en": "met",
+      "es": "conocí"
+     },
+     {
+      "en": "face",
+      "es": "cara"
+     }
+    ]
+   }
+  ],
+  "D30": [
+   {
+    "kind": "clasico",
+    "title": "Ironic",
+    "artist": "Alanis Morissette",
+    "youtube": "Jne9t8sHpUc",
+    "about": "Alanis Morissette (1995): una lista de pequeñas desgracias de la vida, ¿irónicas o no?",
+    "grammar": "Contraste: but, however, although. ¿Son irónicas de verdad las situaciones de la canción?",
+    "task": "Anota tres situaciones de mala suerte que se mencionan.",
+    "words": [
+     {
+      "en": "ironic",
+      "es": "irónico"
+     },
+     {
+      "en": "rain",
+      "es": "lluvia"
+     },
+     {
+      "en": "wedding day",
+      "es": "día de la boda"
+     },
+     {
+      "en": "advice",
+      "es": "consejo"
+     },
+     {
+      "en": "traffic jam",
+      "es": "atasco"
+     },
+     {
+      "en": "late",
+      "es": "tarde"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Bitter Sweet Symphony",
+    "artist": "The Verve",
+    "youtube": "1lyu1KKwC74",
+    "about": "The Verve (1997): la vida es una sinfonía agridulce.",
+    "grammar": "Contraste de opuestos en una palabra: bittersweet (agridulce).",
+    "task": "Escucha la melodía de cuerdas del comienzo.",
+    "words": [
+     {
+      "en": "bitter",
+      "es": "amargo"
+     },
+     {
+      "en": "sweet",
+      "es": "dulce"
+     },
+     {
+      "en": "symphony",
+      "es": "sinfonía"
+     },
+     {
+      "en": "money",
+      "es": "dinero"
+     },
+     {
+      "en": "change",
+      "es": "cambiar"
+     },
+     {
+      "en": "mould",
+      "es": "molde"
+     }
+    ]
+   }
+  ],
+  "D31": [
+   {
+    "kind": "clasico",
+    "title": "Because of You",
+    "artist": "Kelly Clarkson",
+    "youtube": "Ra-Om7UMSJc",
+    "about": "Kelly Clarkson (2004): por culpa de los errores de otros, ella aprendió a protegerse.",
+    "grammar": "Causa: because of + sustantivo / because + oración.",
+    "task": "Anota las consecuencias que siguen a «because of you».",
+    "words": [
+     {
+      "en": "because of",
+      "es": "por culpa de"
+     },
+     {
+      "en": "mistakes",
+      "es": "errores"
+     },
+     {
+      "en": "hurt",
+      "es": "herir"
+     },
+     {
+      "en": "afraid",
+      "es": "asustada"
+     },
+     {
+      "en": "learned",
+      "es": "aprendí"
+     },
+     {
+      "en": "play safe",
+      "es": "ir a lo seguro"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "youtube": "rYEDA3JcQqw",
+    "about": "Adele (2010): después de una traición, la cantante canta con rabia lo que pudieron haber tenido.",
+    "grammar": "Causa y efecto: «because of that…», «as a result…». Y could have + participio: lo que pudo pasar y no pasó.",
+    "task": "Escucha el coro: ¿qué podrían haber tenido?",
+    "words": [
+     {
+      "en": "fire",
+      "es": "fuego"
+     },
+     {
+      "en": "heart",
+      "es": "corazón"
+     },
+     {
+      "en": "deep",
+      "es": "profundo"
+     },
+     {
+      "en": "scars",
+      "es": "cicatrices"
+     },
+     {
+      "en": "treasure",
+      "es": "tesoro"
+     },
+     {
+      "en": "had it all",
+      "es": "lo tuvimos todo"
+     }
+    ]
+   }
+  ],
+  "D32": [
+   {
+    "kind": "clasico",
+    "title": "If You Leave Me Now",
+    "artist": "Chicago",
+    "youtube": "-9_d-sFhmRM",
+    "about": "Chicago (1976): si me dejas ahora, te llevarás lo mejor de mí.",
+    "grammar": "Condicional real: «If you leave me now, you'll take…»",
+    "task": "Escucha la primera línea: identifica el «if» y el resultado.",
+    "words": [
+     {
+      "en": "leave",
+      "es": "dejar"
+     },
+     {
+      "en": "take away",
+      "es": "llevarse"
+     },
+     {
+      "en": "part",
+      "es": "parte"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     },
+     {
+      "en": "please",
+      "es": "por favor"
+     },
+     {
+      "en": "stay",
+      "es": "quedarse"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "If You Love Somebody Set Them Free",
+    "artist": "Sting",
+    "youtube": "LSGl3d4KOMk",
+    "about": "Sting (1985): si amas a alguien, déjalo libre.",
+    "grammar": "Condicional real con imperativo: «If you love somebody, set them free».",
+    "task": "Escucha el título: ¿cuál es la condición y cuál el consejo?",
+    "words": [
+     {
+      "en": "love",
+      "es": "amar"
+     },
+     {
+      "en": "set free",
+      "es": "liberar"
+     },
+     {
+      "en": "somebody",
+      "es": "alguien"
+     },
+     {
+      "en": "keep",
+      "es": "retener"
+     },
+     {
+      "en": "prison",
+      "es": "prisión"
+     },
+     {
+      "en": "sun",
+      "es": "sol"
+     }
+    ]
+   }
+  ],
+  "D33": [
+   {
+    "kind": "clasico",
+    "title": "If I Had $1000000",
+    "artist": "Barenaked Ladies",
+    "youtube": "aynCgnbbgbM",
+    "about": "Barenaked Ladies (1992): qué compraría si tuviera un millón de dólares (cosas muy graciosas).",
+    "grammar": "Segundo condicional: «If I had…, I would buy…» (si tuviera…, compraría…).",
+    "task": "Anota tres cosas que compraría el cantante.",
+    "words": [
+     {
+      "en": "house",
+      "es": "casa"
+     },
+     {
+      "en": "car",
+      "es": "auto"
+     },
+     {
+      "en": "fur coat",
+      "es": "abrigo de piel"
+     },
+     {
+      "en": "buy",
+      "es": "comprar"
+     },
+     {
+      "en": "million",
+      "es": "millón"
+     },
+     {
+      "en": "monkey",
+      "es": "mono"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "If I Were a Boy",
+    "artist": "Beyoncé",
+    "youtube": "AWpsOqh8q0M",
+    "about": "Beyoncé (2008): si yo fuera chico, entendería mejor lo que siente una mujer.",
+    "grammar": "Segundo condicional formal: «If I were…» (no «was») = si yo fuera…",
+    "task": "Escucha el título y fíjate en «were».",
+    "words": [
+     {
+      "en": "boy",
+      "es": "chico"
+     },
+     {
+      "en": "roll out of bed",
+      "es": "levantarse"
+     },
+     {
+      "en": "wear",
+      "es": "usar ropa"
+     },
+     {
+      "en": "friends",
+      "es": "amigos"
+     },
+     {
+      "en": "listen",
+      "es": "escuchar"
+     },
+     {
+      "en": "understand",
+      "es": "entender"
+     }
+    ]
+   }
+  ],
+  "D34": [
+   {
+    "kind": "clasico",
+    "title": "Penny Lane",
+    "artist": "The Beatles",
+    "youtube": "S-rB0pHI9fU",
+    "about": "The Beatles (1967): una calle de Liverpool vista a través de sus personajes: el barbero, el banquero, el bombero.",
+    "grammar": "Grupos nominales: «fire engine» (camión de bomberos), «bus shelter» (paradero), «street name».",
+    "task": "Anota las profesiones que se mencionan.",
+    "words": [
+     {
+      "en": "barber",
+      "es": "barbero"
+     },
+     {
+      "en": "banker",
+      "es": "banquero"
+     },
+     {
+      "en": "fireman",
+      "es": "bombero"
+     },
+     {
+      "en": "nurse",
+      "es": "enfermera"
+     },
+     {
+      "en": "street",
+      "es": "calle"
+     },
+     {
+      "en": "shelter",
+      "es": "refugio"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Big Yellow Taxi",
+    "artist": "Joni Mitchell",
+    "youtube": "2595abcvh2M",
+    "about": "Joni Mitchell (1970): una crítica al desarrollo: pavimentaron el paraíso para hacer un estacionamiento.",
+    "grammar": "Grupos nominales: «parking lot», «big yellow taxi» (adjetivos y sustantivos en cadena).",
+    "task": "Anota los grupos de dos o tres palabras que escuches.",
+    "words": [
+     {
+      "en": "paradise",
+      "es": "paraíso"
+     },
+     {
+      "en": "parking lot",
+      "es": "estacionamiento"
+     },
+     {
+      "en": "trees",
+      "es": "árboles"
+     },
+     {
+      "en": "museum",
+      "es": "museo"
+     },
+     {
+      "en": "DDT",
+      "es": "DDT (pesticida)"
+     },
+     {
+      "en": "taxi",
+      "es": "taxi"
+     }
+    ]
+   }
+  ],
+  "D35": [
+   {
+    "kind": "clasico",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "youtube": "YkgkThdzX-8",
+    "about": "John Lennon (1971): imagina un mundo sin fronteras ni conflictos.",
+    "grammar": "Imperativo + -ing para escribir una discusión: «Imagine people living in…» (imagina a personas viviendo en…).",
+    "task": "Anota las cosas que el cantante pide imaginar sin.",
+    "words": [
+     {
+      "en": "imagine",
+      "es": "imaginar"
+     },
+     {
+      "en": "heaven",
+      "es": "cielo"
+     },
+     {
+      "en": "countries",
+      "es": "países"
+     },
+     {
+      "en": "people",
+      "es": "gente"
+     },
+     {
+      "en": "peace",
+      "es": "paz"
+     },
+     {
+      "en": "dreamer",
+      "es": "soñador"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Man in the Mirror",
+    "artist": "Michael Jackson",
+    "youtube": "PivWY9wn5ps",
+    "about": "Michael Jackson (1988): para cambiar el mundo, empieza por el hombre en el espejo.",
+    "grammar": "Resumir y concluir: «If we want better results, we need to change…».",
+    "task": "Escucha el coro: ¿por quién hay que empezar?",
+    "words": [
+     {
+      "en": "mirror",
+      "es": "espejo"
+     },
+     {
+      "en": "change",
+      "es": "cambiar"
+     },
+     {
+      "en": "start",
+      "es": "empezar"
+     },
+     {
+      "en": "ways",
+      "es": "costumbres"
+     },
+     {
+      "en": "message",
+      "es": "mensaje"
+     },
+     {
+      "en": "better place",
+      "es": "mejor lugar"
+     }
+    ]
+   }
+  ],
+  "D36": [
+   {
+    "kind": "clasico",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "youtube": "1k8craCGpgs",
+    "about": "Journey (1981): una chica de pueblo y un chico de ciudad toman un tren hacia cualquier parte.",
+    "grammar": "Imperativo negativo: «Don't stop…» = no dejes de…",
+    "task": "Escucha la primera estrofa y anota quién toma el tren.",
+    "words": [
+     {
+      "en": "small town",
+      "es": "pueblo"
+     },
+     {
+      "en": "city boy",
+      "es": "chico de ciudad"
+     },
+     {
+      "en": "train",
+      "es": "tren"
+     },
+     {
+      "en": "anywhere",
+      "es": "a cualquier parte"
+     },
+     {
+      "en": "believe",
+      "es": "creer"
+     },
+     {
+      "en": "feeling",
+      "es": "sentimiento"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Let's Get It Started",
+    "artist": "The Black Eyed Peas",
+    "youtube": "Q3AWa9s7cic",
+    "about": "The Black Eyed Peas (2004): una invitación a empezar la fiesta.",
+    "grammar": "Frases de señalización: «Let's get started», «Let's begin» para abrir una presentación.",
+    "task": "¿Qué frase se repite en el coro?",
+    "words": [
+     {
+      "en": "start",
+      "es": "empezar"
+     },
+     {
+      "en": "let's",
+      "es": "vamos a"
+     },
+     {
+      "en": "party",
+      "es": "fiesta"
+     },
+     {
+      "en": "get",
+      "es": "hacer que"
+     },
+     {
+      "en": "ready",
+      "es": "listo"
+     },
+     {
+      "en": "now",
+      "es": "ahora"
+     }
+    ]
+   }
+  ],
+  "D37": [
+   {
+    "kind": "clasico",
+    "title": "The Climb",
+    "artist": "Miley Cyrus",
+    "youtube": "NG2zyeVRcbs",
+    "about": "Miley Cyrus (2009): lo importante no es llegar arriba, sino el camino.",
+    "grammar": "Señalización: «What really matters is…» (lo que realmente importa es…).",
+    "task": "Escucha el coro: ¿qué es lo que realmente importa?",
+    "words": [
+     {
+      "en": "climb",
+      "es": "subida, escalada"
+     },
+     {
+      "en": "mountain",
+      "es": "montaña"
+     },
+     {
+      "en": "battle",
+      "es": "batalla"
+     },
+     {
+      "en": "uphill",
+      "es": "cuesta arriba"
+     },
+     {
+      "en": "keep moving",
+      "es": "seguir avanzando"
+     },
+     {
+      "en": "faith",
+      "es": "fe"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Up Where We Belong",
+    "artist": "Joe Cocker & Jennifer Warnes",
+    "youtube": "u10VCNKy4qQ",
+    "about": "Joe Cocker y Jennifer Warnes (1982), de la película «Oficial y caballero».",
+    "grammar": "Explicar gráficos: «up», «higher», «at the top» (arriba, más alto, en la cima).",
+    "task": "Escucha el coro: ¿qué animales vuelan?",
+    "words": [
+     {
+      "en": "belong",
+      "es": "pertenecer"
+     },
+     {
+      "en": "mountain",
+      "es": "montaña"
+     },
+     {
+      "en": "eagles",
+      "es": "águilas"
+     },
+     {
+      "en": "road",
+      "es": "camino"
+     },
+     {
+      "en": "up",
+      "es": "arriba"
+     },
+     {
+      "en": "love",
+      "es": "amor"
+     }
+    ]
+   }
+  ],
+  "D38": [
+   {
+    "kind": "clasico",
+    "title": "Tell Me Why",
+    "artist": "The Beatles",
+    "youtube": "GVub1QCUCGc",
+    "about": "The Beatles (1964): el cantante pide una explicación: dime por qué.",
+    "grammar": "Responder y pedir aclaraciones: «Tell me why…», «Could you explain why…?»",
+    "task": "Escucha el coro y anota qué quiere saber el cantante.",
+    "words": [
+     {
+      "en": "tell",
+      "es": "decir"
+     },
+     {
+      "en": "why",
+      "es": "por qué"
+     },
+     {
+      "en": "cry",
+      "es": "llorar"
+     },
+     {
+      "en": "lie",
+      "es": "mentir"
+     },
+     {
+      "en": "sorry",
+      "es": "perdón"
+     },
+     {
+      "en": "wrong",
+      "es": "equivocado"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Why Does It Always Rain on Me?",
+    "artist": "Travis",
+    "youtube": "PXatLOWjr-k",
+    "about": "Travis (1999): ¿por qué siempre llueve sobre mí? Una pregunta con humor melancólico.",
+    "grammar": "Preguntas con why + does: «Why does it always rain on me?»",
+    "task": "Escucha el coro y fíjate en el orden: Why + does + it + always + rain.",
+    "words": [
+     {
+      "en": "rain",
+      "es": "lluvia"
+     },
+     {
+      "en": "always",
+      "es": "siempre"
+     },
+     {
+      "en": "lie",
+      "es": "mentir"
+     },
+     {
+      "en": "seventeen",
+      "es": "diecisiete"
+     },
+     {
+      "en": "sunshine",
+      "es": "sol"
+     },
+     {
+      "en": "thunder",
+      "es": "trueno"
+     }
+    ]
+   }
+  ],
+  "D39": [
+   {
+    "kind": "clasico",
+    "title": "Somebody Told Me",
+    "artist": "The Killers",
+    "youtube": "Y5fBdpreJiU",
+    "about": "The Killers (2004): alguien le contó un rumor a otra persona en una discoteca.",
+    "grammar": "Citar a otros: «Somebody told me that…», «I heard that…» (reported speech).",
+    "task": "Escucha el coro y anota qué le dijeron al cantante.",
+    "words": [
+     {
+      "en": "somebody",
+      "es": "alguien"
+     },
+     {
+      "en": "told",
+      "es": "dijo"
+     },
+     {
+      "en": "heard",
+      "es": "oyó"
+     },
+     {
+      "en": "rumour",
+      "es": "rumor"
+     },
+     {
+      "en": "boyfriend",
+      "es": "novio"
+     },
+     {
+      "en": "girlfriend",
+      "es": "novia"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "youtube": "kAPj9oP4q_w",
+    "about": "Marvin Gaye (1968): se enteró por rumores de que su pareja lo iba a dejar.",
+    "grammar": "Citar fuentes: «I heard it through the grapevine» = me enteré por rumores (no es una fuente confiable).",
+    "task": "Escucha el coro: ¿cómo se enteró el cantante?",
+    "words": [
+     {
+      "en": "heard",
+      "es": "oí"
+     },
+     {
+      "en": "grapevine",
+      "es": "rumores (literal: vid)"
+     },
+     {
+      "en": "surprise",
+      "es": "sorpresa"
+     },
+     {
+      "en": "lose",
+      "es": "perder"
+     },
+     {
+      "en": "mind",
+      "es": "mente"
+     },
+     {
+      "en": "told",
+      "es": "dicho"
+     }
+    ]
+   }
+  ],
+  "D40": [
+   {
+    "kind": "clasico",
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "youtube": "04854XqcfCY",
+    "about": "Queen (1977): el himno de los campeones, que se canta en los estadios.",
+    "grammar": "Presentar un logro: «We are the champions». Conclusión de un proceso largo.",
+    "task": "Escucha el coro: ¿hasta cuándo seguirán luchando?",
+    "words": [
+     {
+      "en": "champions",
+      "es": "campeones"
+     },
+     {
+      "en": "mistakes",
+      "es": "errores"
+     },
+     {
+      "en": "sentence",
+      "es": "condena"
+     },
+     {
+      "en": "bed of roses",
+      "es": "lecho de rosas"
+     },
+     {
+      "en": "fight",
+      "es": "luchar"
+     },
+     {
+      "en": "end",
+      "es": "final"
+     }
+    ]
+   },
+   {
+    "kind": "clasico",
+    "title": "Hall of Fame",
+    "artist": "The Script feat. will.i.am",
+    "youtube": "mk48xRzuNvA",
+    "about": "The Script con will.i.am (2012): puedes ser lo que quieras y llegar al salón de la fama.",
+    "grammar": "Presentación final: modal can para lo posible: «You can be…».",
+    "task": "Anota las profesiones que se mencionan en el coro.",
+    "words": [
+     {
+      "en": "fame",
+      "es": "fama"
+     },
+     {
+      "en": "hall",
+      "es": "salón"
+     },
+     {
+      "en": "teacher",
+      "es": "profesor"
+     },
+     {
+      "en": "preacher",
+      "es": "predicador"
+     },
+     {
+      "en": "believe",
+      "es": "creer"
+     },
+     {
+      "en": "world",
+      "es": "mundo"
+     }
+    ]
+   }
+  ]
+ }
+}

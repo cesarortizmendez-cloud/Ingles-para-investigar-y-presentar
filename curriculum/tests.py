@@ -297,6 +297,50 @@ class ChapterTests(TestCase):
         self.assertEqual(self.client.get(reverse("chapter", args=["C05"])).status_code, 404)
         self.assertEqual(self.client.get(reverse("chapter", args=["DX01"])).status_code, 404)
 
+    def test_every_chapter_has_two_songs_with_verified_videos(self):
+        import json
+        from pathlib import Path
+        from django.conf import settings
+        from curriculum import songs
+        root = Path(settings.BASE_DIR)
+        verified = {line.rsplit("|", 1)[1] for line in (root / "tools/canciones/verified_ids.txt")
+                    .read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")}
+        order = [c for lv in json.loads((root / "content/niveles.json").read_text(encoding="utf-8"))["levels"]
+                 for c in lv["chapters"]]
+        videos = []
+        for code in order:
+            ss = songs.for_chapter(code)
+            self.assertEqual(len(ss), 2, code)
+            for s in ss:
+                if s["kind"] == "clasico":
+                    self.assertIn(s["youtube"], verified, s["title"])
+                    videos.append(s["youtube"])
+                    self.assertTrue(s["words"] and s["grammar"] and s["task"])
+                else:
+                    self.assertTrue(all(l["en"] and l["es"] for l in s["lines"]), s["title"])
+                    for c in s["cloze"]:
+                        self.assertEqual(c["before"] + c["answer"] + c["after"], s["lines"][c["line"]]["en"])
+        self.assertEqual(len(videos), len(set(videos)))   # ningún video repetido
+        for code in order:   # la primera es siempre un clásico con video
+            kinds = [s["kind"] for s in songs.for_chapter(code)]
+            self.assertEqual(kinds[0], "clasico", code)
+
+    def test_chapter_page_shows_songs(self):
+        r = self.client.get(reverse("chapter", args=["B01"]))
+        self.assertContains(r, "Canciones del capítulo")
+        self.assertContains(r, "Hello, Goodbye")
+        self.assertContains(r, "https://www.youtube-nocookie.com/embed/BDfRcL1ytzc")
+        self.assertContains(r, "https://www.youtube.com/watch?v=BDfRcL1ytzc")
+        self.assertContains(r, "Are you sleeping, are you sleeping,")
+        self.assertContains(r, "¿hermano Juan, hermano Juan?")
+        self.assertContains(r, 'data-answer="sleeping"')
+        self.assertContains(r, "js/songs.js")
+        self.assertNotContains(r, "<iframe")   # el video se carga solo al hacer clic
+        r = self.client.get(reverse("chapter", args=["D40"]))
+        self.assertContains(r, "We Are the Champions")
+        self.assertContains(r, "Hall of Fame")
+        self.assertNotContains(r, "Tradicional · letra y traducción")
+
     def test_old_day_urls_redirect_to_chapters(self):
         self.assertRedirects(self.client.get("/plan/dia/5/"), reverse("chapter", args=["D05"]), fetch_redirect_response=False)
         self.assertRedirects(self.client.get("/plan/base20/dia/3/"), reverse("chapter", args=["B03"]), fetch_redirect_response=False)

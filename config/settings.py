@@ -146,12 +146,15 @@ REVIEW_DAILY_CAP = 20
 
 TUTOR_PROVIDER = os.environ.get("TUTOR_PROVIDER", "simulated")
 
+# Los videos de YouTube incrustados exigen saber desde qué sitio se reproducen: enviamos solo el origen
+# (https://inglesgratis.vercel.app), nunca la ruta completa. Con "same-origin" YouTube no muestra el video.
+SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
+
 if not DEBUG:
     SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
     SESSION_COOKIE_SECURE = True
     CSRF_COOKIE_SECURE = True
     SECURE_CONTENT_TYPE_NOSNIFF = True
-    SECURE_REFERRER_POLICY = "same-origin"
 
 # Errores a la consola: en Vercel aparecen en Logs (Deployments → Functions).
 LOGGING = {

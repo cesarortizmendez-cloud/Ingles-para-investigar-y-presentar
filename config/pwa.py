@@ -9,7 +9,7 @@ from django.shortcuts import render
 from django.templatetags.static import static
 from django.views.decorators.cache import cache_control
 
-APP_VERSION = "v10"
+APP_VERSION = "v12"
 
 
 @cache_control(max_age=3600, public=True)
@@ -93,7 +93,7 @@ def service_worker(request):
     precache = [
         "/sin-conexion/",
         static("css/app.css"), static("js/app.js"),
-        static("js/pwa.js"), static("js/voice.js"), static("js/pronounce.js"),
+        static("js/pwa.js"), static("js/voice.js"), static("js/pronounce.js"), static("js/songs.js"),
         static("img/flag.svg"), static("img/icon-192.png"),
     ]
     body = SW_TEMPLATE.replace("__VERSION__", APP_VERSION).replace("__PRECACHE__", json.dumps(precache))

@@ -64,6 +64,8 @@
 </details>
 {% endif %}
 
+{% if songs %}{% include "curriculum/_songs.html" %}{% endif %}
+
 <nav class="pager">
   {% if prev %}<a class="button ghost" href="{% url 'chapter' prev.code %}" title="{{ prev.title }}">← Capítulo {{ prev.n }}</a>{% else %}<span></span>{% endif %}
   <a href="{% url 'catalog' %}#nivel-{{ level.code }}">Todos los capítulos</a>
