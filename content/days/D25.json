@@ -1,13 +1,13 @@
 {
  "id": "D25",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Tendencias y porcentajes: percent vs percentage points",
  "day": 25,
  "week": 4,
  "day_type": "aprendizaje",
- "intro": "Hoy describes cambios en los datos (aumentar, disminuir, mantenerse) y aprendes la diferencia clave entre percent y percentage points.",
+ "intro": "En este capítulo describes cambios en los datos (aumentar, disminuir, mantenerse) y aprendes la diferencia clave entre percent y percentage points.",
  "objectives": [
   {
    "id": "D25-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D25-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "increase",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) We expect energy use to [[1]] by ten percent.  (2) Prices [[2]] every winter.  (3) Output will [[3]].  (4) Energy use reached a [[4]] in July.  (5) Costs rose [[5]] in winter.  (6) Output increased [[6]].",
      "gaps": {
       "1": {
@@ -593,7 +593,7 @@
         "fell",
         "percentage points"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -617,7 +617,9 @@
      "audio": {
       "text": "Energy use remained stable from January to April. Then it rose sharply in May and reached a peak in July. In September it fell to the level of April. The defect rate fell from five percent to four percent, a decrease of one percentage point.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Energy use remained stable from January to April. Then it rose sharply in May and reached a peak in July. In September it fell to the level of April. The defect rate fell from five percent to four percent, a decrease of one percentage point.",
      "translation_es": "El uso de energía se mantuvo estable de enero a abril. Luego subió bruscamente en mayo y alcanzó su punto máximo en julio. En septiembre bajó al nivel de abril. La tasa de defectos bajó de cinco por ciento a cuatro por ciento, una disminución de un punto porcentual.",
@@ -690,7 +692,9 @@
      "audio": {
       "text": "Then it rose sharply in May and reached a peak in July.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Then it rose sharply in May and reached a peak in July."
     }
@@ -702,7 +706,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Describing the monthly results",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D25-RR"
    ],
@@ -831,7 +835,7 @@
         "rate",
         "steadily"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -872,7 +876,7 @@
         "rate",
         "steadily"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -885,7 +889,7 @@
         "fell",
         "percentage points"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -904,6 +908,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

@@ -1,13 +1,13 @@
 {
  "id": "D19",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Pasiva en present perfect: has been / have been",
  "day": 19,
  "week": 3,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas de lo que se ha hecho hasta ahora en un campo de estudio: «has been studied», «have been proposed».",
+ "intro": "En este capítulo hablas de lo que se ha hecho hasta ahora en un campo de estudio: «has been studied», «have been proposed».",
  "objectives": [
   {
    "id": "D19-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D19-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "has been studied",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) This study addresses a [[1]] in the literature.  (2) The [[2]] on this topic is growing.  (3) [[3]] studies focused on large companies.  (4) This method is [[4]] used.  (5) The [[5]] of this study is to compare two schedules.  (6) We [[6]] this problem with real data.",
      "gaps": {
       "1": {
@@ -591,7 +591,7 @@
         "however",
         "aim"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -615,7 +615,9 @@
      "audio": {
       "text": "Energy use in large factories has been widely studied, and several models have been proposed. However, small sawmills have received little attention. To date, energy use in this sector has not been measured with real data. The aim of our study is to address this gap.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Energy use in large factories has been widely studied, and several models have been proposed. However, small sawmills have received little attention. To date, energy use in this sector has not been measured with real data. The aim of our study is to address this gap.",
      "translation_es": "El uso de energía en fábricas grandes ha sido ampliamente estudiado, y se han propuesto varios modelos. Sin embargo, los aserraderos pequeños han recibido poca atención. Hasta la fecha, el uso de energía en este sector no se ha medido con datos reales. El objetivo de nuestro estudio es abordar este vacío.",
@@ -679,7 +681,9 @@
      "audio": {
       "text": "However, small sawmills have received little attention.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "However, small sawmills have received little attention."
     }
@@ -691,7 +695,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Introduction (draft)",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D19-RR"
    ],
@@ -810,7 +814,7 @@
         "address",
         "to date"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -851,7 +855,7 @@
         "address",
         "to date"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -861,7 +865,7 @@
         "however",
         "aim"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -880,6 +884,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

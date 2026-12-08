@@ -10,7 +10,7 @@ from curriculum.services import current_package, find_activity
 from django.utils import timezone
 
 from accounts.models import get_profile
-from plan.services import program_overview
+from curriculum import course_map
 from learning_core import diagnostic, plan, rubrics
 
 from .models import DiagnosticResult
@@ -78,7 +78,7 @@ def diagnostic_result(request):
         "plan_focus": [{"skill": diagnostic.SKILLS[s], "block": diagnostic.SKILL_BLOCKS[s]}
                        for s in rec.get("reinforcement", []) if s in diagnostic.SKILL_BLOCKS],
         "profile": profile,
-        "overview": program_overview(request.user, profile),
+        "ov": course_map.overview(request.user),
         "base_first": diagnostic.base_first(rec.get("reinforcement", [])) if result else False,
     })
 

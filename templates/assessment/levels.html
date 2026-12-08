@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Nivel{% endblock %}
+{% block content %}
+<h1>Tu nivel</h1>
+<p class="lead">El curso avanza por niveles del Marco Común Europeo (MCER), con su equivalencia en puntaje tipo TOEIC Listening &amp; Reading.</p>
+
+{% if summary %}
+<section class="card card-accent level-now">
+  <div class="level-now-main">
+    <span class="lvl-badge big lvl-{{ summary.code|lower }}">{{ summary.label }}</span>
+    <div>
+      <h2>{{ summary.desc }}</h2>
+      <p class="level-scores"><strong>{{ summary.total }}</strong>/990 estimado · Listening <strong>{{ summary.listening }}</strong> · Reading <strong>{{ summary.reading }}</strong></p>
+      <p class="small muted">Según tu {{ summary.result.get_test_display|lower }} del {{ summary.result.created_at|date:"d-m-Y" }}. <a href="{{ summary.url }}">Ver detalle</a></p>
+    </div>
+  </div>
+  {% if summary.next %}<p>Para llegar a <strong>{{ summary.next.level }}</strong> te faltan
+    {% if summary.next.listening %}<strong>{{ summary.next.listening }}</strong> puntos en Listening{% if summary.next.reading %} y {% endif %}{% endif %}{% if summary.next.reading %}<strong>{{ summary.next.reading }}</strong> en Reading{% endif %}{% if not summary.next.listening and not summary.next.reading %}<strong>{{ summary.next.total }}</strong> puntos en el total{% endif %}.</p>{% endif %}
+  {% with rec=summary.recommendation %}
+  <p>Te recomendamos: {% if rec.plan.available %}<a class="button green" href="{{ rec.plan.url }}">{{ rec.plan.name }} →</a>
+    {% else %}<strong>{{ rec.plan.name }}</strong>, que está en preparación. Mientras tanto: <a class="button green" href="{{ rec.fallback.url }}">{{ rec.fallback.name }} →</a>{% endif %}</p>
+  {% endwith %}
+  <p class="small muted">Puedes abrir cualquier capítulo: la recomendación solo indica por dónde conviene empezar.</p>
+</section>
+{% else %}
+<section class="card card-accent">
+  <h2>¿En qué nivel estás?</h2>
+  <p>Haz la <strong>prueba de ubicación</strong> (unos 30 minutos): te dará un puntaje estimado de Listening y Reading, tu nivel MCER y el nivel del curso por donde conviene empezar.</p>
+  <p><a class="button green big" href="{% url 'level_test' 'ubicacion' %}">Hacer la prueba de ubicación →</a></p>
+</section>
+{% endif %}
+
+<h2 class="section-title">La escala del curso</h2>
+{% include "assessment/_scale.html" %}
+
+<h2 class="section-title">Pruebas de nivel</h2>
+<div class="grid-3 level-tests">
+  {% for t in tests %}
+  <article class="card">
+    <h3>{{ t.title }}</h3>
+    <p class="small">{{ t.intro }}</p>
+    <p class="small muted">{{ t.count }} preguntas · niveles {{ t.levels_txt }} · ~{{ t.minutes }} min</p>
+    {% if t.last %}<p class="small">Último resultado: <a href="{% url 'level_result' t.last.pk %}"><strong>{{ t.last.level }}</strong> · {{ t.last.total }}/990</a> ({{ t.last.created_at|date:"d-m-Y" }})</p>{% endif %}
+    <p><a class="button {% if t.slug == 'ubicacion' and not summary %}green{% else %}ghost{% endif %}" href="{% url 'level_test' t.slug %}">{% if t.last %}Repetir{% else %}Comenzar{% endif %}</a></p>
+  </article>
+  {% endfor %}
+</div>
+
+{% if history %}
+<h2 class="section-title">Tu historial</h2>
+<div class="table-wrap"><table class="table">
+  <thead><tr><th>Fecha</th><th>Prueba</th><th>Nivel</th><th>Listening</th><th>Reading</th><th>Total</th></tr></thead>
+  <tbody>{% for h in history %}<tr><td>{{ h.created_at|date:"d-m-Y" }}</td><td><a href="{% url 'level_result' h.pk %}">{{ h.get_test_display }}</a></td>
+    <td><span class="lvl-badge lvl-{{ h.level|lower }}">{{ h.level }}</span></td><td class="cell-num">{{ h.listening }}</td><td class="cell-num">{{ h.reading }}</td><td class="cell-num"><strong>{{ h.total }}</strong></td></tr>{% endfor %}</tbody>
+</table></div>
+{% endif %}
+
+<section class="card">
+  <h2>Diagnóstico por habilidades</h2>
+  <p class="small">Además del nivel, el diagnóstico breve estima por separado lectura, escucha, escritura, habla y léxico para decirte qué bloques diarios reforzar.</p>
+  <p><a class="button ghost" href="{% url 'diagnostic' %}">{% if diagnostic %}Ver o repetir el diagnóstico{% else %}Hacer el diagnóstico por habilidades{% endif %}</a></p>
+</section>
+
+<p class="small muted">{{ note }}</p>
+{% endblock %}

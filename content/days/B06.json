@@ -1,13 +1,13 @@
 {
  "id": "B06",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "La hora, los días y mi rutina",
  "day": 6,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy describes tu rutina diaria con la hora y aprendes el presente simple con I, you, we, they, y las preposiciones at, on, in.",
+ "intro": "En este capítulo describes tu rutina diaria con la hora y aprendes el presente simple con I, you, we, they, y las preposiciones at, on, in.",
  "objectives": [
   {
    "id": "B06-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B06-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "get up",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) I [[1]] by bus.  (2) I [[2]] work at five thirty.  (3) We [[3]] at one o'clock.  (4) I [[4]] at eleven.  (5) I study English [[5]].  (6) I don't work on the [[6]].",
      "gaps": {
       "1": {
@@ -600,7 +600,7 @@
         "on",
         "in the"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -624,7 +624,9 @@
      "audio": {
       "text": "In Boston, I get up at half past six. I have breakfast at seven with Linda's family. My classes start at nine o'clock and finish at three. I have lunch at the university at twelve. In the evening, I study English for one hour, and I go to bed at eleven.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "transcript": "In Boston, I get up at half past six. I have breakfast at seven with Linda's family. My classes start at nine o'clock and finish at three. I have lunch at the university at twelve. In the evening, I study English for one hour, and I go to bed at eleven.",
      "translation_es": "En Boston me levanto a las seis y media. Tomo desayuno a las siete con la familia de Linda. Mis clases empiezan a las nueve y terminan a las tres. Almuerzo en la universidad a las doce. En la tarde-noche estudio inglés una hora y me acuesto a las once.",
@@ -700,7 +702,9 @@
      "audio": {
       "text": "My classes start at nine o'clock and finish at three.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "My classes start at nine o'clock and finish at three."
     }
@@ -712,7 +716,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: A week in Boston",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B06-RR"
    ],
@@ -843,7 +847,7 @@
         "every day",
         "weekend"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -884,7 +888,7 @@
         "every day",
         "weekend"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -893,7 +897,7 @@
         "on",
         "in the"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -912,6 +916,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

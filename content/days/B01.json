@@ -1,13 +1,13 @@
 {
  "id": "B01",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Hola: saludar y presentarte",
  "day": 1,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy conoces a Tomás Muñoz, un ingeniero chileno que llega a Boston, y aprendes a saludar, presentarte y despedirte con el verbo «to be».",
+ "intro": "En este capítulo conoces a Tomás Muñoz, un ingeniero chileno que llega a Boston, y aprendes a saludar, presentarte y despedirte con el verbo «to be».",
  "objectives": [
   {
    "id": "B01-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B01-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "hello",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]], I am Tomás.  (2) [[2]] and have a nice day.  (3) [[3]] Linda Carter.  (4) Hi, Linda. [[4]] today?  (5) [[5]] for your help.  (6) [[6]], are you Mr. Muñoz?",
      "gaps": {
       "1": {
@@ -600,7 +600,7 @@
         "i am",
         "i'm"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -624,9 +624,46 @@
      "audio": {
       "text": "Excuse me, are you Tomás Muñoz? Yes, I am. Hello! My name is Linda Carter. Nice to meet you, Linda. Nice to meet you too. How are you? I am fine, thank you. Welcome to Boston!",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Excuse me, are you Tomás Muñoz?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes, I am."
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Hello! My name is Linda Carter."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Nice to meet you, Linda."
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Nice to meet you too. How are you?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "I am fine, thank you."
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Welcome to Boston!"
+       }
+      ]
      },
-     "transcript": "Excuse me, are you Tomás Muñoz? Yes, I am. Hello! My name is Linda Carter. Nice to meet you, Linda. Nice to meet you too. How are you? I am fine, thank you. Welcome to Boston!",
+     "transcript": "Linda: Excuse me, are you Tomás Muñoz?\nTomás: Yes, I am.\nLinda: Hello! My name is Linda Carter.\nTomás: Nice to meet you, Linda.\nLinda: Nice to meet you too. How are you?\nTomás: I am fine, thank you.\nLinda: Welcome to Boston!",
      "translation_es": "Disculpe, ¿es usted Tomás Muñoz? Sí, soy yo. ¡Hola! Me llamo Linda Carter. Encantado de conocerte, Linda. Igualmente. ¿Cómo estás? Estoy bien, gracias. ¡Bienvenido a Boston!",
      "questions": [
       {
@@ -702,7 +739,9 @@
      "audio": {
       "text": "My name is Linda Carter.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Linda",
+      "gender": "f"
      },
      "answer": "My name is Linda Carter."
     }
@@ -714,7 +753,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Tomás and Linda",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B01-RR"
    ],
@@ -847,7 +886,7 @@
         "sorry",
         "excuse me"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -888,7 +927,7 @@
         "sorry",
         "excuse me"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -897,7 +936,7 @@
         "i am",
         "i'm"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -916,6 +955,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

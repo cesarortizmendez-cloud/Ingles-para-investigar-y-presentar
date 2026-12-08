@@ -1,13 +1,13 @@
 {
  "id": "D26",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Contables e incontables: data, research, information",
  "day": 26,
  "week": 4,
  "day_type": "aprendizaje",
- "intro": "Hoy evitas errores muy frecuentes: «researches», «informations», «many data». Aprendes qué palabras no tienen plural y cómo cuantificarlas.",
+ "intro": "En este capítulo evitas errores muy frecuentes: «researches», «informations», «many data». Aprendes qué palabras no tienen plural y cómo cuantificarlas.",
  "objectives": [
   {
    "id": "D26-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D26-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "research",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) The managers gave us useful [[1]].  (2) The [[2]] is expensive.  (3) [[3]] companies use this tool.  (4) This is [[4]] useful advice.  (5) [[5]] from Brazil found similar results.  (6) [[6]] studies have used surveys.",
      "gaps": {
       "1": {
@@ -597,7 +597,7 @@
         "many",
         "little"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -621,7 +621,9 @@
      "audio": {
       "text": "Can I give you some advice? In English, research has no plural. Don't say researches. Say studies or research. The same with information and equipment. And remember: many studies, but much information.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "transcript": "Can I give you some advice? In English, research has no plural. Don't say researches. Say studies or research. The same with information and equipment. And remember: many studies, but much information.",
      "translation_es": "¿Puedo darte un consejo? En inglés, «research» no tiene plural. No digas «researches». Di «studies» o «research». Lo mismo con «information» y «equipment». Y recuerda: «many studies», pero «much information».",
@@ -689,7 +691,9 @@
      "audio": {
       "text": "In English, research has no plural.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "answer": "In English, research has no plural."
     }
@@ -701,7 +705,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Related work",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D26-RR"
    ],
@@ -820,7 +824,7 @@
         "a large amount of",
         "a number of"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -861,7 +865,7 @@
         "a large amount of",
         "a number of"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -873,7 +877,7 @@
         "many",
         "little"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -892,6 +896,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

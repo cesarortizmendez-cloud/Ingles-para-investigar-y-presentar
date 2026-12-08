@@ -1,13 +1,13 @@
 {
  "id": "D04",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Lo que estoy haciendo ahora",
  "day": 4,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy distingues lo habitual (I teach) de lo que está en curso ahora o este año (I am working on…).",
+ "intro": "En este capítulo distingues lo habitual (I teach) de lo que está en curso ahora o este año (I am working on…).",
  "objectives": [
   {
    "id": "D04-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D04-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "currently",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) I am [[1]] working on a new project.  (2) [[2]] we are collecting data.  (3) We [[3]] the model with real data.  (4) The [[4]] helps small companies.  (5) The goal is to [[5]] planning.  (6) This [[6]] I am teaching two courses.",
      "gaps": {
       "1": {
@@ -599,7 +599,7 @@
         "ing",
         "currently"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -623,9 +623,21 @@
      "audio": {
       "text": "What are you working on at the moment? We are currently testing a simple model. It predicts energy use in sawmills. My student Diego is writing up the first results. Actually, the data are not complete yet.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Mark",
+        "gender": "m",
+        "text": "What are you working on at the moment?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "We are currently testing a simple model. It predicts energy use in sawmills. My student Diego is writing up the first results. Actually, the data are not complete yet."
+       }
+      ]
      },
-     "transcript": "What are you working on at the moment? We are currently testing a simple model. It predicts energy use in sawmills. My student Diego is writing up the first results. Actually, the data are not complete yet.",
+     "transcript": "Mark: What are you working on at the moment?\nAna: We are currently testing a simple model. It predicts energy use in sawmills. My student Diego is writing up the first results. Actually, the data are not complete yet.",
      "translation_es": "¿En qué estás trabajando en este momento? Actualmente estamos probando un modelo simple. Predice el uso de energía en aserraderos. Mi estudiante Diego está redactando los primeros resultados. En realidad, los datos aún no están completos.",
      "questions": [
       {
@@ -696,7 +708,9 @@
      "audio": {
       "text": "We are currently testing a simple model.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "We are currently testing a simple model."
     }
@@ -708,7 +722,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: This semester",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D04-RR"
    ],
@@ -837,7 +851,7 @@
         "write up",
         "semester"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -878,7 +892,7 @@
         "write up",
         "semester"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -889,7 +903,7 @@
         "ing",
         "currently"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -908,6 +922,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

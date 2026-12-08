@@ -5,53 +5,39 @@ from django.contrib.auth.decorators import login_required
 from django.shortcuts import redirect, render
 
 from assessment.models import DiagnosticResult
-from curriculum.models import ChapterProgress
-from curriculum.services import course_chapter_index, current_packages
-from learning_core import progression
-from plan.services import CHAPTER_WEEK, focus_program, is_day_code, program_overview
+from curriculum import course_map
 from review.services import due_count, next_due
 
 from .forms import ProfileForm, RememberLoginForm, SignupForm, apply_remember
-from .models import get_profile
+from .models import Profile, get_profile
 
 
 def home(request):
     if not request.user.is_authenticated:
-        return render(request, "home_public.html")
-    packages = current_packages()
-    index = course_chapter_index()
-    # Solo capítulos complementarios: los días del plan tienen su propio avance (anillo y calendario).
-    progress = [p for p in ChapterProgress.objects.filter(user=request.user).order_by("chapter_code")
-                if not is_day_code(p.chapter_code) and p.chapter_code in index]
-    available = [index[c] | {"pkg": p, "week": CHAPTER_WEEK.get(c)} for c, p in sorted(packages.items())
-                 if p.kind == "chapter" and c in index]
-    from plan.views import coach_context
+        return render(request, "home_public.html", {"cmap": course_map.load_map()})
+    from assessment.levels_service import summary as level_summary
     profile = get_profile(request.user)
-    overview = program_overview(request.user, profile, packages)
-    focus = focus_program(overview)
-    # El anillo muestra el programa en curso: el de 40 días si está iniciado; si no, la base.
-    coach = coach_context(request.user, profile, slug=focus["slug"] if focus else "plan40")
     return render(request, "home.html", {
-        **coach, "overview": overview,
+        "ov": course_map.overview(request.user), "level": level_summary(request.user),
         "diagnostic": DiagnosticResult.objects.filter(user=request.user).first(),
         "due": due_count(request.user), "next_due": next_due(request.user),
-        "progress": [{"p": p, "label": progression.LABELS.get(p.last_state, p.last_state),
-                      "title": index.get(p.chapter_code, {}).get("title", "")} for p in progress],
-        "available": available,
-        "profile": profile,
+        "profile": profile, "certificate": request.user.certificates.filter(revoked=False).first(),
     })
 
 
 def signup(request):
     if request.user.is_authenticated:
         return redirect("home")
-    form = SignupForm(request.POST or None)
+    form = SignupForm(request.POST or None, initial={"course_code": request.GET.get("curso", "")})
     if request.method == "POST" and form.is_valid():
         user = form.save()
         login(request, user)
         apply_remember(request, form.cleaned_data.get("remember", False))
-        messages.success(request, "Cuenta creada. Completa tu perfil para personalizar la ruta.")
-        return redirect("profile")
+        course = Profile.objects.get(user=user).course
+        messages.success(request, f"¡Bienvenido/a, {user.first_name}! Tu cuenta está lista"
+                         + (f" e inscrita en el curso «{course.name}»." if course else ".")
+                         + " Puedes empezar por el capítulo 1 o hacer la prueba de ubicación.")
+        return redirect("home")
     return render(request, "accounts/signup.html", {"form": form})
 
 
@@ -61,7 +47,7 @@ def profile_edit(request):
     form = ProfileForm(request.POST or None, instance=profile)
     if request.method == "POST" and form.is_valid():
         form.save()
-        messages.success(request, "Perfil guardado. El plan ya usa tus cambios.")
+        messages.success(request, "Perfil guardado.")
         return redirect("home")
     return render(request, "accounts/profile.html", {"form": form, "profile": profile})
 

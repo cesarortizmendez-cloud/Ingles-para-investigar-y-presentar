@@ -25,9 +25,9 @@
 {% empty %}
   <section class="card">
     <p><strong>No hay repasos para hoy.</strong>{% if next_due %} El próximo es el {{ next_due.date|date:"l d \d\e F" }} ({{ next_due.n }} ítem{{ next_due.n|pluralize }}).{% endif %}</p>
-    {% if focus %}<p><a class="button green" href="{{ focus.today_url }}">Seguir con el día {{ focus.today_n }} · {{ focus.short }} →</a></p>
-    {% else %}<p><a class="button green" href="{% url 'catalog' %}">Elegir un plan para comenzar →</a></p>{% endif %}
+    {% if next_chapter %}<p><a class="button green" href="{{ next_chapter.url }}">Seguir con el capítulo {{ next_chapter.n }} · {{ next_chapter.title }} →</a></p>
+    {% else %}<p><a class="button green" href="{% url 'catalog' %}">Ver los capítulos →</a></p>{% endif %}
   </section>
 {% endfor %}
-{% if cards and focus %}<p class="center"><a class="button ghost" href="{{ focus.today_url }}">Terminé el repaso: ir al día {{ focus.today_n }} · {{ focus.short }} →</a></p>{% endif %}
+{% if cards and next_chapter %}<p class="center"><a class="button ghost" href="{{ next_chapter.url }}">Terminé el repaso: ir al capítulo {{ next_chapter.n }} →</a></p>{% endif %}
 {% endblock %}

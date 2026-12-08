@@ -1,13 +1,13 @@
 {
  "id": "D16",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Pasiva en pasado: así se hizo el estudio",
  "day": 16,
  "week": 3,
  "day_type": "aprendizaje",
- "intro": "Hoy usas la pasiva en pasado (was/were + participio), la forma más frecuente en las secciones de método.",
+ "intro": "En este capítulo usas la pasiva en pasado (was/were + participio), la forma más frecuente en las secciones de método.",
  "objectives": [
   {
    "id": "D16-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D16-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "was selected",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Each sawmill [[1]] for its size.  (2) The data [[2]] from the companies.  (3) The analysis [[3]] in Python.  (4) The [[4]] were clear.  (5) [[5]] was obtained from all participants.  (6) [[6]] were less than two percent.",
      "gaps": {
       "1": {
@@ -591,7 +591,7 @@
         "was",
         "were"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -615,7 +615,9 @@
      "audio": {
       "text": "The study was conducted in three sawmills between May and October. The sawmills were selected because of their size. The data were obtained from sensors and production records. Two days were excluded because of a power cut. The study was approved by the university ethics committee.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "The study was conducted in three sawmills between May and October. The sawmills were selected because of their size. The data were obtained from sensors and production records. Two days were excluded because of a power cut. The study was approved by the university ethics committee.",
      "translation_es": "El estudio se realizó en tres aserraderos entre mayo y octubre. Los aserraderos fueron seleccionados por su tamaño. Los datos se obtuvieron de sensores y registros de producción. Se excluyeron dos días por un corte de luz. El estudio fue aprobado por el comité de ética de la universidad.",
@@ -687,7 +689,9 @@
      "audio": {
       "text": "The sawmills were selected because of their size.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "The sawmills were selected because of their size."
     }
@@ -699,7 +703,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Method section (draft)",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D16-RR"
    ],
@@ -822,7 +826,7 @@
         "ethics committee",
         "missing data"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -842,7 +846,7 @@
      "type": "open_text",
      "role": "practice",
      "skill": "writing",
-     "prompt": "Escribe un borrador de sección de método (50–100 palabras) en pasiva pasada sobre un trabajo tuyo, como el texto de hoy.",
+     "prompt": "Escribe un borrador de sección de método (50–100 palabras) en pasiva pasada sobre un trabajo tuyo, como el texto de este capítulo.",
      "min_words": 45,
      "max_words": 110,
      "checks": [
@@ -863,7 +867,7 @@
         "ethics committee",
         "missing data"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -871,7 +875,7 @@
         "was",
         "were"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -890,6 +894,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

@@ -1,0 +1,1710 @@
+{
+ "version": "1.1.0",
+ "tests": {
+  "ubicacion": {
+   "title": "Prueba de ubicación",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "per_level": 3,
+   "minutes": 30,
+   "intro": "Mide tu nivel actual de Listening y Reading para recomendarte por dónde empezar. Las preguntas van de lo más fácil a lo más difícil: es normal no saber las últimas."
+  },
+  "salida-base20": {
+   "title": "Prueba de nivel A2 (cierre de A1 y A2)",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "per_level": 4,
+   "minutes": 30,
+   "section": "A2",
+   "target": "A2",
+   "intro": "Comprueba si alcanzaste el nivel A2, la meta de los capítulos de A1 y A2."
+  },
+  "salida-plan40": {
+   "title": "Prueba de nivel B1",
+   "levels": [
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "per_level": 4,
+   "minutes": 30,
+   "section": "B1",
+   "target": "B1",
+   "intro": "Comprueba si alcanzaste el nivel B1, la meta de los capítulos de B1."
+  },
+  "nivel-b2": {
+   "title": "Prueba de nivel B2",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "per_level": 4,
+   "minutes": 30,
+   "section": "B2",
+   "target": "B2",
+   "intro": "Comprueba si alcanzaste el nivel B2, la meta de los capítulos de B2."
+  }
+ },
+ "items": [
+  {
+   "id": "L-A1-1",
+   "section": "listening",
+   "level": "A1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "It's on the table.",
+    "My name is Carlos.",
+    "I'm fine, thanks."
+   ],
+   "answer": 1,
+   "explain": "Pregunta por el nombre → «My name is…».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "What's your name?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. It's on the table."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. My name is Carlos."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. I'm fine, thanks."
+    }
+   ],
+   "transcript": "Mujer: What's your name?\nHombre: A. It's on the table.\nHombre: B. My name is Carlos.\nHombre: C. I'm fine, thanks."
+  },
+  {
+   "id": "L-A1-2",
+   "section": "listening",
+   "level": "A1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "I'm from Peru.",
+    "Yes, I am.",
+    "I'm twenty."
+   ],
+   "answer": 0,
+   "explain": "«Where are you from?» pregunta el origen.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Where are you from?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "A. I'm from Peru."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "B. Yes, I am."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "C. I'm twenty."
+    }
+   ],
+   "transcript": "Hombre: Where are you from?\nMujer: A. I'm from Peru.\nMujer: B. Yes, I am.\nMujer: C. I'm twenty."
+  },
+  {
+   "id": "L-A1-3",
+   "section": "listening",
+   "level": "A1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "It's Monday.",
+    "At the office.",
+    "Very well, thank you."
+   ],
+   "answer": 2,
+   "explain": "«How are you?» se responde con cómo estás.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "How are you today?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. It's Monday."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. At the office."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. Very well, thank you."
+    }
+   ],
+   "transcript": "Mujer: How are you today?\nHombre: A. It's Monday.\nHombre: B. At the office.\nHombre: C. Very well, thank you."
+  },
+  {
+   "id": "L-A1-4",
+   "section": "listening",
+   "level": "A1",
+   "kind": "conversación",
+   "options": [
+    "Two o'clock",
+    "Ten o'clock",
+    "Twelve o'clock",
+    "Seven o'clock"
+   ],
+   "answer": 1,
+   "explain": "La mujer dice «It's ten o'clock».",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Excuse me, what time is it?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "It's ten o'clock."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Thank you."
+    }
+   ],
+   "transcript": "Hombre: Excuse me, what time is it?\nMujer: It's ten o'clock.\nHombre: Thank you.",
+   "question": "What time is it?"
+  },
+  {
+   "id": "L-A1-5",
+   "section": "listening",
+   "level": "A1",
+   "kind": "conversación",
+   "options": [
+    "Black",
+    "White",
+    "Red",
+    "Blue"
+   ],
+   "answer": 0,
+   "explain": "«My bag is black».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Is this your bag?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "No, it isn't. My bag is black."
+    }
+   ],
+   "transcript": "Mujer: Is this your bag?\nHombre: No, it isn't. My bag is black.",
+   "question": "What color is the man's bag?"
+  },
+  {
+   "id": "L-A1-6",
+   "section": "listening",
+   "level": "A1",
+   "kind": "charla",
+   "options": [
+    "She is a student.",
+    "She is a driver.",
+    "She is a doctor.",
+    "She is a teacher."
+   ],
+   "answer": 3,
+   "explain": "«I am a teacher».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Hello. My name is Laura. I am a teacher. I work at a school in Boston. I have two children."
+    }
+   ],
+   "transcript": "Mujer: Hello. My name is Laura. I am a teacher. I work at a school in Boston. I have two children.",
+   "question": "What is Laura's job?"
+  },
+  {
+   "id": "L-A1-7",
+   "section": "listening",
+   "level": "A1",
+   "kind": "charla",
+   "options": [
+    "Next to the hotel",
+    "In room nine",
+    "On the first floor",
+    "On the second floor"
+   ],
+   "answer": 2,
+   "explain": "«The restaurant is on the first floor».",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Welcome to the hotel. Breakfast is from seven to nine. The restaurant is on the first floor."
+    }
+   ],
+   "transcript": "Hombre: Welcome to the hotel. Breakfast is from seven to nine. The restaurant is on the first floor.",
+   "question": "Where is the restaurant?"
+  },
+  {
+   "id": "L-A2-1",
+   "section": "listening",
+   "level": "A2",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "In room four.",
+    "At two thirty.",
+    "With the manager."
+   ],
+   "answer": 1,
+   "explain": "«When» pregunta por el momento → una hora.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "When does the meeting start?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "A. In room four."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "B. At two thirty."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "C. With the manager."
+    }
+   ],
+   "transcript": "Hombre: When does the meeting start?\nMujer: A. In room four.\nMujer: B. At two thirty.\nMujer: C. With the manager."
+  },
+  {
+   "id": "L-A2-2",
+   "section": "listening",
+   "level": "A2",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "Yes, please. With milk.",
+    "It's very expensive.",
+    "I like the office."
+   ],
+   "answer": 0,
+   "explain": "Un ofrecimiento se acepta con «Yes, please».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Would you like some coffee?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. Yes, please. With milk."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. It's very expensive."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. I like the office."
+    }
+   ],
+   "transcript": "Mujer: Would you like some coffee?\nHombre: A. Yes, please. With milk.\nHombre: B. It's very expensive.\nHombre: C. I like the office."
+  },
+  {
+   "id": "L-A2-3",
+   "section": "listening",
+   "level": "A2",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "No, it's a new client.",
+    "The email is long.",
+    "Yes, I sent it this morning."
+   ],
+   "answer": 2,
+   "explain": "Pregunta en pasado con did → respuesta sobre si lo envió.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Did you send the email to the client?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "A. No, it's a new client."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "B. The email is long."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "C. Yes, I sent it this morning."
+    }
+   ],
+   "transcript": "Hombre: Did you send the email to the client?\nMujer: A. No, it's a new client.\nMujer: B. The email is long.\nMujer: C. Yes, I sent it this morning."
+  },
+  {
+   "id": "L-A2-4",
+   "section": "listening",
+   "level": "A2",
+   "kind": "conversación",
+   "options": [
+    "Some envelopes",
+    "Ten stamps",
+    "A map",
+    "A package"
+   ],
+   "answer": 1,
+   "explain": "Pide estampillas (stamps): diez.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "I'm going to the post office. Do you need anything?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Yes, can you buy some stamps for me?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Sure. How many?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Ten, please."
+    }
+   ],
+   "transcript": "Mujer: I'm going to the post office. Do you need anything?\nHombre: Yes, can you buy some stamps for me?\nMujer: Sure. How many?\nHombre: Ten, please.",
+   "question": "What does the man want?"
+  },
+  {
+   "id": "L-A2-5",
+   "section": "listening",
+   "level": "A2",
+   "kind": "conversación",
+   "options": [
+    "Next to the kitchen on the third floor",
+    "In the manager's office",
+    "In the kitchen",
+    "On the first floor"
+   ],
+   "answer": 0,
+   "explain": "«On the third floor… next to the kitchen».",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "The printer on this floor isn't working."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Use the one on the third floor. It's next to the kitchen."
+    }
+   ],
+   "transcript": "Hombre: The printer on this floor isn't working.\nMujer: Use the one on the third floor. It's next to the kitchen.",
+   "question": "Where is the other printer?"
+  },
+  {
+   "id": "L-A2-6",
+   "section": "listening",
+   "level": "A2",
+   "kind": "charla",
+   "options": [
+    "At ten fifteen",
+    "At four o'clock",
+    "At nine o'clock",
+    "At nine fifteen"
+   ],
+   "answer": 3,
+   "explain": "«It will leave… at nine fifteen».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Attention, passengers. The train to Chicago is ten minutes late. It will leave from platform four at nine fifteen. We are sorry for the delay."
+    }
+   ],
+   "transcript": "Mujer: Attention, passengers. The train to Chicago is ten minutes late. It will leave from platform four at nine fifteen. We are sorry for the delay.",
+   "question": "When will the train leave?"
+  },
+  {
+   "id": "L-A2-7",
+   "section": "listening",
+   "level": "A2",
+   "kind": "charla",
+   "options": [
+    "To change the store hours",
+    "To cancel an order",
+    "To say a book has arrived",
+    "To ask for payment"
+   ],
+   "answer": 2,
+   "explain": "«The book you ordered is here» = llegó el libro.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Hi, this is Paul from the bookstore. The book you ordered is here. You can pick it up any day this week before six p.m."
+    }
+   ],
+   "transcript": "Hombre: Hi, this is Paul from the bookstore. The book you ordered is here. You can pick it up any day this week before six p.m.",
+   "question": "Why is Paul calling?"
+  },
+  {
+   "id": "L-B1-1",
+   "section": "listening",
+   "level": "B1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "It was a long flight.",
+    "Because of the bad weather.",
+    "At gate twelve."
+   ],
+   "answer": 1,
+   "explain": "«Why» pide una razón → «Because…».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Why was the flight delayed?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. It was a long flight."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. Because of the bad weather."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. At gate twelve."
+    }
+   ],
+   "transcript": "Mujer: Why was the flight delayed?\nHombre: A. It was a long flight.\nHombre: B. Because of the bad weather.\nHombre: C. At gate twelve."
+  },
+  {
+   "id": "L-B1-2",
+   "section": "listening",
+   "level": "B1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "Almost. I'll send it this afternoon.",
+    "Yes, the report was in March.",
+    "I sold three cars."
+   ],
+   "answer": 0,
+   "explain": "«Have you finished… yet?» pregunta si ya terminó: «Casi, lo envío esta tarde».",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Have you finished the sales report yet?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "A. Almost. I'll send it this afternoon."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "B. Yes, the report was in March."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "C. I sold three cars."
+    }
+   ],
+   "transcript": "Hombre: Have you finished the sales report yet?\nMujer: A. Almost. I'll send it this afternoon.\nMujer: B. Yes, the report was in March.\nMujer: C. I sold three cars."
+  },
+  {
+   "id": "L-B1-3",
+   "section": "listening",
+   "level": "B1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "The conference is about marketing.",
+    "I took a taxi yesterday.",
+    "Let's walk. It's only five minutes."
+   ],
+   "answer": 2,
+   "explain": "Pregunta con dos alternativas: la respuesta elige una.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Should we take a taxi or walk to the conference center?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. The conference is about marketing."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. I took a taxi yesterday."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. Let's walk. It's only five minutes."
+    }
+   ],
+   "transcript": "Mujer: Should we take a taxi or walk to the conference center?\nHombre: A. The conference is about marketing.\nHombre: B. I took a taxi yesterday.\nHombre: C. Let's walk. It's only five minutes."
+  },
+  {
+   "id": "L-B1-4",
+   "section": "listening",
+   "level": "B1",
+   "kind": "conversación",
+   "options": [
+    "Cancel the meeting",
+    "Watch a recording of the session",
+    "Lead the training session",
+    "Call the supplier"
+   ],
+   "answer": 1,
+   "explain": "«I'll do that» se refiere a ver la grabación.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Hi, Susan. Are you coming to the training session on Thursday?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "I'd like to, but I have a meeting with a supplier at the same time."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "They're recording it, so you can watch it later."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Great, I'll do that."
+    }
+   ],
+   "transcript": "Hombre: Hi, Susan. Are you coming to the training session on Thursday?\nMujer: I'd like to, but I have a meeting with a supplier at the same time.\nHombre: They're recording it, so you can watch it later.\nMujer: Great, I'll do that.",
+   "question": "What will the woman probably do?"
+  },
+  {
+   "id": "L-B1-5",
+   "section": "listening",
+   "level": "B1",
+   "kind": "conversación",
+   "options": [
+    "More people registered than expected",
+    "The projector is broken",
+    "The workshop is canceled",
+    "The room is too noisy"
+   ],
+   "answer": 0,
+   "explain": "«Twenty people have signed up»: se inscribieron más personas.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Our team needs a bigger room for the workshop. Twenty people have signed up."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Room B holds thirty, but it's booked in the morning."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Then let's move the workshop to the afternoon."
+    }
+   ],
+   "transcript": "Mujer: Our team needs a bigger room for the workshop. Twenty people have signed up.\nHombre: Room B holds thirty, but it's booked in the morning.\nMujer: Then let's move the workshop to the afternoon.",
+   "question": "Why does the woman want to change rooms?"
+  },
+  {
+   "id": "L-B1-6",
+   "section": "listening",
+   "level": "B1",
+   "kind": "charla",
+   "options": [
+    "Repair the parking lot",
+    "Arrive earlier",
+    "Work from home",
+    "Keep their parking receipts"
+   ],
+   "answer": 3,
+   "explain": "La empresa paga el estacionamiento si guardan las boletas (receipts).",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Good morning, everyone. Before we start, a quick reminder: the parking lot will be closed for repairs next week. Please use the public garage on Oak Street. The company will pay for your parking if you keep your receipts."
+    }
+   ],
+   "transcript": "Hombre: Good morning, everyone. Before we start, a quick reminder: the parking lot will be closed for repairs next week. Please use the public garage on Oak Street. The company will pay for your parking if you keep your receipts.",
+   "question": "What are employees asked to do?"
+  },
+  {
+   "id": "L-B1-7",
+   "section": "listening",
+   "level": "B1",
+   "kind": "charla",
+   "options": [
+    "To hear the business hours",
+    "To leave a message",
+    "To report a power outage",
+    "To change an appointment"
+   ],
+   "answer": 2,
+   "explain": "«If you are calling about a power outage, please press one».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Thank you for calling Green Energy Solutions. Our office is currently closed. Our business hours are Monday to Friday, eight a.m. to five p.m. If you are calling about a power outage, please press one to speak to a technician."
+    }
+   ],
+   "transcript": "Mujer: Thank you for calling Green Energy Solutions. Our office is currently closed. Our business hours are Monday to Friday, eight a.m. to five p.m. If you are calling about a power outage, please press one to speak to a technician.",
+   "question": "Why would a caller press one?"
+  },
+  {
+   "id": "L-B2-1",
+   "section": "listening",
+   "level": "B2",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "I saw the sea last summer.",
+    "Yes, but they wouldn't arrive in time.",
+    "The samples are very good."
+   ],
+   "answer": 1,
+   "explain": "Acepta que es más barato, pero da un problema: no llegarían a tiempo.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Wouldn't it be cheaper to ship the samples by sea?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "A. I saw the sea last summer."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "B. Yes, but they wouldn't arrive in time."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "C. The samples are very good."
+    }
+   ],
+   "transcript": "Hombre: Wouldn't it be cheaper to ship the samples by sea?\nMujer: A. I saw the sea last summer.\nMujer: B. Yes, but they wouldn't arrive in time.\nMujer: C. The samples are very good."
+  },
+  {
+   "id": "L-B2-2",
+   "section": "listening",
+   "level": "B2",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "That would be the finance director.",
+    "It's a large budget.",
+    "The changes were approved yesterday."
+   ],
+   "answer": 0,
+   "explain": "«Who» pide una persona o cargo.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Who's responsible for approving the budget changes?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. That would be the finance director."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. It's a large budget."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. The changes were approved yesterday."
+    }
+   ],
+   "transcript": "Mujer: Who's responsible for approving the budget changes?\nHombre: A. That would be the finance director.\nHombre: B. It's a large budget.\nHombre: C. The changes were approved yesterday."
+  },
+  {
+   "id": "L-B2-3",
+   "section": "listening",
+   "level": "B2",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "The line is moving slowly.",
+    "I'll move the desk later.",
+    "Yes, it's now this Friday instead of next week."
+   ],
+   "answer": 2,
+   "explain": "«Moved up» = adelantado; la respuesta confirma la nueva fecha. Las otras juegan con la palabra «move».",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "I didn't realize the deadline had been moved up."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "A. The line is moving slowly."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "B. I'll move the desk later."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "C. Yes, it's now this Friday instead of next week."
+    }
+   ],
+   "transcript": "Hombre: I didn't realize the deadline had been moved up.\nMujer: A. The line is moving slowly.\nMujer: B. I'll move the desk later.\nMujer: C. Yes, it's now this Friday instead of next week."
+  },
+  {
+   "id": "L-B2-4",
+   "section": "listening",
+   "level": "B2",
+   "kind": "conversación",
+   "options": [
+    "Delaying the launch indefinitely",
+    "Keeping the launch date if a problem is fixed in time",
+    "Hiring a new support team",
+    "Changing the design"
+   ],
+   "answer": 1,
+   "explain": "Condición: si arreglan la carga en dos semanas, se mantiene la fecha.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "The survey results show that customers like the new design, but they find the app slow."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "That matches what the support team has been hearing. Should we delay the launch?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Not necessarily. If the developers can fix the loading time in two weeks, we can keep the date."
+    }
+   ],
+   "transcript": "Mujer: The survey results show that customers like the new design, but they find the app slow.\nHombre: That matches what the support team has been hearing. Should we delay the launch?\nMujer: Not necessarily. If the developers can fix the loading time in two weeks, we can keep the date.",
+   "question": "What does the woman suggest?"
+  },
+  {
+   "id": "L-B2-5",
+   "section": "listening",
+   "level": "B2",
+   "kind": "conversación",
+   "options": [
+    "The amount of the late fee",
+    "The length of the contract",
+    "The signing date",
+    "The delivery terms"
+   ],
+   "answer": 0,
+   "explain": "Le preocupa la multa por atraso (5 % por día).",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "I've reviewed the contract, and the delivery terms are fine, but the penalty clause worries me."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "You mean the fee if we're late?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Exactly. Five percent per day is far above the industry standard."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "I'll ask them to reduce it before we sign."
+    }
+   ],
+   "transcript": "Hombre: I've reviewed the contract, and the delivery terms are fine, but the penalty clause worries me.\nMujer: You mean the fee if we're late?\nHombre: Exactly. Five percent per day is far above the industry standard.\nMujer: I'll ask them to reduce it before we sign.",
+   "question": "What concerns the man?"
+  },
+  {
+   "id": "L-B2-6",
+   "section": "listening",
+   "level": "B2",
+   "kind": "charla",
+   "options": [
+    "The program was too expensive",
+    "Energy use increased",
+    "The savings were smaller than expected",
+    "The results came mainly from one site"
+   ],
+   "answer": 3,
+   "explain": "«Most of that reduction came from a single site».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "In today's session we'll look at why our pilot program exceeded expectations. Although we expected modest savings, energy use per unit fell by twelve percent. However, most of that reduction came from a single site, so we need more data before we roll the program out nationwide."
+    }
+   ],
+   "transcript": "Mujer: In today's session we'll look at why our pilot program exceeded expectations. Although we expected modest savings, energy use per unit fell by twelve percent. However, most of that reduction came from a single site, so we need more data before we roll the program out nationwide.",
+   "question": "Why does the speaker want more data?"
+  },
+  {
+   "id": "L-B2-7",
+   "section": "listening",
+   "level": "B2",
+   "kind": "charla",
+   "options": [
+    "The person who approves reports",
+    "The deadline for reports",
+    "The amount that requires a receipt",
+    "The reimbursement method"
+   ],
+   "answer": 2,
+   "explain": "Antes se pedía boleta sobre 50 dólares; ahora sobre 25.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Before you submit your expense reports, note that the policy has changed. Receipts are now required for any amount over twenty-five dollars, not fifty as before. Reports without receipts will be returned, which may delay your reimbursement."
+    }
+   ],
+   "transcript": "Hombre: Before you submit your expense reports, note that the policy has changed. Receipts are now required for any amount over twenty-five dollars, not fifty as before. Reports without receipts will be returned, which may delay your reimbursement.",
+   "question": "What has changed?"
+  },
+  {
+   "id": "L-C1-1",
+   "section": "listening",
+   "level": "C1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "The conference room is on the right.",
+    "True, attendance was higher than last year.",
+    "I failed to turn off the lights."
+   ],
+   "answer": 1,
+   "explain": "«Hardly a failure» = no fue un fracaso; se responde estando de acuerdo con un dato de asistencia.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Given the turnout, I'd hardly call the conference a failure."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. The conference room is on the right."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. True, attendance was higher than last year."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. I failed to turn off the lights."
+    }
+   ],
+   "transcript": "Mujer: Given the turnout, I'd hardly call the conference a failure.\nHombre: A. The conference room is on the right.\nHombre: B. True, attendance was higher than last year.\nHombre: C. I failed to turn off the lights."
+  },
+  {
+   "id": "L-C1-2",
+   "section": "listening",
+   "level": "C1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "Well, nobody outside the board was told until Monday.",
+    "The contract has two different prices.",
+    "We knew the price was correct."
+   ],
+   "answer": 0,
+   "explain": "Condicional irreal en pasado: no lo sabían; la respuesta explica por qué nadie lo sabía.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Had we known about the merger, we'd have priced the contract differently."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "A. Well, nobody outside the board was told until Monday."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "B. The contract has two different prices."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "C. We knew the price was correct."
+    }
+   ],
+   "transcript": "Hombre: Had we known about the merger, we'd have priced the contract differently.\nMujer: A. Well, nobody outside the board was told until Monday.\nMujer: B. The contract has two different prices.\nMujer: C. We knew the price was correct."
+  },
+  {
+   "id": "L-C1-3",
+   "section": "listening",
+   "level": "C1",
+   "kind": "pregunta-respuesta",
+   "options": [
+    "The subject is renewable energy.",
+    "I reviewed a movie yesterday.",
+    "Only the budget section; the rest has been cleared."
+   ],
+   "answer": 2,
+   "explain": "«Subject to review» = pendiente de revisión; las otras juegan con «subject» y «review».",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Isn't the proposal still subject to legal review?"
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "A. The subject is renewable energy."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "B. I reviewed a movie yesterday."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "C. Only the budget section; the rest has been cleared."
+    }
+   ],
+   "transcript": "Mujer: Isn't the proposal still subject to legal review?\nHombre: A. The subject is renewable energy.\nHombre: B. I reviewed a movie yesterday.\nHombre: C. Only the budget section; the rest has been cleared."
+  },
+  {
+   "id": "L-C1-4",
+   "section": "listening",
+   "level": "C1",
+   "kind": "conversación",
+   "options": [
+    "Rejecting the reviewers' comments",
+    "Recognizing the bias and moderating the conclusions",
+    "Changing the methodology entirely",
+    "Collecting data from new firms immediately"
+   ],
+   "answer": 1,
+   "explain": "«Acknowledge the limitation and temper our conclusions» = reconocer el sesgo y moderar las conclusiones.",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "The reviewers liked the methodology, but they're questioning whether our sample is representative."
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "That's fair. We only included firms that volunteered, which may bias the results toward better-managed companies."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "So should we collect more data?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Ideally, but for this revision it might be enough to acknowledge the limitation and temper our conclusions."
+    }
+   ],
+   "transcript": "Hombre: The reviewers liked the methodology, but they're questioning whether our sample is representative.\nMujer: That's fair. We only included firms that volunteered, which may bias the results toward better-managed companies.\nHombre: So should we collect more data?\nMujer: Ideally, but for this revision it might be enough to acknowledge the limitation and temper our conclusions.",
+   "question": "What does the woman propose for the revision?"
+  },
+  {
+   "id": "L-C1-5",
+   "section": "listening",
+   "level": "C1",
+   "kind": "conversación",
+   "options": [
+    "Delaying the upgrade may be more expensive later",
+    "The budget cut is unfair",
+    "The equipment is already new",
+    "Staff training should be cut instead"
+   ],
+   "answer": 0,
+   "explain": "«Costs more in the long run» = a la larga sale más caro postergar.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "I've been asked to cut fifteen percent from the department's budget."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Across the board, or can you choose where?"
+    },
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "It's up to me, which is both a relief and a burden. I'd rather postpone the equipment upgrade than reduce staff training."
+    },
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "Postponing upgrades usually costs more in the long run, though."
+    }
+   ],
+   "transcript": "Mujer: I've been asked to cut fifteen percent from the department's budget.\nHombre: Across the board, or can you choose where?\nMujer: It's up to me, which is both a relief and a burden. I'd rather postpone the equipment upgrade than reduce staff training.\nHombre: Postponing upgrades usually costs more in the long run, though.",
+   "question": "What does the man imply?"
+  },
+  {
+   "id": "L-C1-6",
+   "section": "listening",
+   "level": "C1",
+   "kind": "charla",
+   "options": [
+    "The trial has already been completed",
+    "Night shifts definitely cause higher energy use",
+    "Older machines are never used at night",
+    "The evidence does not yet prove a causal effect"
+   ],
+   "answer": 3,
+   "explain": "Advierte no leer la correlación como causalidad por un factor de confusión (máquinas antiguas).",
+   "turns": [
+    {
+     "speaker": "Hombre",
+     "gender": "m",
+     "text": "While the correlation between night shifts and energy use is robust, I'd caution against reading it as causal. Night shifts in our sample also tended to run older machines, and that confound alone could account for much of the difference. A controlled trial, rotating machines across shifts, would allow us to disentangle the two."
+    }
+   ],
+   "transcript": "Hombre: While the correlation between night shifts and energy use is robust, I'd caution against reading it as causal. Night shifts in our sample also tended to run older machines, and that confound alone could account for much of the difference. A controlled trial, rotating machines across shifts, would allow us to disentangle the two.",
+   "question": "What is the speaker's main point?"
+  },
+  {
+   "id": "L-C1-7",
+   "section": "listening",
+   "level": "C1",
+   "kind": "charla",
+   "options": [
+    "As impossible to interpret",
+    "As a clear failure of the strategy",
+    "As consistent with the intended change in business model",
+    "As caused only by hardware sales"
+   ],
+   "answer": 2,
+   "explain": "Bajo la cifra plana, crecen las suscripciones: justo el cambio que buscaba la estrategia.",
+   "turns": [
+    {
+     "speaker": "Mujer",
+     "gender": "f",
+     "text": "Our quarterly results were, on the face of it, disappointing: revenue was flat. Yet beneath that figure, subscription income grew by nine percent, offsetting a steep decline in one-time hardware sales, precisely the shift our strategy called for."
+    }
+   ],
+   "transcript": "Mujer: Our quarterly results were, on the face of it, disappointing: revenue was flat. Yet beneath that figure, subscription income grew by nine percent, offsetting a steep decline in one-time hardware sales, precisely the shift our strategy called for.",
+   "question": "How does the speaker view the results?"
+  },
+  {
+   "id": "R-A1-1",
+   "section": "reading",
+   "level": "A1",
+   "kind": "oración",
+   "options": [
+    "be",
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": 1,
+   "explain": "my brother = he → is.",
+   "text": "My brother ____ a doctor."
+  },
+  {
+   "id": "R-A1-2",
+   "section": "reading",
+   "level": "A1",
+   "kind": "oración",
+   "options": [
+    "are",
+    "be",
+    "am",
+    "is"
+   ],
+   "answer": 0,
+   "explain": "Plural → there are.",
+   "text": "There ____ two windows in the room."
+  },
+  {
+   "id": "R-A1-3",
+   "section": "reading",
+   "level": "A1",
+   "kind": "oración",
+   "options": [
+    "to",
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 3,
+   "explain": "Días de la semana → on.",
+   "text": "I have a meeting ____ Monday."
+  },
+  {
+   "id": "R-A1-4",
+   "section": "reading",
+   "level": "A1",
+   "kind": "oración",
+   "options": [
+    "to drink",
+    "drink",
+    "drinks",
+    "drinking"
+   ],
+   "answer": 2,
+   "explain": "she + presente simple → -s.",
+   "text": "She ____ coffee every morning."
+  },
+  {
+   "id": "R-A1-5",
+   "section": "reading",
+   "level": "A1",
+   "kind": "lectura",
+   "options": [
+    "Saturday",
+    "Sunday",
+    "Monday",
+    "Friday"
+   ],
+   "answer": 1,
+   "explain": "«Sunday: Closed».",
+   "text": "OFFICE HOURS\nMonday to Friday: 9:00 – 5:00\nSaturday: 9:00 – 12:00\nSunday: Closed",
+   "question": "When is the office closed?"
+  },
+  {
+   "id": "R-A1-6",
+   "section": "reading",
+   "level": "A1",
+   "kind": "lectura",
+   "options": [
+    "At a café",
+    "At the office",
+    "At the station",
+    "At home"
+   ],
+   "answer": 0,
+   "explain": "«I am at the café on Main Street».",
+   "text": "Hi Tom,\nI am at the café on Main Street. I am at a table near the window. See you soon!\nAna",
+   "question": "Where is Ana?"
+  },
+  {
+   "id": "R-A1-7",
+   "section": "reading",
+   "level": "A1",
+   "kind": "texto",
+   "options": [
+    "having",
+    "is",
+    "has",
+    "have"
+   ],
+   "answer": 3,
+   "explain": "we → have.",
+   "text": "Hello everyone,\nWe ____ a meeting tomorrow at 10:00. Please come to room 3.\nThanks, Mark"
+  },
+  {
+   "id": "R-A2-1",
+   "section": "reading",
+   "level": "A2",
+   "kind": "oración",
+   "options": [
+    "visits",
+    "visit",
+    "visited",
+    "visiting"
+   ],
+   "answer": 2,
+   "explain": "yesterday → pasado: visited.",
+   "text": "Yesterday we ____ the new office."
+  },
+  {
+   "id": "R-A2-2",
+   "section": "reading",
+   "level": "A2",
+   "kind": "oración",
+   "options": [
+    "fast",
+    "faster",
+    "fastest",
+    "more fast"
+   ],
+   "answer": 1,
+   "explain": "Comparativo de adjetivo corto: -er + than.",
+   "text": "The train is ____ than the bus."
+  },
+  {
+   "id": "R-A2-3",
+   "section": "reading",
+   "level": "A2",
+   "kind": "oración",
+   "options": [
+    "carry",
+    "carries",
+    "carried",
+    "carrying"
+   ],
+   "answer": 0,
+   "explain": "help + persona + verbo base.",
+   "text": "Can you help me ____ this box?"
+  },
+  {
+   "id": "R-A2-4",
+   "section": "reading",
+   "level": "A2",
+   "kind": "oración",
+   "options": [
+    "talks",
+    "talked",
+    "talk",
+    "is talking"
+   ],
+   "answer": 3,
+   "explain": "«right now» → presente continuo.",
+   "text": "Mr. Brown is busy. He ____ to a client right now."
+  },
+  {
+   "id": "R-A2-5",
+   "section": "reading",
+   "level": "A2",
+   "kind": "texto",
+   "options": [
+    "by",
+    "with",
+    "for",
+    "at"
+   ],
+   "answer": 2,
+   "explain": "Motivo → for (cerrada por limpieza).",
+   "text": "Hi team,\nThe kitchen will be closed on Friday ____ cleaning. Please take your food home on Thursday."
+  },
+  {
+   "id": "R-A2-6",
+   "section": "reading",
+   "level": "A2",
+   "kind": "lectura",
+   "options": [
+    "Parking",
+    "Internet",
+    "Furniture",
+    "Electricity"
+   ],
+   "answer": 1,
+   "explain": "«internet included».",
+   "text": "FOR RENT: Small office near the train station. 30 m², internet included. $600 per month. Call 555-0187 after 6 p.m.",
+   "question": "What is included in the price?"
+  },
+  {
+   "id": "R-A2-7",
+   "section": "reading",
+   "level": "A2",
+   "kind": "lectura",
+   "options": [
+    "Put paper in the printer",
+    "Clean the storage room",
+    "Buy paper",
+    "Fix the printer"
+   ],
+   "answer": 0,
+   "explain": "«Could you do it» = llenar la impresora con papel.",
+   "text": "Lucas,\nThe printer is out of paper again. I put a new box in the storage room, but I didn't have time to fill the printer. Could you do it before the meeting?\nThanks, Meg",
+   "question": "What does Meg ask Lucas to do?"
+  },
+  {
+   "id": "R-B1-1",
+   "section": "reading",
+   "level": "B1",
+   "kind": "oración",
+   "options": [
+    "from",
+    "during",
+    "for",
+    "since"
+   ],
+   "answer": 3,
+   "explain": "Punto de inicio + presente perfecto → since.",
+   "text": "I have worked here ____ 2019."
+  },
+  {
+   "id": "R-B1-2",
+   "section": "reading",
+   "level": "B1",
+   "kind": "oración",
+   "options": [
+    "held",
+    "is held",
+    "will be held",
+    "would hold"
+   ],
+   "answer": 2,
+   "explain": "Primer condicional + voz pasiva: will be held.",
+   "text": "If it rains tomorrow, the event ____ inside."
+  },
+  {
+   "id": "R-B1-3",
+   "section": "reading",
+   "level": "B1",
+   "kind": "oración",
+   "options": [
+    "finish",
+    "to finish",
+    "finishing",
+    "finished"
+   ],
+   "answer": 1,
+   "explain": "ask + persona + to + verbo.",
+   "text": "The manager asked us ____ the report by Friday."
+  },
+  {
+   "id": "R-B1-4",
+   "section": "reading",
+   "level": "B1",
+   "kind": "oración",
+   "options": [
+    "who",
+    "whose",
+    "where",
+    "which"
+   ],
+   "answer": 0,
+   "explain": "Persona → who.",
+   "text": "This is the engineer ____ designed the new system."
+  },
+  {
+   "id": "R-B1-5",
+   "section": "reading",
+   "level": "B1",
+   "kind": "texto",
+   "options": [
+    "Because",
+    "Therefore",
+    "Unless",
+    "However"
+   ],
+   "answer": 3,
+   "explain": "Contraste (cerrada / abierta) → However.",
+   "text": "Dear customers,\nOur store will be closed next Monday due to a public holiday. ____, our online shop will remain open as usual."
+  },
+  {
+   "id": "R-B1-6",
+   "section": "reading",
+   "level": "B1",
+   "kind": "lectura",
+   "options": [
+    "Supervisors",
+    "New employees",
+    "Customer service center staff",
+    "Human Resources staff"
+   ],
+   "answer": 2,
+   "explain": "«does not apply to staff in the customer service center».",
+   "text": "To: All staff\nFrom: Human Resources\nStarting next month, employees may work from home up to two days per week. Requests must be approved by your supervisor at least one week in advance. This policy does not apply to staff in the customer service center.",
+   "question": "Who cannot work from home under the new policy?"
+  },
+  {
+   "id": "R-B1-7",
+   "section": "reading",
+   "level": "B1",
+   "kind": "lectura",
+   "options": [
+    "The date",
+    "The location",
+    "The schedule",
+    "The topic"
+   ],
+   "answer": 1,
+   "explain": "«the venue has changed» = cambió el lugar.",
+   "text": "Thank you for registering for the Energy Efficiency Workshop on May 12. Please note that the venue has changed from the Grand Hotel to the City Conference Center, a five-minute walk from Central Station. The schedule remains the same.",
+   "question": "What has changed?"
+  },
+  {
+   "id": "R-B2-1",
+   "section": "reading",
+   "level": "B2",
+   "kind": "oración",
+   "options": [
+    "reduce",
+    "decline",
+    "lower down",
+    "fall"
+   ],
+   "answer": 0,
+   "explain": "reduce + objeto (reducir algo); decline y fall no llevan objeto.",
+   "text": "The new software is expected to ____ processing time by half."
+  },
+  {
+   "id": "R-B2-2",
+   "section": "reading",
+   "level": "B2",
+   "kind": "oración",
+   "options": [
+    "will have completed",
+    "completed",
+    "would complete",
+    "would have completed"
+   ],
+   "answer": 3,
+   "explain": "Tercer condicional (invertido): would have + participio.",
+   "text": "Had the shipment arrived on time, we ____ the order."
+  },
+  {
+   "id": "R-B2-3",
+   "section": "reading",
+   "level": "B2",
+   "kind": "oración",
+   "options": [
+    "since",
+    "until",
+    "by",
+    "on"
+   ],
+   "answer": 2,
+   "explain": "Plazo límite → by.",
+   "text": "All applications must be submitted ____ the end of the month."
+  },
+  {
+   "id": "R-B2-4",
+   "section": "reading",
+   "level": "B2",
+   "kind": "oración",
+   "options": [
+    "significance",
+    "significantly",
+    "signify",
+    "significant"
+   ],
+   "answer": 1,
+   "explain": "Modifica a un adjetivo (different) → adverbio.",
+   "text": "The results were ____ different from what the team had predicted."
+  },
+  {
+   "id": "R-B2-5",
+   "section": "reading",
+   "level": "B2",
+   "kind": "texto",
+   "options": [
+    "renewing",
+    "renewed",
+    "renew",
+    "to renew"
+   ],
+   "answer": 0,
+   "explain": "recommend + -ing.",
+   "text": "We are writing to inform you that your subscription will expire on June 30. To avoid any interruption in service, we recommend ____ it before that date."
+  },
+  {
+   "id": "R-B2-6",
+   "section": "reading",
+   "level": "B2",
+   "kind": "lectura",
+   "options": [
+    "A letter responding to the comments",
+    "Clarifying how the sawmills were selected",
+    "Shortening the literature review",
+    "Collecting more data"
+   ],
+   "answer": 3,
+   "explain": "Nadie pide más datos; la recolección se considera rigurosa.",
+   "text": "Dear Dr. Rojas,\nThank you for submitting your manuscript. The reviewers found the topic relevant and the data collection rigorous. However, they recommend clarifying how the sawmills were selected and shortening the literature review. Please submit a revised version within 30 days, along with a letter responding to each comment.",
+   "question": "What is NOT requested?"
+  },
+  {
+   "id": "R-B2-7",
+   "section": "reading",
+   "level": "B2",
+   "kind": "lectura",
+   "options": [
+    "Work from home",
+    "Move to the east building",
+    "Turn off their computers",
+    "Contact the maintenance team"
+   ],
+   "answer": 2,
+   "explain": "«shut down all computers before leaving on Friday».",
+   "text": "The maintenance team will upgrade the building's electrical system this weekend. Power will be interrupted on Saturday from 8 a.m. to 2 p.m. Employees who need to work during this period are asked to use the east building, where power will not be affected. Please shut down all computers before leaving on Friday.",
+   "question": "What should employees do on Friday?"
+  },
+  {
+   "id": "R-C1-1",
+   "section": "reading",
+   "level": "C1",
+   "kind": "oración",
+   "options": [
+    "they met",
+    "did they meet",
+    "they did meet",
+    "met they"
+   ],
+   "answer": 1,
+   "explain": "Tras «Not only» al inicio hay inversión: did they meet.",
+   "text": "Not only ____ the deadline, but they also exceeded the client's expectations."
+  },
+  {
+   "id": "R-C1-2",
+   "section": "reading",
+   "level": "C1",
+   "kind": "oración",
+   "options": [
+    "hampered",
+    "enhanced",
+    "prompted",
+    "alleviated"
+   ],
+   "answer": 0,
+   "explain": "La falta de datos confiables dificulta (hampers) la decisión.",
+   "text": "The committee's decision was ____ by a lack of reliable data."
+  },
+  {
+   "id": "R-C1-3",
+   "section": "reading",
+   "level": "C1",
+   "kind": "oración",
+   "options": [
+    "that",
+    "whom",
+    "which",
+    "whose"
+   ],
+   "answer": 3,
+   "explain": "Posesivo relativo: cuyos méritos → whose.",
+   "text": "The proposal, ____ merits are widely acknowledged, still faces opposition from investors."
+  },
+  {
+   "id": "R-C1-4",
+   "section": "reading",
+   "level": "C1",
+   "kind": "oración",
+   "options": [
+    "whereas",
+    "unless",
+    "given",
+    "despite"
+   ],
+   "answer": 2,
+   "explain": "given = considerando (la muestra pequeña es la razón de la cautela).",
+   "text": "The findings should be interpreted with caution, ____ the small sample size."
+  },
+  {
+   "id": "R-C1-5",
+   "section": "reading",
+   "level": "C1",
+   "kind": "texto",
+   "options": [
+    "general",
+    "generalized",
+    "generated",
+    "generous"
+   ],
+   "answer": 1,
+   "explain": "generalize to = extender las conclusiones a otros casos.",
+   "text": "Although the pilot yielded promising results, its findings cannot be ____ to larger facilities without further testing."
+  },
+  {
+   "id": "R-C1-6",
+   "section": "reading",
+   "level": "C1",
+   "kind": "lectura",
+   "options": [
+    "Machine age may explain more of the difference than temperature",
+    "Night shifts use less energy than day shifts",
+    "Previous studies controlled for machine age",
+    "Temperature is the only cause of higher energy use at night"
+   ],
+   "answer": 0,
+   "explain": "Al controlar la edad de las máquinas, el efecto de la temperatura disminuye.",
+   "text": "Previous studies have attributed higher nocturnal energy consumption primarily to lower ambient temperatures. Our analysis of three sawmills suggests a more nuanced picture: once machine age is controlled for, the temperature effect diminishes considerably, implying that equipment allocation across shifts may be the dominant factor.",
+   "question": "What does the passage suggest?"
+  },
+  {
+   "id": "R-C1-7",
+   "section": "reading",
+   "level": "C1",
+   "kind": "lectura",
+   "options": [
+    "Employees dislike remote work",
+    "Self-reported measures are always false",
+    "Remote work reduces productivity",
+    "The studies' methods may bias their conclusions"
+   ],
+   "answer": 3,
+   "explain": "Critica el método: autorreportes y autoselección pueden sesgar los resultados.",
+   "text": "While remote work has been credited with boosting productivity, the evidence is far from conclusive. Many of the studies cited rely on self-reported measures, which tend to overstate performance, and few account for the fact that employees who choose to work remotely may differ systematically from those who do not.",
+   "question": "What is the author's main criticism?"
+  }
+ ],
+ "note": "Preguntas originales del curso en formato inspirado en TOEIC Listening & Reading. El puntaje es una estimación de práctica; no es un puntaje oficial de ETS."
+}

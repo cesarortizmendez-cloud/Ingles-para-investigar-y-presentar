@@ -9,15 +9,15 @@ from django.shortcuts import render
 from django.templatetags.static import static
 from django.views.decorators.cache import cache_control
 
-APP_VERSION = "v7"
+APP_VERSION = "v10"
 
 
 @cache_control(max_age=3600, public=True)
 def manifest(request):
     data = {
-        "name": "Inglés para investigar y presentar",
-        "short_name": "Inglés Investigación",
-        "description": "Lee publicaciones científicas y presenta tu investigación en inglés.",
+        "name": "Inglés gratis",
+        "short_name": "Inglés gratis",
+        "description": "Inglés gratis desde cero hasta el nivel avanzado C1, paso a paso, con puntaje y certificado.",
         "lang": "es-CL",
         "id": "/",
         "start_url": "/?origen=app",
@@ -36,9 +36,9 @@ def manifest(request):
         ],
         # Accesos directos (clic derecho en el ícono en Windows/Mac; mantener presionado en Android)
         "shortcuts": [
-            {"name": "Plan de 40 días", "short_name": "Plan 40", "url": "/plan/?origen=app",
+            {"name": "Capítulos", "short_name": "Capítulos", "url": "/capitulos/?origen=app",
              "icons": [{"src": static("img/icon-192.png"), "sizes": "192x192"}]},
-            {"name": "Plan base de 20 días", "short_name": "Base 20", "url": "/plan/base20/?origen=app",
+            {"name": "Mi certificado", "short_name": "Certificado", "url": "/certificado/?origen=app",
              "icons": [{"src": static("img/icon-192.png"), "sizes": "192x192"}]},
             {"name": "Repaso de hoy", "short_name": "Repaso", "url": "/repaso/?origen=app",
              "icons": [{"src": static("img/icon-192.png"), "sizes": "192x192"}]},
@@ -46,9 +46,9 @@ def manifest(request):
         # Capturas: Android y Windows muestran una ventana de instalación más completa
         "screenshots": [
             {"src": static("img/screens/inicio-ancho.jpg"), "sizes": "1280x800", "type": "image/jpeg",
-             "form_factor": "wide", "label": "Inicio con los planes y el avance"},
+             "form_factor": "wide", "label": "Inicio con los niveles y el avance"},
             {"src": static("img/screens/dia-movil.jpg"), "sizes": "412x915", "type": "image/jpeg",
-             "form_factor": "narrow", "label": "Un día del plan, paso a paso"},
+             "form_factor": "narrow", "label": "Un capítulo, paso a paso"},
         ],
     }
     return HttpResponse(json.dumps(data, ensure_ascii=False), content_type="application/manifest+json; charset=utf-8")

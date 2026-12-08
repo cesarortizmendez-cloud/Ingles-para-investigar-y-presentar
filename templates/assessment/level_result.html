@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% load course_tags %}
+{% block title %}Resultado · {{ test.title }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{% url 'level_index' %}">Nivel</a> › {{ test.title }} · {{ r.created_at|date:"d-m-Y H:i" }}</p>
+<h1>Tu resultado</h1>
+
+<section class="card card-accent level-now">
+  <div class="level-now-main">
+    <span class="lvl-badge big lvl-{{ r.level|lower }}">{{ level.label }}</span>
+    <div>
+      <h2>{{ level.desc }}</h2>
+      <p class="level-total"><strong>{{ r.total }}</strong><span>/990 estimado</span></p>
+    </div>
+  </div>
+  <div class="score-bars">
+    <div class="score-bar"><span class="score-name">Listening</span><div class="bar"><span style="width: {{ pct_l }}%"></span></div><strong>{{ r.listening }}</strong><span class="muted small">/495 · nivel {{ lvl.by_listening }}</span></div>
+    <div class="score-bar"><span class="score-name">Reading</span><div class="bar"><span style="width: {{ pct_r }}%"></span></div><strong>{{ r.reading }}</strong><span class="muted small">/495 · nivel {{ lvl.by_reading }}</span></div>
+  </div>
+  {% if target %}
+    <p class="target {% if reached %}ok{% else %}pending{% endif %}">{% if reached %}✓ Alcanzaste la meta de esta prueba: <strong>{{ target }}</strong>.{% else %}La meta de esta prueba es <strong>{{ target }}</strong>: sigue practicando y repite la prueba más adelante.{% endif %}</p>
+  {% endif %}
+  {% if lvl.next %}<p>Para llegar a <strong>{{ lvl.next.level }}</strong> te faltan
+    {% if lvl.next.listening %}<strong>{{ lvl.next.listening }}</strong> puntos en Listening{% if lvl.next.reading %} y {% endif %}{% endif %}{% if lvl.next.reading %}<strong>{{ lvl.next.reading }}</strong> en Reading{% endif %}{% if not lvl.next.listening and not lvl.next.reading %}<strong>{{ lvl.next.total }}</strong> puntos en el total{% endif %}.</p>{% endif %}
+  <p>Te conviene seguir en: {% if rec.plan.available %}<a class="button green" href="{{ rec.plan.url }}">{{ rec.plan.name }} →</a>
+    {% else %}<strong>{{ rec.plan.name }}</strong>, en preparación. Mientras tanto: <a class="button green" href="{{ rec.fallback.url }}">{{ rec.fallback.name }} →</a>{% endif %}</p>
+</section>
+
+<h2 class="section-title">Aciertos por nivel</h2>
+<div class="table-wrap"><table class="table">
+  <thead><tr><th>Sección</th>{% for lv in test.levels %}<th>{{ lv }}</th>{% endfor %}<th>Total</th></tr></thead>
+  <tbody>
+    <tr><td>Listening</td>{% for lv in test.levels %}<td class="cell-num">{% with d=detail.listening.per_level|get:lv %}{{ d.correct|default:0 }}/{{ d.count|default:0 }}{% endwith %}</td>{% endfor %}<td class="cell-num"><strong>{{ detail.listening.correct }}/{{ detail.listening.count }}</strong></td></tr>
+    <tr><td>Reading</td>{% for lv in test.levels %}<td class="cell-num">{% with d=detail.reading.per_level|get:lv %}{{ d.correct|default:0 }}/{{ d.count|default:0 }}{% endwith %}</td>{% endfor %}<td class="cell-num"><strong>{{ detail.reading.correct }}/{{ detail.reading.count }}</strong></td></tr>
+  </tbody>
+</table></div>
+
+<h2 class="section-title">Dónde quedas en la escala</h2>
+{% include "assessment/_scale.html" %}
+
+<h2 class="section-title">Revisión de cada pregunta</h2>
+<ol class="lt-review">
+  {% for x in review %}
+  <li class="{% if x.correct %}ok{% else %}bad{% endif %}">
+    <details>
+      <summary>{% if x.correct %}✓{% else %}✗{% endif %} <span class="lvl-badge small lvl-{{ x.item.level|lower }}">{{ x.item.level }}</span>
+        {{ x.item.section|capfirst }} · {{ x.item.kind }}{% if x.item.question %} — <span lang="en">{{ x.item.question }}</span>{% endif %}</summary>
+      {% if x.item.transcript %}<pre class="transcript" lang="en">{{ x.item.transcript }}</pre>
+        {% include "activities/_tts.html" with text="" turns=x.item.turns label="Escuchar de nuevo" voice="en-US" %}{% endif %}
+      {% if x.item.text %}<div class="lt-text" lang="en">{{ x.item.text|with_blank }}</div>{% endif %}
+      <ul class="small">{% for opt in x.item.options %}<li class="{% if forloop.counter0 == x.item.answer %}right{% elif forloop.counter0 == x.chosen %}wrong{% endif %}">
+        <strong>{{ x.letters|slice:forloop.counter|last }}.</strong> <span lang="en">{{ opt }}</span>{% if forloop.counter0 == x.item.answer %} ← correcta{% elif forloop.counter0 == x.chosen %} ← tu respuesta{% endif %}</li>{% endfor %}</ul>
+      {% if x.chosen is None %}<p class="small muted">Sin responder.</p>{% endif %}
+      <p class="small">{{ x.item.explain }}</p>
+    </details>
+  </li>
+  {% endfor %}
+</ol>
+
+<p><a class="button ghost" href="{% url 'level_index' %}">← Volver a Nivel</a> <a class="button ghost" href="{% url 'level_test' r.test %}">Repetir esta prueba</a></p>
+<p class="small muted">{{ note }}</p>
+{% endblock %}

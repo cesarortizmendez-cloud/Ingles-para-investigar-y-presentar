@@ -1,13 +1,13 @@
 {
  "id": "D29",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Oraciones relativas: which, that, who, where",
  "day": 29,
  "week": 5,
  "day_type": "aprendizaje",
- "intro": "Hoy unes ideas con which/that/who/where para escribir oraciones más completas, como en los papers.",
+ "intro": "En este capítulo unes ideas con which/that/who/where para escribir oraciones más completas, como en los papers.",
  "objectives": [
   {
    "id": "D29-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D29-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "which",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Operators [[1]] work at night use more energy.  (2) Companies [[2]] machines are old use more energy.  (3) The sample does not [[3]] large companies.  (4) Section 2 will [[4]] the method.  (5) The main [[5]] of the tool is its simplicity.  (6) Small companies, [[6]] sawmills, need simple tools.",
      "gaps": {
       "1": {
@@ -594,7 +594,7 @@
         "that",
         "where"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -618,7 +618,9 @@
      "audio": {
       "text": "The tool that Diego built is a simple dashboard. Managers who use it can see energy use every hour. The sawmill where we tested it is in Coihueco. The tool, which costs very little, could help many small companies.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "The tool that Diego built is a simple dashboard. Managers who use it can see energy use every hour. The sawmill where we tested it is in Coihueco. The tool, which costs very little, could help many small companies.",
      "translation_es": "La herramienta que construyó Diego es un panel simple. Los gerentes que la usan pueden ver el uso de energía cada hora. El aserradero donde la probamos está en Coihueco. La herramienta, que cuesta muy poco, podría ayudar a muchas empresas pequeñas.",
@@ -690,7 +692,9 @@
      "audio": {
       "text": "Managers who use it can see energy use every hour.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Managers who use it can see energy use every hour."
     }
@@ -702,7 +706,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: The proposed tool",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D29-RR"
    ],
@@ -822,7 +826,7 @@
         "stakeholder",
         "such as"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -863,7 +867,7 @@
         "stakeholder",
         "such as"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -873,7 +877,7 @@
         "that",
         "where"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -892,6 +896,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

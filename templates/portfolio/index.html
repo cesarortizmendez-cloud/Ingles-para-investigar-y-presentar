@@ -4,13 +4,22 @@
 <h1>Portafolio</h1>
 <p><a class="button ghost" href="{% url 'portfolio_export' %}">Exportar mi progreso (JSON)</a> <a href="{% url 'privacy' %}">Privacidad y datos</a></p>
 
+{% if level_history %}
+<section class="card">
+  <h2>Tu nivel a lo largo del curso</h2>
+  <ul class="level-history">{% for h in level_history %}
+    <li><span class="lvl-badge small lvl-{{ h.level|lower }}">{{ h.level }}</span> <a href="{% url 'level_result' h.pk %}">{{ h.get_test_display }}</a>
+      · {{ h.total }}/990 (L {{ h.listening }} · R {{ h.reading }}) <span class="muted small">{{ h.created_at|date:"d-m-Y" }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
+
 <section class="card card-accent">
-  <h2>Lo que ya lograste en tus planes</h2>
+  <h2>Capítulos aprobados</h2>
   {% for d in days_done %}
-    <details><summary><strong>{% if not d.main %}{{ d.program }} · {% endif %}Día {{ d.n }} · {{ d.title }}</strong> ✓</summary>
+    <details><summary><span class="lvl-badge small lvl-{{ d.level|lower }}">{{ d.level }}</span> <strong>Capítulo {{ d.n }} · {{ d.title }}</strong> ✓</summary>
       <ul class="small">{% for o in d.objectives %}<li>{{ o.text }}</li>{% endfor %}</ul></details>
   {% empty %}
-    <p class="muted">Aún no completas ningún día (se completa con 80 % de actividades y 70 % de aciertos). <a href="{% url 'catalog' %}">Ir a la ruta</a></p>
+    <p class="muted">Aún no apruebas ningún capítulo (se aprueba con 80 % de ejercicios y 70 % de aciertos). <a href="{% url 'catalog' %}">Ir a los capítulos</a></p>
   {% endfor %}
 </section>
 
@@ -51,7 +60,7 @@
   {% elif e.act.rubric %}<p><a href="{% url 'rubric_form' e.attempt.pk %}">Evaluar con rúbrica</a></p>{% endif %}
 </article>
 {% empty %}
-<p class="muted">Todavía no hay producciones. Aparecen aquí tus textos y grabaciones de los bloques de habla y escritura de cada día.</p>
+<p class="muted">Todavía no hay producciones. Aparecen aquí tus textos y grabaciones de los bloques de habla y escritura de cada capítulo.</p>
 {% endfor %}
 
 {% if loose_recordings %}

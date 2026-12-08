@@ -1,13 +1,13 @@
 {
  "id": "D09",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Pasado irregular: los verbos clave de la investigación",
  "day": 9,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy memorizas los pasados irregulares que más aparecen al contar una investigación: found, made, took, chose, wrote…",
+ "intro": "En este capítulo memorizas los pasados irregulares que más aparecen al contar una investigación: found, made, took, chose, wrote…",
  "objectives": [
   {
    "id": "D09-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D09-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "found",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) We [[1]] a clear pattern.  (2) The study [[2]] six months.  (3) Diego [[3]] the first report.  (4) We [[4]] a big difference.  (5) The [[5]] shows energy use.  (6) We [[6]] the problem was important.",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "had",
         "knew"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,7 +626,9 @@
      "audio": {
       "text": "The analysis began in November. It took about three weeks. We saw a big difference between day and night shifts. We found a clear pattern. Diego built a dashboard, and I wrote a short report for the companies.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "The analysis began in November. It took about three weeks. We saw a big difference between day and night shifts. We found a clear pattern. Diego built a dashboard, and I wrote a short report for the companies.",
      "translation_es": "El análisis empezó en noviembre. Tomó unas tres semanas. Vimos una gran diferencia entre los turnos de día y de noche. Encontramos un patrón claro. Diego construyó un panel, y yo escribí un informe breve para las empresas.",
@@ -702,7 +704,9 @@
      "audio": {
       "text": "We found a clear pattern.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "We found a clear pattern."
     }
@@ -714,7 +718,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: The first analysis",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D09-RR"
    ],
@@ -841,7 +845,7 @@
         "dashboard",
         "knew"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -882,7 +886,7 @@
         "dashboard",
         "knew"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -900,7 +904,7 @@
         "had",
         "knew"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -919,6 +923,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

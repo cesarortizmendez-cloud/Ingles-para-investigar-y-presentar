@@ -31,12 +31,16 @@ from learning_core import contract  # noqa: E402
 import meta  # noqa: E402
 
 PREFIX = "B"
-VERSION = "1.0.0"
+VERSION = "1.2.0"
 b40.MINUTES = {"vocabulario": 15, "gramatica": 15, "escucha": 10, "lectura": 10, "habla": 10, "escritura": 5}
 b40.REGISTER = "cotidiano"
 b40.QUALITY = {"authors": ["Claude (redacción inicial)"], "reviewed_by": "", "license": "Original del proyecto",
-               "date": "2026-11-08", "changelog": [{"version": VERSION, "date": "2026-11-08",
-                                                   "change": "Plan base de 20 días, versión inicial."}]}
+               "date": "2026-11-08", "changelog": [{"version": "1.0.0", "date": "2026-11-08",
+                                                   "change": "Plan base de 20 días, versión inicial."},
+                                                  {"version": "1.1.0", "date": "2026-12-07",
+                                                   "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."},
+                                                  {"version": "1.2.0", "date": "2026-12-08",
+                                                   "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."}]}
 
 UNITS = [importlib.import_module(f"unit{i}").DAYS for i in range(1, 5)]
 
@@ -55,6 +59,7 @@ def main():
             else:
                 pkg = b40.build_learning_day(d, prefix=PREFIX)
             errors += contract.validate(pkg)
+            pkg = b40.chapterize(pkg)
             (out / f"{pkg['id']}.json").write_text(json.dumps(pkg, ensure_ascii=False, indent=1), encoding="utf-8")
             all_days.append({"day": d["n"], "code": pkg["id"], "week": d["week"], "title": d["title"], "type": pkg["day_type"]})
         learning_so_far += learning

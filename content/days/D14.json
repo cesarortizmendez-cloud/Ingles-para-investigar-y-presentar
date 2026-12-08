@@ -1,17 +1,17 @@
 {
  "id": "D14",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Repaso semana 2: contar la historia del proyecto",
+ "title": "Repaso: contar la historia del proyecto",
  "day": 14,
  "week": 2,
  "day_type": "repaso",
- "intro": "Mezclas todos los tiempos pasados de la semana y cuentas en dos minutos la historia de un proyecto.",
+ "intro": "Mezclas todos los tiempos pasados de los últimos capítulos y cuentas en dos minutos la historia de un proyecto.",
  "objectives": [
   {
    "id": "D14-O1",
-   "text": "Recordar sin mirar el vocabulario de la semana (meta: 70 %)."
+   "text": "Recordar sin mirar el vocabulario de los últimos capítulos (meta: 70 %)."
   },
   {
    "id": "D14-O2",
@@ -69,7 +69,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) We [[1]] three sawmills.  (2) It is important to [[2]] data every day.  (3) [[3]], I was a planning engineer.  (4) [[4]] you use a survey?  (5) Diego is doing a [[5]].  (6) We [[6]] a clear pattern.",
      "gaps": {
       "1": {
@@ -184,7 +184,7 @@
    "kind": "gramatica",
    "minutes": 25,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -192,7 +192,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) They [[1]] ten sensors. (install)  (2) The team [[2]] a meeting with the managers. (have)  (3) They didn't [[3]] to the survey. (respond)",
      "gaps": {
       "1": {
@@ -219,7 +219,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) A sensor [[1]] while they were working. (fail)  (2) Diego has [[2]] finished his thesis. (ya)  (3) Previously, I [[3]] a planning engineer. (be)",
      "gaps": {
       "1": {
@@ -391,7 +391,9 @@
      "audio": {
       "text": "Two years ago we received funding and contacted ten companies. Three of them agreed to take part. We were collecting data in June when a power cut damaged two sensors. We replaced them and continued. So far we have collected six months of data, and we have found a clear pattern between shifts.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Two years ago we received funding and contacted ten companies. Three of them agreed to take part. We were collecting data in June when a power cut damaged two sensors. We replaced them and continued. So far we have collected six months of data, and we have found a clear pattern between shifts.",
      "translation_es": "Hace dos años recibimos financiamiento y contactamos a diez empresas. Tres aceptaron participar. Estábamos recolectando datos en junio cuando un corte de luz dañó dos sensores. Los reemplazamos y continuamos. Hasta ahora hemos recolectado seis meses de datos y hemos encontrado un patrón claro entre turnos.",
@@ -459,7 +461,9 @@
      "audio": {
       "text": "Three of them agreed to take part.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Three of them agreed to take part."
     }
@@ -471,7 +475,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Ana's email to Mark",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D14-RR"
    ],
@@ -602,7 +606,7 @@
         "ever",
         "fail"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -656,7 +660,7 @@
         "ever",
         "fail"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -676,6 +680,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

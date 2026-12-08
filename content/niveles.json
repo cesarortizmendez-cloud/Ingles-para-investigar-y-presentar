@@ -1,0 +1,105 @@
+{
+ "version": "1.0.0",
+ "title": "Inglés gratis",
+ "subtitle": "Desde cero hasta el nivel avanzado C1, paso a paso.",
+ "rule": "Un capítulo queda aprobado cuando respondes al menos el 80 % de sus ejercicios y aciertas al menos el 70 % de los ejercicios con respuesta cerrada (primer intento).",
+ "levels": [
+  {
+   "code": "A1",
+   "name": "Principiante",
+   "goal": "Saludar y presentarte, dar tus datos, hablar de tu familia, tu rutina, la comida y tus gustos.",
+   "chapters": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10"
+   ]
+  },
+  {
+   "code": "A2",
+   "name": "Elemental",
+   "goal": "Moverte por la ciudad, comprar, viajar, contar el pasado, hacer planes y presentarte como profesional.",
+   "chapters": [
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16",
+    "B17",
+    "B18",
+    "B19",
+    "B20",
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07"
+   ]
+  },
+  {
+   "code": "B1",
+   "name": "Intermedio",
+   "goal": "Contar la historia de un proyecto, usar el present perfect, explicar un método en voz pasiva y conversar sobre tu trabajo.",
+   "chapters": [
+    "C01",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "D21"
+   ]
+  },
+  {
+   "code": "B2",
+   "name": "Intermedio alto",
+   "goal": "Presentar resultados con cautela, argumentar, escribir una discusión y dar una presentación académica con preguntas.",
+   "chapters": [
+    "D22",
+    "D23",
+    "D24",
+    "D25",
+    "D26",
+    "D27",
+    "D28",
+    "C11",
+    "D29",
+    "D30",
+    "D31",
+    "D32",
+    "D33",
+    "D34",
+    "D35",
+    "D36",
+    "D37",
+    "D38",
+    "D39",
+    "D40"
+   ]
+  },
+  {
+   "code": "C1",
+   "name": "Avanzado",
+   "goal": "Leer, escribir y discutir textos académicos complejos con precisión y matices.",
+   "chapters": [],
+   "coming": "En preparación: los capítulos del nivel C1 se publicarán en la próxima etapa del curso."
+  }
+ ]
+}

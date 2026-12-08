@@ -1,13 +1,13 @@
 {
  "id": "D33",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Situaciones hipotéticas: el segundo condicional",
  "day": 33,
  "week": 5,
  "day_type": "aprendizaje",
- "intro": "Hoy imaginas situaciones que no son reales ahora: «Si tuviéramos más datos, podríamos…». Muy útil para hablar de limitaciones.",
+ "intro": "En este capítulo imaginas situaciones que no son reales ahora: «Si tuviéramos más datos, podríamos…». Muy útil para hablar de limitaciones.",
  "objectives": [
   {
    "id": "D33-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D33-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "would",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) A longer study [[1]] better.  (2) Shifts were not [[2]] assigned.  (3) A [[3]] would help.  (4) [[4]], the study would last two years.  (5) What would you do [[5]]?  (6) We cannot [[6]] to all regions.",
      "gaps": {
       "1": {
@@ -587,7 +587,7 @@
         "if i were",
         "were"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -611,9 +611,21 @@
      "audio": {
       "text": "What would you do differently? If we had more funding, we would include more sawmills. Ideally, the study would last two years. And if the shifts were randomly assigned, we could estimate the causal effect. But in real companies that is very difficult.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Mark",
+        "gender": "m",
+        "text": "What would you do differently?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "If we had more funding, we would include more sawmills. Ideally, the study would last two years. And if the shifts were randomly assigned, we could estimate the causal effect. But in real companies that is very difficult."
+       }
+      ]
      },
-     "transcript": "What would you do differently? If we had more funding, we would include more sawmills. Ideally, the study would last two years. And if the shifts were randomly assigned, we could estimate the causal effect. But in real companies that is very difficult.",
+     "transcript": "Mark: What would you do differently?\nAna: If we had more funding, we would include more sawmills. Ideally, the study would last two years. And if the shifts were randomly assigned, we could estimate the causal effect. But in real companies that is very difficult.",
      "translation_es": "¿Qué harías de otra manera? Si tuviéramos más financiamiento, incluiríamos más aserraderos. Idealmente, el estudio duraría dos años. Y si los turnos se asignaran aleatoriamente, podríamos estimar el efecto causal. Pero en empresas reales eso es muy difícil.",
      "questions": [
       {
@@ -675,7 +687,9 @@
      "audio": {
       "text": "Ideally, the study would last two years.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Ideally, the study would last two years."
     }
@@ -687,7 +701,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Limitations",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D33-RR"
    ],
@@ -807,7 +821,7 @@
         "hire",
         "generalise"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "model": {
@@ -853,7 +867,7 @@
         "hire",
         "generalise"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -864,7 +878,7 @@
         "if i were",
         "were"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -883,6 +897,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

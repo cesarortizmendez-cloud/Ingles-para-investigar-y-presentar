@@ -1,13 +1,13 @@
 {
  "id": "D01",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Me presento: soy investigador/a",
  "day": 1,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy conoces a Ana Rojas y aprendes a decir quién eres, dónde trabajas y en qué área, con el verbo «to be».",
+ "intro": "En este capítulo conoces a Ana Rojas y aprendes a decir quién eres, dónde trabajas y en qué área, con el verbo «to be».",
  "objectives": [
   {
    "id": "D01-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D01-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "researcher",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Ana is a [[1]] at a public university.  (2) She works in the [[2]] of Industrial Engineering.  (3) Our [[3]] is about energy use.  (4) The [[4]] has five members.  (5) I [[5]] a university in the south of Chile.  (6) My [[6]] is production planning.",
      "gaps": {
       "1": {
@@ -603,7 +603,7 @@
         "is",
         "work at"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -627,7 +627,9 @@
      "audio": {
       "text": "Hello. My name is Ana Rojas. I am a lecturer and a researcher. I work at a university in Chillán, in the south of Chile. My field is industrial engineering. I am interested in energy use in small factories.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Hello. My name is Ana Rojas. I am a lecturer and a researcher. I work at a university in Chillán, in the south of Chile. My field is industrial engineering. I am interested in energy use in small factories.",
      "translation_es": "Hola. Me llamo Ana Rojas. Soy académica e investigadora. Trabajo en una universidad en Chillán, en el sur de Chile. Mi área es la ingeniería industrial. Me interesa el uso de energía en fábricas pequeñas.",
@@ -703,7 +705,9 @@
      "audio": {
       "text": "I work at a university in Chillán, in the south of Chile.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "I work at a university in Chillán, in the south of Chile."
     }
@@ -715,7 +719,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: A short profile",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D01-RR"
    ],
@@ -848,7 +852,7 @@
         "interested in",
         "main area"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -889,7 +893,7 @@
         "interested in",
         "main area"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -899,7 +903,7 @@
         "is",
         "work at"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -918,6 +922,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

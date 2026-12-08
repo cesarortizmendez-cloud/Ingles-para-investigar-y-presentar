@@ -1,7 +1,7 @@
 {
  "id": "D23",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Hablar con cautela: may, might, could",
  "day": 23,
@@ -169,7 +169,7 @@
   {
    "id": "D23-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "may",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) The new schedule [[1]] reduce costs.  (2) Temperature [[2]] affect the results.  (3) It is [[3]] that the sensors failed.  (4) Weather can [[4]] energy use.  (5) The main [[5]] is old machines.  (6) One [[6]] is the cold weather.",
      "gaps": {
       "1": {
@@ -591,7 +591,7 @@
         "might",
         "could"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -615,9 +615,21 @@
      "audio": {
       "text": "Why do machines use more energy at night? We are not certain. One reason may be the cold weather. Another reason might be that night shifts have fewer experienced operators. Old machines could also affect the results. We need more evidence.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Mark",
+        "gender": "m",
+        "text": "Why do machines use more energy at night?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "We are not certain. One reason may be the cold weather. Another reason might be that night shifts have fewer experienced operators. Old machines could also affect the results. We need more evidence."
+       }
+      ]
      },
-     "transcript": "Why do machines use more energy at night? We are not certain. One reason may be the cold weather. Another reason might be that night shifts have fewer experienced operators. Old machines could also affect the results. We need more evidence.",
+     "transcript": "Mark: Why do machines use more energy at night?\nAna: We are not certain. One reason may be the cold weather. Another reason might be that night shifts have fewer experienced operators. Old machines could also affect the results. We need more evidence.",
      "translation_es": "¿Por qué las máquinas usan más energía de noche? No estamos seguros. Una razón puede ser el clima frío. Otra razón podría ser que los turnos de noche tienen menos operarios con experiencia. Las máquinas antiguas también podrían afectar los resultados. Necesitamos más evidencia.",
      "questions": [
       {
@@ -684,7 +696,9 @@
      "audio": {
       "text": "We need more evidence.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "We need more evidence."
     }
@@ -696,7 +710,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Possible explanations",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D23-RR"
    ],
@@ -823,7 +837,7 @@
         "claim",
         "strong"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -864,7 +878,7 @@
         "claim",
         "strong"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -873,7 +887,7 @@
         "might",
         "could"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -892,6 +906,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

@@ -1,66 +1,72 @@
 {% extends "base.html" %}
-{% load course_tags %}
-{% block title %}{{ data.id }} · {{ data.title }}{% endblock %}
+{% load static course_tags %}
+{% block title %}Capítulo {{ n }} · {{ data.title }}{% endblock %}
 {% block content %}
-<p class="crumbs"><a href="{% url 'catalog' %}">Ruta</a> › {{ data.stage }}</p>
-<h1>{{ data.id }} · {{ data.title }}</h1>
-<p><span class="tag">{{ state.label }}</span> <span class="muted small">v{{ pkg.version }} · {{ pkg.get_status_display }}</span>
-{% if pkg.status == "borrador" %}<span class="tag tag-draft">contenido en borrador: pendiente de revisión editorial</span>{% endif %}</p>
+<nav class="day-strip" aria-label="Capítulos del nivel {{ level.code }}">
+  {% for c in level_chapters %}
+  {% if c.available %}<a href="{% url 'chapter' c.code %}" class="chip{% if c.here %} current{% endif %}"{% if c.here %} aria-current="page"{% endif %} title="Capítulo {{ c.n }}: {{ c.title }}">{{ c.n }}</a>{% endif %}
+  {% endfor %}
+</nav>
 
-<section class="card">
-  <h2>Estado del capítulo</h2>
-  <ul>
-    <li>Comprobación con ítems nuevos (primer intento): <strong>{{ state.check|pct }}</strong> · se requiere 80 %</li>
-    <li>Tarea integradora:
-      {% if state.task %}<strong>{{ state.task.total|floatformat:0 }}/100</strong> ({{ state.task.rater_kind }}){% if state.task.passed %} · cumple{% else %} · no cumple aún{% endif %}
-      {% else %}<strong>sin evaluar</strong>{% endif %} · se requiere 70/100 y ningún criterio esencial bajo 2/4</li>
-    <li>Confirmación diferida: {% if state.deferred is not None %}<strong>{{ state.deferred|pct }}</strong>{% else %}pendiente{% endif %} · se requiere 75 %, de 7 a 14 días después</li>
-  </ul>
-  {% if state.reasons %}<ul class="feedback">{% for r in state.reasons %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
-  {% if state.deferred_available %}<p><a class="button" href="{% url 'deferred' data.id %}">Hacer la confirmación diferida</a></p>{% endif %}
-  <p class="muted small">Estos umbrales son reglas iniciales de producto que deben pilotearse; no son puntuaciones MCER.</p>
+<header class="day-head">
+  <p class="crumbs"><a href="{% url 'catalog' %}">Capítulos</a> › <a href="{% url 'catalog' %}#nivel-{{ level.code }}">Nivel {{ level.code }} · {{ level.name }}</a></p>
+  <div class="day-title-row">
+    <span class="day-big"><small>Cap.</small> {{ n }}</span>
+    <div>
+      <h1>{{ data.title }}</h1>
+      <p class="muted"><span class="lvl-badge small lvl-{{ level.code|lower }}">{{ level.code }}</span> capítulo {{ level_pos }} de {{ level_count }} del nivel · ≈ {{ total_minutes }} min{% if progress.done %} · <strong class="done-pill">✓ Aprobado</strong>{% endif %}</p>
+    </div>
+  </div>
+  <div class="progress"><span style="width: {% widthratio progress.attempted progress.total 100 %}%"></span></div>
+  <p class="small muted">{{ progress.attempted|default:0 }} de {{ progress.total|default:0 }} ejercicios · puntaje (primer intento en ejercicios cerrados): <strong>{{ progress.score|pct }}</strong> · se aprueba con 80 % de ejercicios y 70 % de aciertos</p>
+</header>
+
+{% if data.intro %}<p class="lead">{{ data.intro }}</p>{% endif %}
+
+<section class="card card-accent goals-card">
+  <h2>Metas del capítulo</h2>
+  <ol class="goals">{% for o in data.objectives %}<li>{{ o.text }}</li>{% endfor %}</ol>
+  {% if phrase_en %}<p class="phrase"><span class="muted small">Frase clave:</span> <strong lang="en">{{ phrase_en }}</strong> {% include "activities/_tts.html" with text=phrase_en label="" %}{% include "activities/_speak.html" with text=phrase_en %}<br><span class="muted small">{{ phrase_es }}</span></p>{% endif %}
 </section>
 
+<h2 class="section-title">Paso a paso</h2>
+<ol class="steps">
+  <li class="step"><a href="{% url 'review' %}">
+    <span class="step-n">0</span><span class="step-icon">🔁</span>
+    <span class="step-body"><strong>Repaso espaciado</strong><span class="muted small">5–15 min · recomendado primero: lo de capítulos anteriores</span></span>
+    <span class="step-state">Ir</span></a></li>
+  {% for b in blocks %}
+  <li class="step{% if b.done == b.total %} full{% elif b.done %} part{% endif %}{% if b.lesson_id == next_block.lesson_id and not progress.done %} next{% endif %}">
+    <a href="{% url 'lesson' data.id b.lesson_id %}">
+      <span class="step-n">{{ forloop.counter }}</span><span class="step-icon">{{ b.icon }}</span>
+      <span class="step-body"><strong>{{ b.label }}</strong><span class="muted small">{% if b.minutes %}{{ b.minutes }} min · {% endif %}{{ b.lesson.title }} · {{ b.total }} ejercicio{{ b.total|pluralize }}</span>
+        <span class="mini-progress"><span style="width: {% widthratio b.done b.total 100 %}%"></span></span></span>
+      <span class="step-state">{% if b.done == b.total %}✓{% else %}{{ b.done }}/{{ b.total }}{% endif %}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ol>
+<p class="center"><a class="button green big" href="{% url 'lesson' data.id next_block.lesson_id %}">{% if progress.started %}Continuar: {{ next_block.label }}{% else %}Comenzar el capítulo {{ n }}{% endif %} →</a></p>
+
+{% if state and state.deferred_available %}
+<section class="card notice-card"><h2>Confirmación diferida</h2>
+  <p>Ya puedes confirmar lo aprendido en este capítulo con preguntas nuevas.</p>
+  <p><a class="button ghost" href="{% url 'deferred' data.id %}">Hacer la confirmación</a></p></section>
+{% endif %}
 {% if recovery %}
-<section class="card warn">
-  <h2>Recuperación específica</h2>
-  <p>La confirmación diferida mostró una brecha. Practica estas actividades (no se borra tu historial ni debes repetir el capítulo):</p>
-  <ul>{% for r in recovery %}<li><a href="{% url 'lesson' data.id r.lesson_id %}#act-{{ r.activity.id }}">{{ r.activity.id }}</a> · {{ r.activity.prompt|truncatechars:90 }}</li>{% endfor %}</ul>
-</section>
+<section class="card"><h2>Recuperación sugerida</h2><ul>{% for r in recovery %}<li><a href="{% url 'lesson' data.id r.lesson_id %}#act-{{ r.activity.id }}">{{ r.activity.prompt|truncatechars:80 }}</a></li>{% endfor %}</ul></section>
 {% endif %}
 
-<div class="two-col">
-<section>
-  <h2>Objetivos</h2>
-  <ul>{% for o in data.objectives %}<li>{{ o.text }}{% if o.critical %} <span class="tag">crítico</span>{% endif %}</li>{% endfor %}</ul>
-  <p><strong>Producto:</strong> {{ data.product }}</p>
-  <p class="small"><strong>Prerrequisitos:</strong> {{ data.dependencies.skills|join:", " }}{% if data.dependencies.suggested_chapters %} · sugeridos: {{ data.dependencies.suggested_chapters|join:", " }}{% endif %}</p>
-  <p class="small"><strong>Nivel objetivo:</strong>
-    {% for k, v in data.language_level.items %}{{ k }}: {{ v }}{% if not forloop.last %} · {% endif %}{% endfor %}</p>
-</section>
-<section>
-  <h2>Lecciones</h2>
-  <ol class="lessons">
-    {% for row in lessons %}
-      <li><a href="{% url 'lesson' data.id row.lesson.id %}">{{ row.lesson.title }}</a>
-        <span class="muted small">· {{ row.lesson.minutes }} min · {{ row.done }}/{{ row.total }} actividades</span></li>
-    {% endfor %}
-  </ol>
-</section>
-</div>
-
+{% if data.language_focus.lexis %}
 <details class="card">
-  <summary><h2 class="inline">Lenguaje del capítulo</h2></summary>
-  <h3>Unidades léxicas prioritarias</h3>
-  <div class="table-wrap"><table class="table small">
-    <thead><tr><th>Expresión</th><th>Significado</th><th>Ejemplo</th><th>Atención</th></tr></thead>
-    <tbody>{% for lx in data.language_focus.lexis %}
-      <tr><td lang="en"><strong>{{ lx.form }}</strong></td><td>{{ lx.meaning_es }}</td><td lang="en">{{ lx.example }}</td><td>{{ lx.confusions }}</td></tr>
-    {% endfor %}</tbody>
-  </table></div>
-  <h3>Gramática</h3>
-  <ul>{% for g in data.language_focus.grammar %}<li><strong>{{ g.topic }}</strong>: {{ g.pattern }} — <span lang="en">{{ g.example }}</span></li>{% endfor %}</ul>
-  <h3>Pronunciación</h3>
-  <ul>{% for p in data.language_focus.pronunciation %}<li>{{ p.focus }}{% if p.note %} <span class="muted">({{ p.note }})</span>{% endif %}</li>{% endfor %}</ul>
+  <summary><h2 class="inline">Palabras del capítulo ({{ data.language_focus.lexis|length }})</h2></summary>
+  <ul class="small two-cols-list">{% for lx in data.language_focus.lexis %}<li><strong lang="en">{{ lx.form }}</strong> — {{ lx.meaning_es }}</li>{% endfor %}</ul>
 </details>
+{% endif %}
+
+<nav class="pager">
+  {% if prev %}<a class="button ghost" href="{% url 'chapter' prev.code %}" title="{{ prev.title }}">← Capítulo {{ prev.n }}</a>{% else %}<span></span>{% endif %}
+  <a href="{% url 'catalog' %}#nivel-{{ level.code }}">Todos los capítulos</a>
+  {% if next %}<a class="button ghost" href="{% url 'chapter' next.code %}" title="{{ next.title }}">Capítulo {{ next.n }} →</a>{% endif %}
+</nav>
 {% endblock %}

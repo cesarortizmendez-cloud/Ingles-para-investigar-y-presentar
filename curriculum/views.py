@@ -7,67 +7,68 @@ from django.urls import reverse
 from activities.models import Attempt
 from accounts.models import get_profile
 from activities.viewmodels import build
-from django.utils import timezone
 
-from learning_core import plan, programs, progression
-from plan.services import CHAPTER_WEEK, program_overview
 from learning_core.presenters import pick_variant
 
-from .models import ChapterProgress
-from .services import (chapter_status, current_package, current_packages, lesson, load_course, load_plan, mark_opened,
+from . import course_map
+from .services import (chapter_status, current_package, current_packages, lesson, mark_opened,
                        recovery_activities, resources_by_id)
 
 
 @login_required
 def catalog(request):
-    packages = current_packages()
-    progress = {p.chapter_code: p for p in ChapterProgress.objects.filter(user=request.user)}
-    stages = []
-    for stage in load_course()["stages"]:
-        chapters = []
-        for code, title in stage["chapters"]:
-            pkg = packages.get(code)
-            prog = progress.get(code)
-            chapters.append({
-                "code": code, "title": title, "available": pkg is not None,
-                "objectives": pkg.data["objectives"] if pkg else [],
-                "product": pkg.data.get("product") if pkg else "",
-                "suggested": pkg.data["dependencies"]["suggested_chapters"] if pkg else [],
-                "status": pkg.status if pkg else "",
-                "state_label": progression.LABELS.get(prog.last_state if prog else "no_iniciado"),
-                "recovery": bool(prog and prog.recovery_needed),
-                "week": CHAPTER_WEEK.get(code),
-            })
-        stages.append({**stage, "chapter_list": chapters})
-    profile = get_profile(request.user)
-    overview = program_overview(request.user, profile)
-    for prog in overview:
-        days = prog["meta"]["days"]
-        cur_unit = next((d["week"] for d in days if d["day"] == prog["today_n"]), None) if prog["started"] else None
-        units = []
-        for w in prog["meta"]["weeks"]:
-            nums = [d["day"] for d in days if d["week"] == w["n"]]
-            units.append({**w, "first": min(nums), "last": max(nums), "current": w["n"] == cur_unit})
-        prog["units"] = units
+    """Menú del curso: niveles A1 → C1 y sus capítulos con nombre, con el avance del alumno."""
+    from assessment import levels_service
+    ov = course_map.overview(request.user)
+    level = levels_service.summary(request.user)
     return render(request, "curriculum/catalog.html", {
-        "stages": stages, "note": load_course()["note"], "overview": overview,
+        "ov": ov, "cmap": course_map.load_map(), "level": level,
+        "rows": levels_service.scale_rows(level["code"] if level else None),
     })
+
+
+def _phrase(data: dict) -> tuple[str, str]:
+    lex = data.get("language_focus", {}).get("lexis", [])
+    if lex and lex[0].get("example"):
+        return lex[0]["example"], lex[0].get("example_es", "")
+    return "", ""
 
 
 @login_required
 def chapter_detail(request, code: str):
-    pkg = current_package(code)
-    if pkg is None or pkg.kind != "chapter":
+    """Página de un capítulo: sus bloques (vocabulario, gramática, escucha…), el avance y el puntaje."""
+    packages = current_packages()
+    pkg = packages.get(code)
+    n = course_map.number(code)
+    if pkg is None or pkg.kind not in ("chapter", "day") or n is None:
         raise Http404("Capítulo no disponible todavía.")
-    state = chapter_status(request.user, pkg)
-    lesson_rows = []
-    for lsn in pkg.data["lessons"]:
-        ids = [a["id"] for a in lsn["activities"]]
-        done = Attempt.objects.filter(user=request.user, activity_id__in=ids).values("activity_id").distinct().count()
-        lesson_rows.append({"lesson": lsn, "done": done, "total": len(ids)})
+    attempts = list(Attempt.objects.filter(user=request.user, chapter_code=code)
+                    .exclude(source__in=["diagnostico", "diferido"]).order_by("created_at")
+                    .values("activity_id", "status", "score", "activity_type"))
+    prog = course_map.chapter_progress(pkg, attempts)
+    blocks = prog["blocks"]
+    next_block = next((b for b in blocks if b["done"] < b["total"]), blocks[0])
+    order = course_map.load_map()["order"]
+    idx = order.index(code)
+    prev_code = next((c for c in reversed(order[:idx]) if c in packages), None)
+    next_code = next((c for c in order[idx + 1:] if c in packages), None)
+    level_code = course_map.level_of(code)
+    level = next(lv for lv in course_map.load_map()["levels"] if lv["code"] == level_code)
+    phrase_en, phrase_es = _phrase(pkg.data)
+    state = chapter_status(request.user, pkg) if pkg.kind == "chapter" else None
     return render(request, "curriculum/chapter.html", {
-        "pkg": pkg, "data": pkg.data, "state": state, "lessons": lesson_rows,
-        "recovery": recovery_activities(pkg.data, request.user) if state["recovery_needed"] else [],
+        "pkg": pkg, "data": pkg.data, "n": n, "blocks": blocks, "progress": prog, "next_block": next_block,
+        "level": level, "level_pos": level["chapters"].index(code) + 1, "level_count": len(level["chapters"]),
+        "level_chapters": [{"code": c, "n": num, "here": c == code, "available": c in packages,
+                            "title": packages[c].title if c in packages else c}
+                           for c, num in zip(level["chapters"], level["numbers"])],
+        "prev": {"code": prev_code, "n": course_map.number(prev_code), "title": packages[prev_code].title} if prev_code else None,
+        "next": {"code": next_code, "n": course_map.number(next_code), "title": packages[next_code].title} if next_code else None,
+        "phrase_en": phrase_en, "phrase_es": phrase_es,
+        "total_minutes": sum(b["minutes"] for b in blocks),
+        "state": state,
+        "recovery": recovery_activities(pkg.data, request.user) if state and state["recovery_needed"] else [],
+        "rule": course_map.load_map()["rule"],
     })
 
 
@@ -98,7 +99,7 @@ def lesson_view(request, code: str, lesson_id: str):
         "prev": lessons[idx - 1] if idx > 0 else None,
         "next": lessons[idx + 1] if idx + 1 < len(lessons) else None,
         "has_variants": has_variants, "show_all": show_all, "is_diagnostic": pkg.kind == "diagnostic",
-        "is_day": pkg.kind == "day", "day_program": programs.for_code(code) if pkg.kind == "day" else None,
+        "is_day": pkg.kind == "day", "chapter_n": course_map.number(code), "level_code": course_map.level_of(code),
         "voice": profile.tts_voice,
     })
 

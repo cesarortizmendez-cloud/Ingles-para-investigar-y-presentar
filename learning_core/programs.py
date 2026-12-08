@@ -8,15 +8,17 @@ from __future__ import annotations
 
 PROGRAMS: tuple[dict, ...] = (
     {"slug": "base20", "prefix": "B", "total": 20, "file": "base20.json", "start_field": "base_start",
-     "short": "Base 20", "name": "Plan base de 20 días", "order": 1,
+     "short": "Base 20", "name": "Plan base de 20 días", "order": 1, "level_from": "A1", "level_to": "A2",
      "role": "Preparatorio: lo básico y las situaciones de todos los días, para llegar listo al plan de 40 días."},
     {"slug": "plan40", "prefix": "D", "total": 40, "file": "plan40.json", "start_field": "plan_start",
-     "short": "Plan 40", "name": "Plan intensivo de 40 días", "order": 2,
+     "short": "Plan 40", "name": "Plan intensivo de 40 días", "order": 2, "level_from": "A2", "level_to": "B1",
      "role": "Principal: inglés para investigar y presentar, en seis semanas."},
 )
 BY_SLUG = {p["slug"]: p for p in PROGRAMS}
 BY_PREFIX = {p["prefix"]: p for p in PROGRAMS}
 MAIN = "plan40"
+# Prueba de salida de cada plan (assessment: /nivel/prueba/<slug>/)
+EXIT_TEST = {"base20": "salida-base20", "plan40": "salida-plan40"}
 
 
 def get(slug: str) -> dict:

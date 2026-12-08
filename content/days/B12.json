@@ -1,13 +1,13 @@
 {
  "id": "B12",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "De compras: precios, tallas y pagar",
  "day": 12,
  "week": 3,
  "day_type": "aprendizaje",
- "intro": "Hoy aprendes a comprar: preguntar precios (How much…?), cantidades (How many…?), tallas, y pedir permiso con «can».",
+ "intro": "En este capítulo aprendes a comprar: preguntar precios (How much…?), cantidades (How many…?), tallas, y pedir permiso con «can».",
  "objectives": [
   {
    "id": "B12-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B12-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "shop",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) What is the [[1]] of this bag?  (2) How much does it [[2]]?  (3) This shirt is [[3]].  (4) Can I [[4]] by card?  (5) Can I [[5]] this jacket?  (6) Here is your [[6]].",
      "gaps": {
       "1": {
@@ -601,7 +601,7 @@
         "how many",
         "can i"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -625,9 +625,76 @@
      "audio": {
       "text": "Hello, can I help you? Yes, I'm looking for a warm jacket. What size are you? Large, I think. This one is very warm. How much is it? It's ninety dollars. That's expensive. This black one is cheaper: sixty dollars. Can I try it on? Of course. It fits well. I'll take it. Can I pay by card? Yes, no problem.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Vendedora",
+        "gender": "f",
+        "text": "Hello, can I help you?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes, I'm looking for a warm jacket."
+       },
+       {
+        "speaker": "Vendedora",
+        "gender": "f",
+        "text": "What size are you?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Large, I think."
+       },
+       {
+        "speaker": "Vendedora",
+        "gender": "f",
+        "text": "This one is very warm."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "How much is it?"
+       },
+       {
+        "speaker": "Vendedora",
+        "gender": "f",
+        "text": "It's ninety dollars."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "That's expensive."
+       },
+       {
+        "speaker": "Vendedora",
+        "gender": "f",
+        "text": "This black one is cheaper: sixty dollars."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Can I try it on?"
+       },
+       {
+        "speaker": "Vendedora",
+        "gender": "f",
+        "text": "Of course."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "It fits well. I'll take it. Can I pay by card?"
+       },
+       {
+        "speaker": "Vendedora",
+        "gender": "f",
+        "text": "Yes, no problem."
+       }
+      ]
      },
-     "transcript": "Hello, can I help you? Yes, I'm looking for a warm jacket. What size are you? Large, I think. This one is very warm. How much is it? It's ninety dollars. That's expensive. This black one is cheaper: sixty dollars. Can I try it on? Of course. It fits well. I'll take it. Can I pay by card? Yes, no problem.",
+     "transcript": "Vendedora: Hello, can I help you?\nTomás: Yes, I'm looking for a warm jacket.\nVendedora: What size are you?\nTomás: Large, I think.\nVendedora: This one is very warm.\nTomás: How much is it?\nVendedora: It's ninety dollars.\nTomás: That's expensive.\nVendedora: This black one is cheaper: sixty dollars.\nTomás: Can I try it on?\nVendedora: Of course.\nTomás: It fits well. I'll take it. Can I pay by card?\nVendedora: Yes, no problem.",
      "translation_es": "Hola, ¿le puedo ayudar? Sí, busco una chaqueta abrigada. ¿Qué talla es? Grande, creo. Esta es muy abrigada. ¿Cuánto cuesta? Noventa dólares. Es cara. Esta negra es más barata: sesenta dólares. ¿Me la puedo probar? Por supuesto. Me queda bien. Me la llevo. ¿Puedo pagar con tarjeta? Sí, no hay problema.",
      "questions": [
       {
@@ -701,7 +768,9 @@
      "audio": {
       "text": "Can I pay by card?",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "Can I pay by card?"
     }
@@ -713,7 +782,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Shopping in Boston",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B12-RR"
    ],
@@ -845,7 +914,7 @@
         "try on",
         "receipt"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -886,7 +955,7 @@
         "try on",
         "receipt"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -895,7 +964,7 @@
         "how many",
         "can i"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -914,6 +983,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

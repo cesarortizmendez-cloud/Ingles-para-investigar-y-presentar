@@ -77,7 +77,22 @@
       box.appendChild(note);
       return;
     }
+    // Pruebas de nivel: el audio se puede escuchar un número limitado de veces.
+    var maxPlays = parseInt(box.dataset.maxPlays || "0", 10), plays = 0, left = null;
+    if (maxPlays) {
+      left = document.createElement("span");
+      left.className = "small muted plays-left";
+      left.textContent = "Puedes escucharlo " + maxPlays + " veces";
+      box.appendChild(left);
+    }
     play.addEventListener("click", function () {
+      if (maxPlays) {
+        if (plays >= maxPlays) return;
+        plays++;
+        var rest = maxPlays - plays;
+        left.textContent = rest ? "Te queda " + rest + " reproducción" : "Ya no quedan reproducciones";
+        if (!rest) { play.disabled = true; box.classList.add("plays-done"); }
+      }
       var r = parseFloat(rate ? rate.value : "1") || 1;
       var form = formOf(box);
       if (r < 1) addHelp(form, "slow_audio");
@@ -85,7 +100,14 @@
       // Acento según el perfil: en-US (predeterminado), en-GB, o "intl" = el acento que trae cada audio.
       var pref = document.body.dataset.accent || "en-US", own = box.dataset.lang || "en-US";
       var lang = own.indexOf("es") === 0 ? "es-US" : (pref === "intl" ? own : pref);
-      AppVoice.speak([{ text: box.dataset.text || "", lang: lang }], { rate: r, owner: box, enRate: 1 });
+      var segs = null;
+      if (box.dataset.turns) {                       // diálogo: cada personaje con su voz
+        try {
+          segs = JSON.parse(box.dataset.turns).map(function (t) { return { text: t.text, lang: lang, gender: t.gender, speaker: t.speaker }; });
+        } catch (e) { segs = null; }
+      }
+      if (!segs) segs = [{ text: box.dataset.text || "", lang: lang, gender: box.dataset.gender || "" }];
+      AppVoice.speak(segs, { rate: r, owner: box, enRate: 1, gap: segs.length > 1 ? 380 : 200 });
     });
     pause.addEventListener("click", function () {
       if (AppVoice.isPaused()) AppVoice.resume(); else if (AppVoice.isSpeaking()) AppVoice.pause();
@@ -286,5 +308,16 @@
     }
     ta.addEventListener("input", update);
     update();
+  });
+  // ------------------------------------------------------------ pruebas de nivel: preguntas respondidas
+  document.querySelectorAll("[data-level-test]").forEach(function (form) {
+    var out = form.querySelector("[data-answered]");
+    function count() {
+      var n = 0;
+      form.querySelectorAll("[data-item]").forEach(function (fs) { if (fs.querySelector("input:checked")) n++; });
+      if (out) out.textContent = n;
+    }
+    form.addEventListener("change", count);
+    count();
   });
 })();

@@ -3,7 +3,8 @@
 {% block content %}
 <h1>{{ pkg.data.title }}</h1>
 <p class="lead">{{ pkg.data.intro }}</p>
-<p class="notice">Es opcional y no bloquea nada: el plan de 40 días empieza igual en el día 1. El resultado te dice si te conviene hacer antes (o en paralelo) el plan base de 20 días y en qué bloques diarios (vocabulario, gramática, escucha, lectura, habla, escritura) poner más atención.</p>
+<p class="notice">¿Buscas tu <strong>nivel MCER y puntaje tipo TOEIC</strong>? Eso lo mide la <a href="{% url 'level_test' 'ubicacion' %}">prueba de ubicación</a> (en <a href="{% url 'level_index' %}">Nivel</a>). Este diagnóstico, en cambio, estima cada habilidad por separado.</p>
+<p class="notice">Es opcional y no bloquea nada. El resultado te dice si te conviene repasar los niveles básicos y en qué bloques de cada capítulo (vocabulario, gramática, escucha, lectura, habla, escritura) poner más atención.</p>
 {% if pkg.status == "borrador" %}<p><span class="tag tag-draft">contenido en borrador</span></p>{% endif %}
 <ol class="lessons">
   {% for row in rows %}

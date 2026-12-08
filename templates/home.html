@@ -1,87 +1,66 @@
 {% extends "base.html" %}
-{% load static %}
+{% load static course_tags %}
 {% block content %}
-<section class="programs" aria-label="Tus planes">
-  {% for p in overview %}
-  <article class="program-card{% if p.slug == prog.slug %} focus{% endif %}{% if p.finished %} finished{% endif %}">
-    <span class="week-tag">Paso {{ p.order }} · {{ p.short }}</span>
-    <h2>{{ p.name }}</h2>
-    <p class="small muted">{{ p.role }}</p>
-    <div class="pbar" role="img" aria-label="{{ p.done }} de {{ p.total }} días"><span style="width: {{ p.pct }}%"></span></div>
-    <p class="small"><strong>{{ p.done }}</strong>/{{ p.total }} días completados{% if p.finished %} · ✓ terminado{% endif %}</p>
-    {% if p.started %}
-      <p><a class="button green" href="{{ p.today_url }}">Ir al día {{ p.today_n }} de {{ p.total }} →</a></p>
-      <p class="small muted">{{ p.today_title }} · <a href="{{ p.calendar_url }}">calendario</a></p>
-    {% else %}
-      <p><a class="button ghost" href="{{ p.calendar_url }}">Ver y comenzar →</a></p>
-    {% endif %}
-  </article>
-  {% endfor %}
-  <article class="program-card soon">
-    <span class="week-tag">Paso 3 · Avanzado 20</span>
-    <h2>Plan avanzado de 20 días</h2>
-    <p class="small muted">Próximamente, para después del plan de 40 días.</p>
-  </article>
+<section class="welcome-row">
+  <div>
+    <h1>Hola, {{ profile.display_name|default:user.first_name|default:user.username }}</h1>
+    <p class="muted">{% if profile.course %}Curso: <strong>{{ profile.course.name }}</strong> · {% endif %}{% if ov.next %}Tu siguiente paso es el capítulo {{ ov.next.n }}.{% else %}¡Aprobaste todos los capítulos disponibles!{% endif %}</p>
+  </div>
 </section>
 
-<h2 class="section-title">Avance: {{ prog.name|lower }}</h2>
-{% include "plan/_ring.html" %}
+{% if ov.next %}
+<section class="card card-accent next-card">
+  <span class="week-tag">{% if ov.started %}Continuar{% else %}Empieza aquí{% endif %} · Nivel {{ ov.next.level }}</span>
+  <h2><span class="cm-n">{{ ov.next.n }}</span> {{ ov.next.title }}</h2>
+  {% if ov.next.state == "en_curso" %}<div class="progress"><span style="width: {{ ov.next.pct }}%"></span></div><p class="small muted">{{ ov.next.pct }} % de los ejercicios respondidos</p>{% endif %}
+  <p><a class="button green big" href="{{ ov.next.url }}">{% if ov.next.state == "en_curso" %}Continuar el capítulo{% else %}Abrir el capítulo{% endif %} {{ ov.next.n }} →</a></p>
+</section>
+{% endif %}
 
-<div class="cards">
-  <section class="card card-accent">
-    <h2>Repaso de hoy</h2>
-    <div class="kpi">{{ due }}</div>
-    {% if due %}
-      <p class="small muted">ítem{{ due|pluralize }} pendiente{{ due|pluralize }} · máximo 20 por día; el resto se reparte sin acumular deuda.</p>
-      <p><a class="button green" href="{% url 'review' %}">Repasar</a></p>
-    {% else %}
-      <p class="small muted">No hay repasos vencidos. ¡Bien!{% if next_due %} Próximo repaso: {{ next_due.date|date:"l d \d\e F" }} ({{ next_due.n }} ítem{{ next_due.n|pluralize }}).{% endif %}</p>
-    {% endif %}
-  </section>
+<section class="stats" aria-label="Tu avance y puntaje">
+  <div class="stat"><span class="muted small">Avance del curso</span><div class="kpi">{{ ov.pct }}<small>%</small></div>
+    <div class="progress"><span style="width: {{ ov.pct }}%"></span></div><span class="small muted">{{ ov.done }} de {{ ov.count }} capítulos aprobados</span></div>
+  <div class="stat"><span class="muted small">Puntaje de ejercicios</span><div class="kpi">{% if ov.avg is not None %}{{ ov.avg }}<small>%</small>{% else %}—{% endif %}</div>
+    <span class="small muted">promedio de aciertos (primer intento)</span></div>
+  <div class="stat"><span class="muted small">Prueba de nivel</span>
+    {% if level %}<div class="kpi"><span class="lvl-badge lvl-{{ level.code|lower }}">{{ level.label }}</span> <small>{{ level.total }}/990</small></div>
+      <span class="small muted">L {{ level.listening }} · R {{ level.reading }} · <a href="{% url 'level_index' %}">ver</a></span>
+    {% else %}<div class="kpi">—</div><a class="small" href="{% url 'level_test' 'ubicacion' %}">Hacer la prueba de ubicación</a>{% endif %}</div>
+  <div class="stat"><span class="muted small">Repaso de hoy</span><div class="kpi">{{ due }}</div>
+    {% if due %}<a class="small" href="{% url 'review' %}">Repasar ahora</a>{% else %}<span class="small muted">al día{% if next_due %} · próximo {{ next_due.date|date:"d-m" }}{% endif %}</span>{% endif %}</div>
+</section>
 
-  <section class="card card-accent blue">
-    <h2>Diagnóstico</h2>
-    {% if diagnostic %}
-      <p>Último resultado: {{ diagnostic.created_at|date:"d-m-Y" }}.</p>
-      <p><a class="button ghost" href="{% url 'diagnostic_result' %}">Ver qué reforzar en el plan</a></p>
-    {% else %}
-      <p>Mide cada habilidad por separado para saber en qué bloques del plan poner más atención.</p>
-      <p><a class="button" href="{% url 'diagnostic' %}">Hacer el diagnóstico breve</a></p>
-    {% endif %}
-  </section>
-
-  <section class="card card-accent red">
-    <h2>Capítulos complementarios</h2>
-    <p class="small muted">Opcionales: profundizan temas del plan, sin reemplazarlo.</p>
-    <ul>
-      {% for c in available %}
-        <li><a href="{% url 'chapter' c.code %}">{{ c.code }} · {{ c.title }}</a>{% if c.week %} <span class="muted small">(refuerza la semana {{ c.week }})</span>{% endif %}</li>
-      {% empty %}
-        <li>No hay contenido importado. Ejecuta <code>python manage.py import_content</code>.</li>
-      {% endfor %}
-    </ul>
-    <p><a href="{% url 'catalog' %}">Ver la ruta completa →</a></p>
-  </section>
+<h2 class="section-title">Niveles</h2>
+<div class="level-cards">
+  {% for lv in ov.levels %}
+  <a class="level-card{% if lv.recommended %} recommended{% endif %}{% if not lv.count %} soon{% endif %}" href="{% url 'catalog' %}#nivel-{{ lv.code }}">
+    <span class="lvl-badge lvl-{{ lv.code|lower }}">{{ lv.code }}</span>
+    <strong>{{ lv.name }}{% if lv.complete %} ✓{% endif %}</strong>
+    {% if lv.count %}
+      <span class="small muted">{{ lv.done }}/{{ lv.count }} capítulos{% if lv.avg is not None %} · {{ lv.avg }} %{% endif %}</span>
+      <span class="mini-progress"><span style="width: {{ lv.pct }}%"></span></span>
+    {% else %}<span class="small muted">En preparación</span>{% endif %}
+    {% if lv.recommended %}<span class="tag">recomendado</span>{% endif %}
+  </a>
+  {% endfor %}
 </div>
 
-{% if progress %}
-<h2>Tus capítulos complementarios</h2>
-<div class="table-wrap"><table class="table">
-  <thead><tr><th>Capítulo</th><th>Estado</th><th>Aprobado provisional</th><th>Consolidado</th></tr></thead>
-  <tbody>
-  {% for row in progress %}
-    <tr>
-      <td><a href="{% url 'chapter' row.p.chapter_code %}">{{ row.p.chapter_code }} · {{ row.title }}</a></td>
-      <td>{{ row.label }}{% if row.p.recovery_needed %} · <span class="tag tag-warn">recuperación</span>{% endif %}</td>
-      <td>{{ row.p.provisional_on|date:"d-m-Y"|default:"—" }}</td>
-      <td>{{ row.p.consolidated_on|date:"d-m-Y"|default:"—" }}</td>
-    </tr>
-  {% endfor %}
-  </tbody>
-</table></div>
-{% endif %}
-
-{% if profile.conference_dates %}
-<section class="card"><h2>Próximas presentaciones</h2><p>{{ profile.conference_dates|linebreaksbr }}</p></section>
-{% endif %}
+<div class="cards">
+  <section class="card card-accent blue">
+    <h2>Certificado de avance</h2>
+    <p class="small muted">Emite cuando quieras un PDF con tu nivel, tu puntaje y los capítulos aprobados, con un código que tu profesor/a puede verificar.</p>
+    {% if certificate %}<p class="small">Último: {{ certificate.issued_at|date:"d-m-Y" }} · código <span class="mono">{{ certificate.code }}</span></p>{% endif %}
+    <p><a class="button" href="{% url 'certificate' %}">Ver mi certificado</a></p>
+  </section>
+  <section class="card card-accent red">
+    <h2>Pruebas de nivel</h2>
+    <p class="small muted">Puntaje estimado tipo TOEIC (Listening y Reading) y nivel MCER. Hazlas al empezar y al terminar cada nivel.</p>
+    <p><a class="button ghost" href="{% url 'level_index' %}">Ir a las pruebas</a></p>
+  </section>
+  <section class="card card-accent">
+    <h2>Portafolio</h2>
+    <p class="small muted">Tus grabaciones y textos, con las rúbricas de cada uno.</p>
+    <p><a class="button ghost" href="{% url 'portfolio' %}">Ver mi portafolio</a></p>
+  </section>
+</div>
 {% endblock %}

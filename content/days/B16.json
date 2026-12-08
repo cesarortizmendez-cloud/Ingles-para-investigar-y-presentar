@@ -1,13 +1,13 @@
 {
  "id": "B16",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Ayer y el fin de semana: was / were",
  "day": 16,
  "week": 4,
  "day_type": "aprendizaje",
- "intro": "Hoy empiezas a hablar del pasado con el verbo «to be»: was / were. Dices dónde estabas, cómo fue algo y dónde naciste.",
+ "intro": "En este capítulo empiezas a hablar del pasado con el verbo «to be»: was / were. Dices dónde estabas, cómo fue algo y dónde naciste.",
  "objectives": [
   {
    "id": "B16-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B16-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "yesterday",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] was a long day.  (2) [[2]] I was very tired.  (3) [[3]] we were in New York.  (4) We were [[4]] on Sunday.  (5) The film was [[5]].  (6) How was your [[6]]?",
      "gaps": {
       "1": {
@@ -599,7 +599,7 @@
         "was",
         "were"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -623,9 +623,36 @@
      "audio": {
       "text": "Hi, Tomás! How was your weekend? It was great, thanks. On Saturday I was in New York with Mike. The city was amazing, but it was very cold. Were the museums interesting? Yes, they were. But on Sunday I was very tired, so I was at home all day. And you? My weekend was boring. I was busy with work.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Hi, Tomás! How was your weekend?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "It was great, thanks. On Saturday I was in New York with Mike. The city was amazing, but it was very cold."
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Were the museums interesting?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes, they were. But on Sunday I was very tired, so I was at home all day. And you?"
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "My weekend was boring. I was busy with work."
+       }
+      ]
      },
-     "transcript": "Hi, Tomás! How was your weekend? It was great, thanks. On Saturday I was in New York with Mike. The city was amazing, but it was very cold. Were the museums interesting? Yes, they were. But on Sunday I was very tired, so I was at home all day. And you? My weekend was boring. I was busy with work.",
+     "transcript": "Linda: Hi, Tomás! How was your weekend?\nTomás: It was great, thanks. On Saturday I was in New York with Mike. The city was amazing, but it was very cold.\nLinda: Were the museums interesting?\nTomás: Yes, they were. But on Sunday I was very tired, so I was at home all day. And you?\nLinda: My weekend was boring. I was busy with work.",
      "translation_es": "¡Hola, Tomás! ¿Cómo estuvo tu fin de semana? Muy bien, gracias. El sábado estuve en Nueva York con Mike. La ciudad era increíble, pero hacía mucho frío. ¿Los museos eran interesantes? Sí. Pero el domingo estaba muy cansado, así que estuve en casa todo el día. ¿Y tú? Mi fin de semana fue aburrido. Estuve ocupada con trabajo.",
      "questions": [
       {
@@ -699,7 +726,9 @@
      "audio": {
       "text": "On Saturday I was in New York with Mike.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "On Saturday I was in New York with Mike."
     }
@@ -711,7 +740,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Tomás's life in short",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B16-RR"
    ],
@@ -842,7 +871,7 @@
         "trip",
         "party"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -883,7 +912,7 @@
         "trip",
         "party"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -891,7 +920,7 @@
         "was",
         "were"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -910,6 +939,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

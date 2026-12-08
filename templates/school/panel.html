@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Panel del profesor{% endblock %}
+{% block content %}
+<h1>Panel: avance de alumnos</h1>
+<p class="muted">Filtra por curso, RUT o nombre. El avance son los capítulos aprobados (80 % de ejercicios y 70 % de aciertos); el puntaje es el promedio de aciertos en el primer intento; el nivel MCER y el puntaje 10–990 vienen de la última prueba de nivel.</p>
+<p><a class="button ghost" href="{% url 'panel_courses' %}">Cursos y códigos</a> <a class="button ghost" href="{% url 'panel_export' %}?{{ query }}">Descargar Excel (CSV)</a> <a class="button ghost" href="{% url 'admin:index' %}">Administración</a></p>
+
+<form method="get" class="filters">
+  <label>Curso
+    <select name="curso">
+      <option value="">Todos</option>
+      <option value="sin"{% if course == "sin" %} selected{% endif %}>Sin curso</option>
+      {% for c in courses %}<option value="{{ c.pk }}"{% if course.pk == c.pk %} selected{% endif %}>{{ c.name }} ({{ c.code }})</option>{% endfor %}
+    </select></label>
+  <label>RUT o nombre <input type="search" name="q" value="{{ q }}" placeholder="12.345.678-5 o apellido"></label>
+  <label>Nivel
+    <select name="nivel">
+      <option value="">Todos</option>
+      <option value="ninguno"{% if level == "ninguno" %} selected{% endif %}>Sin nivel completado</option>
+      {% for lv in levels %}<option value="{{ lv.code }}"{% if level == lv.code %} selected{% endif %}>{{ lv.code }}</option>{% endfor %}
+    </select></label>
+  <label>Ordenar
+    <select name="orden">
+      <option value="nombre"{% if order == "nombre" %} selected{% endif %}>Nombre</option>
+      <option value="avance"{% if order == "avance" %} selected{% endif %}>Avance</option>
+      <option value="puntaje"{% if order == "puntaje" %} selected{% endif %}>Puntaje</option>
+      <option value="actividad"{% if order == "actividad" %} selected{% endif %}>Última actividad</option>
+    </select></label>
+  <button type="submit">Filtrar</button>
+</form>
+
+<section class="stats">
+  <div class="stat"><span class="muted small">Alumnos</span><div class="kpi">{{ summary.n }}</div></div>
+  <div class="stat"><span class="muted small">Avance promedio</span><div class="kpi">{{ summary.pct }}<small>%</small></div></div>
+  <div class="stat"><span class="muted small">Puntaje promedio</span><div class="kpi">{% if summary.avg is not None %}{{ summary.avg }}<small>%</small>{% else %}—{% endif %}</div></div>
+  <div class="stat"><span class="muted small">Activos (7 días)</span><div class="kpi">{{ summary.active }}</div></div>
+</section>
+
+<div class="table-wrap"><table class="table panel-table">
+  <thead><tr><th>Alumno</th><th>RUT</th><th>Curso</th><th>Avance</th><th>Puntaje</th><th>Nivel completado</th><th>Prueba de nivel</th><th>Certificado</th><th>Última actividad</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+    <tr>
+      <td><a href="{% url 'panel_student' r.user.pk %}"><strong>{{ r.name }}</strong></a>{% if r.user.email %}<br><span class="small muted">{{ r.user.email }}</span>{% endif %}</td>
+      <td class="mono">{{ r.rut|default:"—" }}</td>
+      <td>{{ r.course.name|default:"—" }}</td>
+      <td><strong>{{ r.ov.done }}</strong>/{{ r.ov.count }} <span class="small muted">({{ r.ov.pct }} %)</span>
+        <span class="mini-progress"><span style="width: {{ r.ov.pct }}%"></span></span></td>
+      <td>{% if r.ov.avg is not None %}{{ r.ov.avg }} %{% else %}—{% endif %}</td>
+      <td>{% if r.ov.reached %}<span class="lvl-badge small lvl-{{ r.ov.reached|lower }}">{{ r.ov.reached }}</span>{% else %}—{% endif %}
+        {% if r.ov.current %}<span class="small muted">en {{ r.ov.current.code }}</span>{% endif %}</td>
+      <td>{% if r.test %}<span class="lvl-badge small lvl-{{ r.test.level|lower }}">{{ r.test.level }}</span> {{ r.test.total }}/990{% else %}—{% endif %}</td>
+      <td>{% if r.cert %}<a href="{% url 'certificate_pdf' r.cert.code %}" target="_blank" rel="noopener" class="mono">{{ r.cert.code }}</a>{% if r.cert.revoked %} <span class="tag tag-warn">anulado</span>{% endif %}{% else %}—{% endif %}</td>
+      <td class="small">{{ r.last|date:"d-m-Y"|default:"—" }}</td>
+    </tr>
+  {% empty %}
+    <tr><td colspan="9" class="muted">No hay alumnos con esos filtros.</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% endblock %}

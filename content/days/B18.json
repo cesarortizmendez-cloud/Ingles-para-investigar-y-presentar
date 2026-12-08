@@ -1,13 +1,13 @@
 {
  "id": "B18",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Planes e invitaciones: going to y will",
  "day": 18,
  "week": 4,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas del futuro: planes con «going to», decisiones y promesas con «will», y cómo invitar y aceptar una invitación.",
+ "intro": "En este capítulo hablas del futuro: planes con «going to», decisiones y promesas con «will», y cómo invitar y aceptar una invitación.",
  "objectives": [
   {
    "id": "B18-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B18-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "tomorrow",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] we are going to have an exam.  (2) Let's [[2]] at the café at five.  (3) [[3]] I will help you.  (4) Dinner at seven? [[4]]!  (5) I'm [[5]] call my family tonight.  (6) The [[6]] says it will rain.",
      "gaps": {
       "1": {
@@ -599,7 +599,7 @@
         "i'll",
         "would you like"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -623,9 +623,46 @@
      "audio": {
       "text": "Hi, Tomás. Are you free on Friday evening? Yes, I think so. Why? We're going to have a small party at our house. Would you like to come? I'd love to! What time? At seven. Emma is going to make dinner. Sounds good. I'll bring a bottle of Chilean wine. Great! See you on Friday.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Hi, Tomás. Are you free on Friday evening?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes, I think so. Why?"
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "We're going to have a small party at our house. Would you like to come?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "I'd love to! What time?"
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "At seven. Emma is going to make dinner."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Sounds good. I'll bring a bottle of Chilean wine."
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Great! See you on Friday."
+       }
+      ]
      },
-     "transcript": "Hi, Tomás. Are you free on Friday evening? Yes, I think so. Why? We're going to have a small party at our house. Would you like to come? I'd love to! What time? At seven. Emma is going to make dinner. Sounds good. I'll bring a bottle of Chilean wine. Great! See you on Friday.",
+     "transcript": "Linda: Hi, Tomás. Are you free on Friday evening?\nTomás: Yes, I think so. Why?\nLinda: We're going to have a small party at our house. Would you like to come?\nTomás: I'd love to! What time?\nLinda: At seven. Emma is going to make dinner.\nTomás: Sounds good. I'll bring a bottle of Chilean wine.\nLinda: Great! See you on Friday.",
      "translation_es": "Hola, Tomás. ¿Estás libre el viernes en la tarde? Sí, creo que sí. ¿Por qué? Vamos a hacer una pequeña fiesta en nuestra casa. ¿Te gustaría venir? ¡Me encantaría! ¿A qué hora? A las siete. Emma va a hacer la cena. Me parece bien. Llevaré una botella de vino chileno. ¡Genial! Nos vemos el viernes.",
      "questions": [
       {
@@ -699,7 +736,9 @@
      "audio": {
       "text": "We're going to have a small party at our house.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Linda",
+      "gender": "f"
      },
      "answer": "We're going to have a small party at our house."
     }
@@ -711,7 +750,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Tomás's last week in Boston",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B18-RR"
    ],
@@ -842,7 +881,7 @@
         "I'll",
         "weather forecast"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -883,7 +922,7 @@
         "I'll",
         "weather forecast"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -893,7 +932,7 @@
         "i'll",
         "would you like"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -912,6 +951,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

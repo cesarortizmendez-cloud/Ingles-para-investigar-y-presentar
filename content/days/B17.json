@@ -1,13 +1,13 @@
 {
  "id": "B17",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Lo que hice: el pasado simple",
  "day": 17,
  "week": 4,
  "day_type": "aprendizaje",
- "intro": "Hoy cuentas lo que hiciste: verbos regulares con -ed, los irregulares más frecuentes (went, had, saw…) y las preguntas con did.",
+ "intro": "En este capítulo cuentas lo que hiciste: verbos regulares con -ed, los irregulares más frecuentes (went, had, saw…) y las preguntas con did.",
  "objectives": [
   {
    "id": "B17-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B17-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "went",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) I [[1]] a great movie last night.  (2) I [[2]] an email from my boss.  (3) She [[3]] a new phone.  (4) We [[4]] a factory last Tuesday.  (5) I [[5]] at home on Sunday.  (6) I [[6]] sleep well.",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "ed ",
         "didn't"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,7 +626,9 @@
      "audio": {
       "text": "Hi, Tomás, it's Carmen. How are you? Yesterday was a busy day. I worked at the hospital in the morning, and in the afternoon I took the children to the dentist. Diego didn't like it! In the evening we had pizza and watched a movie. Sofía made a card for you. Call me tonight. Bye!",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Carmen",
+      "gender": "f"
      },
      "transcript": "Hi, Tomás, it's Carmen. How are you? Yesterday was a busy day. I worked at the hospital in the morning, and in the afternoon I took the children to the dentist. Diego didn't like it! In the evening we had pizza and watched a movie. Sofía made a card for you. Call me tonight. Bye!",
      "translation_es": "Hola, Tomás, soy Carmen. ¿Cómo estás? Ayer fue un día ocupado. Trabajé en el hospital en la mañana y en la tarde llevé a los niños al dentista. ¡A Diego no le gustó! En la noche comimos pizza y vimos una película. Sofía te hizo una tarjeta. Llámame esta noche. ¡Chao!",
@@ -703,7 +705,9 @@
      "audio": {
       "text": "In the evening we had pizza and watched a movie.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Carmen",
+      "gender": "f"
      },
      "answer": "In the evening we had pizza and watched a movie."
     }
@@ -715,7 +719,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: A day at a factory",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B17-RR"
    ],
@@ -846,7 +850,7 @@
         "stayed",
         "didn't"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -887,7 +891,7 @@
         "stayed",
         "didn't"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -897,7 +901,7 @@
         "ed ",
         "didn't"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -916,6 +920,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

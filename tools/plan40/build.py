@@ -39,11 +39,15 @@ ALTS = {"analyse": ["analyze"], "analyses": ["analyzes"], "analysed": ["analyzed
 def accepts(form):
     return [form] + ALTS.get(form.lower(), [])
 
-VERSION = "1.0.0"
+VERSION = "1.2.0"
 PROV = {"author": "Equipo editorial del curso (Claude, revisión pendiente)", "license": "Original del proyecto",
         "year": 2026, "adaptation": "texto didáctico original; personajes y datos ficticios"}
 QUALITY = {"authors": ["Claude (redacción inicial)"], "reviewed_by": "", "license": "Original del proyecto",
-           "date": "2026-11-07", "changelog": [{"version": VERSION, "date": "2026-11-07", "change": "Plan 40 días, versión inicial."}]}
+           "date": "2026-11-07", "changelog": [{"version": "1.0.0", "date": "2026-11-07", "change": "Plan 40 días, versión inicial."},
+                                               {"version": "1.1.0", "date": "2026-12-07",
+                                                "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."},
+                                               {"version": "1.2.0", "date": "2026-12-08",
+                                                "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."}]}
 MINUTES = {"vocabulario": 25, "gramatica": 25, "escucha": 15, "lectura": 20, "habla": 15, "escritura": 10}
 
 
@@ -78,6 +82,45 @@ def choice_q(qid, q):
 def first_sentences(text: str, n: int = 2) -> list[str]:
     sents = re.split(r"(?<=[.!?])\s+", text.strip())
     return sents[:n]
+
+
+# ------------------------------------------------------------------ capítulos (Inglés gratis)
+# El curso ya no tiene días ni semanas: cada paquete es un capítulo con nombre dentro de un nivel.
+# Estas sustituciones adaptan los textos comunes; los textos en inglés y las traducciones no se tocan.
+CHAPTER_WORDING = (
+    ("Palabras y expresiones del día", "Palabras y expresiones del capítulo"),
+    ("palabra o expresión del día", "palabra o expresión del capítulo"),
+    ("palabras o expresiones del día", "palabras o expresiones del capítulo"),
+    ("las palabras del día", "las palabras del capítulo"),
+    ("la estructura gramatical del día", "la estructura gramatical del capítulo"),
+    ("la estructura de hoy", "la estructura de este capítulo"),
+    ("el texto de hoy", "el texto de este capítulo"),
+    ("las frases de hoy", "las frases de este capítulo"),
+    ("los 4 pasos de hoy", "los 4 pasos de este capítulo"),
+    ("todo lo de la semana", "todo lo de los últimos capítulos"),
+    ("palabras de la semana", "palabras de los últimos capítulos"),
+    ("gramática de la semana", "gramática de los últimos capítulos"),
+    ("vocabulario de la semana", "vocabulario de los últimos capítulos"),
+    ("toda la pasiva de la semana", "toda la pasiva de los últimos capítulos"),
+    ("tiempos pasados de la semana", "tiempos pasados de los últimos capítulos"),
+)
+KEEP_KEYS = {"translation_es", "example_es", "meaning_es", "examples", "form", "body", "example", "phrases",
+             "chunks", "accept", "model", "turns", "words", "dictation", "transcript"}
+
+
+def chapterize(obj, key=""):
+    """Aplica CHAPTER_WORDING a las instrucciones en español (no a textos en inglés ni traducciones)."""
+    if isinstance(obj, dict):
+        return {k: (v if k in KEEP_KEYS and isinstance(v, str) else chapterize(v, k)) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [chapterize(v, key) for v in obj]
+    if isinstance(obj, str):
+        for a, b in CHAPTER_WORDING:
+            obj = obj.replace(a, b)
+        if key == "intro" and obj.startswith("Hoy "):
+            obj = "En este capítulo " + obj[4:]
+        return obj
+    return obj
 
 
 REGISTER = "académico"
@@ -147,15 +190,59 @@ def block_grammar(code, g):
                  "resources": [res["id"]], "activities": acts}
 
 
+# Personajes y su voz: «f» = mujer, «m» = hombre (la app elige una voz distinta para cada uno).
+CAST = {
+    "Tomás": "m", "Linda": "f", "Mei": "f", "Carmen": "f", "Mike": "m", "Emma": "f", "Robert": "m",
+    "Ana": "f", "Mark": "m", "Diego": "m", "Tom": "m", "Carla": "f",
+    "Recepcionista": "f", "Recepcionista del hotel": "m", "Mesero": "m", "Vendedora": "f",
+    "Transeúnte": "f", "Viajera": "f", "Altavoz": "f", "Narradora": "f", "Narrador": "m",
+    "Persona del público": "m",
+}
+
+
+def voices_for(code, L):
+    """Datos de voz del audio de escucha y transcripción con nombres.
+
+    L["turns"] = [(personaje, texto), …] para diálogos (unidos deben dar exactamente L["text"]);
+    L["speaker"] = personaje para monólogos. Sin ninguno de los dos, la voz es la predeterminada.
+    Devuelve (extra_audio, transcripción, género_de(oración))."""
+    turns = L.get("turns")
+    if turns:
+        joined = " ".join(t for _, t in turns)
+        if joined != L["text"]:
+            raise ValueError(f"{code}: los turnos del diálogo no coinciden con el texto del audio")
+        unknown = [s for s, _ in turns if s not in CAST]
+        if unknown:
+            raise ValueError(f"{code}: personaje sin voz definida: {unknown}")
+        extra = {"turns": [{"speaker": s, "gender": CAST[s], "text": t} for s, t in turns]}
+        transcript = "\n".join(f"{s}: {t}" for s, t in turns)
+
+        def who(sentence):
+            for s, t in turns:
+                if sentence in t:
+                    return {"speaker": s, "gender": CAST[s]}
+            return {}
+        return extra, transcript, who
+    if L.get("speaker"):
+        sp = L["speaker"]
+        if sp not in CAST:
+            raise ValueError(f"{code}: personaje sin voz definida: {sp}")
+        one = {"speaker": sp, "gender": CAST[sp]}
+        return dict(one), L["text"], (lambda sentence: dict(one))
+    return {}, L["text"], (lambda sentence: {})
+
+
 def block_listen(code, L, order=3):
     qs = [choice_q(f"q{i}", q) for i, q in enumerate(L["qs"], start=1)]
+    extra, transcript, who = voices_for(code, L)
     acts = [{"id": f"{code}.{order}.a1", "type": "listening", "role": "practice", "skill": "listening",
              "prompt": f"{L['title']}: escucha sin leer y responde.",
-             "audio": {"text": L["text"], "voice": L.get("voice", "en-US"), "source": "sintetizada"},
-             "transcript": L["text"], "translation_es": L["es"], "questions": qs},
+             "audio": {"text": L["text"], "voice": L.get("voice", "en-US"), "source": "sintetizada", **extra},
+             "transcript": transcript, "translation_es": L["es"], "questions": qs},
             {"id": f"{code}.{order}.a2", "type": "dictation", "role": "practice", "skill": "listening",
              "prompt": "Dictado breve de una oración del audio.",
-             "audio": {"text": L["dictation"], "voice": L.get("voice", "en-US"), "source": "sintetizada"},
+             "audio": {"text": L["dictation"], "voice": L.get("voice", "en-US"), "source": "sintetizada",
+                       **who(L["dictation"])},
              "answer": L["dictation"]}]
     if L["dictation"] not in L["text"]:
         raise ValueError(f"{code}: la oración de dictado debe salir del audio")
@@ -319,6 +406,7 @@ def main():
                 pkg = build_learning_day(d)
             errs = contract.validate(pkg)
             errors += errs
+            pkg = chapterize(pkg)
             (out / f"{pkg['id']}.json").write_text(json.dumps(pkg, ensure_ascii=False, indent=1), encoding="utf-8")
             all_days.append({"day": d["n"], "code": pkg["id"], "week": d["week"], "title": d["title"], "type": pkg["day_type"]})
         learning_so_far += learning

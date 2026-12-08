@@ -24,7 +24,7 @@
   {% endif %}
 
   {% if a.type == "listening" or a.type == "dictation" %}
-    {% include "activities/_tts.html" with text=a.audio.text voice=vm.voice label="Escuchar audio" %}
+    {% include "activities/_tts.html" with text=a.audio.text voice=vm.voice label="Escuchar audio" turns=a.audio.turns gender=a.audio.gender %}
   {% endif %}
 
   <form method="post" action="{% url 'activity_submit' vm.package.pk a.id %}" class="activity-form" data-type="{{ a.type }}">

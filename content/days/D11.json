@@ -1,13 +1,13 @@
 {
  "id": "D11",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Lo que estaba pasando: pasado continuo",
  "day": 11,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy describes situaciones en curso en el pasado (was working) y lo que las interrumpió (when… happened).",
+ "intro": "En este capítulo describes situaciones en curso en el pasado (was working) y lo que las interrumpió (when… happened).",
  "objectives": [
   {
    "id": "D11-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D11-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "while",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] we were collecting data, a sensor failed.  (2) Machines often [[2]] in winter.  (3) We had to [[3]] two sensors.  (4) An [[4]] called the team.  (5) It was an [[5]] problem.  (6) A [[6]] stopped production.",
      "gaps": {
       "1": {
@@ -595,7 +595,7 @@
         "when",
         "while"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -619,7 +619,9 @@
      "audio": {
       "text": "In June we were collecting data in the second sawmill. The night shift was working when suddenly the power went off. Two sensors failed. We had to replace them, and there was a delay of two weeks.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "In June we were collecting data in the second sawmill. The night shift was working when suddenly the power went off. Two sensors failed. We had to replace them, and there was a delay of two weeks.",
      "translation_es": "En junio estábamos recolectando datos en el segundo aserradero. El turno de noche estaba trabajando cuando de repente se cortó la luz. Fallaron dos sensores. Tuvimos que reemplazarlos y hubo un retraso de dos semanas.",
@@ -691,7 +693,9 @@
      "audio": {
       "text": "Two sensors failed.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Two sensors failed."
     }
@@ -703,7 +707,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: The power cut",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D11-RR"
    ],
@@ -834,7 +838,7 @@
         "power cut",
         "fix"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -875,7 +879,7 @@
         "power cut",
         "fix"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -885,7 +889,7 @@
         "when",
         "while"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -904,6 +908,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

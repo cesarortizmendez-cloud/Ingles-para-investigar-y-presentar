@@ -1,13 +1,13 @@
 {
  "id": "B02",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "El alfabeto, los números y tus datos",
  "day": 2,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy aprendes a dar tus datos personales: deletrear tu nombre, decir tu edad, tu teléfono y tu correo. También el negativo y las preguntas con «to be».",
+ "intro": "En este capítulo aprendes a dar tus datos personales: deletrear tu nombre, decir tu edad, tu teléfono y tu correo. También el negativo y las preguntas con «to be».",
  "objectives": [
   {
    "id": "B02-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B02-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "number",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) What is your room [[1]]?  (2) My code ends in [[2]].  (3) My [[3]] is 617 555 0192.  (4) What is your [[4]] in Boston?  (5) I am forty-two [[5]].  (6) My [[6]] is Muñoz.",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "i am",
         "i'm not"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,9 +626,66 @@
      "audio": {
       "text": "Good morning. What is your first name? Tomás. And your last name? Muñoz. How do you spell it? M, U, N, O, Z. Thank you. What is your phone number? It is 617 555 0192. And your email? It is tomas dot munoz at mail dot com. Thank you, Mr. Muñoz.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "Good morning. What is your first name?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Tomás."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "And your last name?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Muñoz."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "How do you spell it?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "M, U, N, O, Z."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "Thank you. What is your phone number?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "It is 617 555 0192."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "And your email?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "It is tomas dot munoz at mail dot com."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "Thank you, Mr. Muñoz."
+       }
+      ]
      },
-     "transcript": "Good morning. What is your first name? Tomás. And your last name? Muñoz. How do you spell it? M, U, N, O, Z. Thank you. What is your phone number? It is 617 555 0192. And your email? It is tomas dot munoz at mail dot com. Thank you, Mr. Muñoz.",
+     "transcript": "Recepcionista: Good morning. What is your first name?\nTomás: Tomás.\nRecepcionista: And your last name?\nTomás: Muñoz.\nRecepcionista: How do you spell it?\nTomás: M, U, N, O, Z.\nRecepcionista: Thank you. What is your phone number?\nTomás: It is 617 555 0192.\nRecepcionista: And your email?\nTomás: It is tomas dot munoz at mail dot com.\nRecepcionista: Thank you, Mr. Muñoz.",
      "translation_es": "Buenos días. ¿Cuál es su nombre? Tomás. ¿Y su apellido? Muñoz. ¿Cómo se deletrea? M, U, N, O, Z. Gracias. ¿Cuál es su número de teléfono? Es el 617 555 0192. ¿Y su correo? Es tomas punto munoz arroba mail punto com. Gracias, señor Muñoz.",
      "questions": [
       {
@@ -703,7 +760,9 @@
      "audio": {
       "text": "What is your phone number?",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Recepcionista",
+      "gender": "f"
      },
      "answer": "What is your phone number?"
     }
@@ -715,7 +774,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: A registration form",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B02-RR"
    ],
@@ -848,7 +907,7 @@
         "letter",
         "form"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -889,7 +948,7 @@
         "letter",
         "form"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -899,7 +958,7 @@
         "i am",
         "i'm not"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -918,6 +977,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

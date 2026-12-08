@@ -19,6 +19,8 @@ urlpatterns = [
     path("voz/", include("voice.urls")),
     path("repaso/", include("review.urls")),
     path("evaluacion/", include("assessment.urls")),
+    path("nivel/", include("assessment.level_urls")),
     path("portafolio/", include("portfolio.urls")),
     path("plan/", include("plan.urls")),
+    path("", include("school.urls")),
 ]

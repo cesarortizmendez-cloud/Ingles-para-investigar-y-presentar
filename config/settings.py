@@ -1,4 +1,4 @@
-"""Configuración Django del curso «Inglés para investigar y presentar».
+"""Configuración Django de «Inglés gratis» (desde cero hasta C1).
 
 Variables de entorno (ver .env.example):
   DJANGO_SECRET_KEY   obligatoria en producción
@@ -51,6 +51,7 @@ INSTALLED_APPS = [
     "assessment",
     "portfolio",
     "plan",
+    "school",
 ]
 
 MIDDLEWARE = [

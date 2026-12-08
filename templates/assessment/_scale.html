@@ -1,0 +1,19 @@
+{# Escala MCER ↔ TOEIC L&R con la sección del curso para cada nivel. Variables: rows #}
+<div class="table-wrap">
+<table class="table scale-table">
+  <thead><tr><th>Nivel MCER</th><th>Descripción</th><th>Total (10–990)</th><th>Mín. Listening</th><th>Mín. Reading</th><th>Capítulos del curso</th></tr></thead>
+  <tbody>
+  {% for row in rows %}
+    <tr class="scale-row{% if row.current %} current{% endif %}">
+      <td><span class="lvl-badge lvl-{{ row.code|lower }}">{{ row.label }}</span>{% if row.current %} <span class="tag">tu nivel</span>{% endif %}</td>
+      <td>{{ row.desc }}</td>
+      <td class="cell-num">{{ row.total_txt }}</td>
+      <td class="cell-num">{{ row.min_l_txt }}</td>
+      <td class="cell-num">{{ row.min_r_txt }}</td>
+      <td>{% if row.plan %}{% if row.plan.available %}<a href="{{ row.plan.url }}">{{ row.plan.name }}</a>{% else %}{{ row.plan.name }} <span class="muted small">(próximamente)</span>{% endif %}
+          {% else %}<span class="muted small">Nivel máximo de la escala</span>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>

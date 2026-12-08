@@ -14,8 +14,7 @@ from learning_core.normalize import normalize
 from .models import ReviewItem
 from django.utils import timezone
 
-from learning_core import plan
-from plan.services import day_titles, focus_program, program_overview
+from curriculum import course_map
 
 from .services import apply_outcome, next_due, today_plan
 
@@ -34,7 +33,7 @@ def session(request):
     items, moved = today_plan(request.user)
     packages = current_packages()
     profile = get_profile(request.user)
-    titles = day_titles()
+    titles = course_map.chapter_titles(packages)
     cards = []
     for item in items:
         pkg = packages.get(item.chapter_code)
@@ -55,7 +54,7 @@ def session(request):
             next_url=reverse("review"), source="repaso")})
     return render(request, "review/session.html", {
         "cards": cards, "moved": moved, "next_due": next_due(request.user),
-        "focus": focus_program(program_overview(request.user, profile)),
+        "next_chapter": course_map.overview(request.user, packages)["next"],
     })
 
 

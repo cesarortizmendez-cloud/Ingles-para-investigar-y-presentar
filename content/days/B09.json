@@ -1,13 +1,13 @@
 {
  "id": "B09",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Tiempo libre, gustos y el clima",
  "day": 9,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas de lo que te gusta hacer, con qué frecuencia lo haces (always, usually, never…) y del clima.",
+ "intro": "En este capítulo hablas de lo que te gusta hacer, con qué frecuencia lo haces (always, usually, never…) y del clima.",
  "objectives": [
   {
    "id": "B09-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B09-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "always",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) I [[1]] drink coffee in the morning.  (2) We [[2]] eat at home.  (3) I [[3]] walk in the park.  (4) Tomás [[4]] drives in Boston.  (5) What do you do in your [[5]]?  (6) Is it [[6]] in Chile in December?",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "sometimes",
         "never"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,9 +626,31 @@
      "audio": {
       "text": "What do you usually do on the weekend, Tomás? In Chile, I often go to the beach with my family. In winter it is rainy, so we sometimes watch movies at home. And here in Boston? Here it is cold, so I usually visit museums. I love walking in the city when it is sunny. I never go out late.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "What do you usually do on the weekend, Tomás?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "In Chile, I often go to the beach with my family. In winter it is rainy, so we sometimes watch movies at home."
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "And here in Boston?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Here it is cold, so I usually visit museums. I love walking in the city when it is sunny. I never go out late."
+       }
+      ]
      },
-     "transcript": "What do you usually do on the weekend, Tomás? In Chile, I often go to the beach with my family. In winter it is rainy, so we sometimes watch movies at home. And here in Boston? Here it is cold, so I usually visit museums. I love walking in the city when it is sunny. I never go out late.",
+     "transcript": "Linda: What do you usually do on the weekend, Tomás?\nTomás: In Chile, I often go to the beach with my family. In winter it is rainy, so we sometimes watch movies at home.\nLinda: And here in Boston?\nTomás: Here it is cold, so I usually visit museums. I love walking in the city when it is sunny. I never go out late.",
      "translation_es": "¿Qué haces normalmente el fin de semana, Tomás? En Chile voy seguido a la playa con mi familia. En invierno llueve, así que a veces vemos películas en casa. ¿Y aquí en Boston? Aquí hace frío, así que normalmente visito museos. Me encanta caminar por la ciudad cuando hay sol. Nunca salgo tarde.",
      "questions": [
       {
@@ -703,7 +725,9 @@
      "audio": {
       "text": "I love walking in the city when it is sunny.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "I love walking in the city when it is sunny."
     }
@@ -715,7 +739,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: The weather in Boston",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B09-RR"
    ],
@@ -846,7 +870,7 @@
         "hot",
         "enjoy"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -887,7 +911,7 @@
         "hot",
         "enjoy"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -898,7 +922,7 @@
         "sometimes",
         "never"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -917,6 +941,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

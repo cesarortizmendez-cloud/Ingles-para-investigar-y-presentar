@@ -1,9 +1,9 @@
 {
  "id": "D35",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Repaso semana 5: escribir una discusión",
+ "title": "Repaso: escribir una discusión",
  "day": 35,
  "week": 5,
  "day_type": "repaso",
@@ -11,7 +11,7 @@
  "objectives": [
   {
    "id": "D35-O1",
-   "text": "Recordar sin mirar el vocabulario de la semana (meta: 70 %)."
+   "text": "Recordar sin mirar el vocabulario de los últimos capítulos (meta: 70 %)."
   },
   {
    "id": "D35-O2",
@@ -65,7 +65,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) Shifts were not [[1]] assigned.  (2) Each [[2]] received a report.  (3) Our results are [[3]] Mark's study.  (4) [[4]], the trend is clear.  (5) We cannot [[5]] to all regions.  (6) The test needs one [[6]]: stable weather.",
      "gaps": {
       "1": {
@@ -180,7 +180,7 @@
    "kind": "gramatica",
    "minutes": 25,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -188,7 +188,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Small companies, such [[1]] sawmills, need simple tools.  (2) Our results are consistent [[2]] Mark's study.  (3) Energy use was higher [[3]] the weather was cold. (porque)",
      "gaps": {
       "1": {
@@ -218,7 +218,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) We don't know [[1]] the tool works in summer. (si)  (2) What would you do [[2]]? (de otra manera)  (3) «de pequeña escala» = small-[[3]]",
      "gaps": {
       "1": {
@@ -376,7 +376,9 @@
      "audio": {
       "text": "Unlike previous studies, which used estimates, we used real data. Night shifts were associated with higher energy use, due to colder temperatures. As a result, the pilot schedule reduced energy use by eight percent. If other sawmills adopt it, they will probably save energy. However, if we had a larger sample, the evidence would be stronger.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Unlike previous studies, which used estimates, we used real data. Night shifts were associated with higher energy use, due to colder temperatures. As a result, the pilot schedule reduced energy use by eight percent. If other sawmills adopt it, they will probably save energy. However, if we had a larger sample, the evidence would be stronger.",
      "translation_es": "A diferencia de estudios anteriores, que usaron estimaciones, nosotros usamos datos reales. Los turnos de noche estuvieron asociados con mayor uso de energía, debido a temperaturas más frías. Como resultado, la programación piloto redujo el uso de energía en un ocho por ciento. Si otros aserraderos la adoptan, probablemente ahorrarán energía. Sin embargo, si tuviéramos una muestra más grande, la evidencia sería más sólida.",
@@ -440,7 +442,9 @@
      "audio": {
       "text": "Unlike previous studies, which used estimates, we used real data.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Unlike previous studies, which used estimates, we used real data."
     }
@@ -452,7 +456,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Discussion (final version)",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D35-RR"
    ],
@@ -583,7 +587,7 @@
         "night-shift workers",
         "improvement"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -637,7 +641,7 @@
         "night-shift workers",
         "improvement"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -657,6 +661,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

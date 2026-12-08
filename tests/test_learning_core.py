@@ -396,3 +396,138 @@ def test_calendar_for_twenty_days():
     assert len(cells) == 20 and cells[0]["code"] == "B01"
     assert plan.recommended_day(date(2026, 1, 1), date(2026, 1, 25), 20) == 20
     assert all(c["state"] != "hoy" for c in cells[:19])
+
+
+# ------------------------------------------------------------ voces por personaje en los audios
+def test_dialogue_turns_match_audio_and_have_gender():
+    import glob
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "content"
+    files = sorted(glob.glob(str(root / "days" / "*.json"))) + [str(root / "chapters" / "C01.json")]
+    dialogues = monologues = 0
+    for f in files:
+        d = json.loads(Path(f).read_text(encoding="utf-8"))
+        for lsn in d["lessons"]:
+            for a in lsn["activities"]:
+                au = a.get("audio") or {}
+                if a["type"] != "listening":
+                    continue
+                if au.get("turns"):
+                    dialogues += 1
+                    sep = " — " if d["id"] == "C01" else " "
+                    assert sep.join(t["text"] for t in au["turns"]) == au["text"], a["id"]
+                    assert {t["gender"] for t in au["turns"]} <= {"f", "m"}, a["id"]
+                    assert len({t["speaker"] for t in au["turns"]}) >= 2, a["id"]
+                    assert all(f'{t["speaker"]}: ' in a["transcript"] for t in au["turns"]), a["id"]
+                else:
+                    if d["id"][0] in "BD":
+                        assert au.get("gender") in ("f", "m"), f"{a['id']}: monólogo sin voz asignada"
+                    monologues += 1
+    assert dialogues == 22 and monologues >= 30
+
+
+def test_tomas_male_linda_female():
+    import json
+    from pathlib import Path
+    d = json.loads((Path(__file__).resolve().parents[1] / "content" / "days" / "B01.json").read_text(encoding="utf-8"))
+    au = next(a["audio"] for l in d["lessons"] for a in l["activities"] if a["type"] == "listening")
+    genders = {t["speaker"]: t["gender"] for t in au["turns"]}
+    assert genders == {"Linda": "f", "Tomás": "m"}
+
+
+# ------------------------------------------------------------ niveles MCER / puntaje tipo TOEIC
+def _profile(pcts, n=4):
+    from learning_core import levels as L
+    ans = []
+    for sec in ("listening", "reading"):
+        for lvl, p in zip(L.ITEM_LEVELS, pcts):
+            k = round(p * n)
+            ans += [{"section": sec, "level": lvl, "correct": i < k} for i in range(n)]
+    return L.score_test(ans)
+
+
+def test_level_table_matches_course_scale():
+    from learning_core import levels as L
+    assert [(lv["code"], lv["total"], lv["min_l"], lv["min_r"]) for lv in L.LEVELS[1:]] == [
+        ("A1", (120, 220), 60, 60), ("A2", (225, 545), 110, 115), ("B1", (550, 780), 275, 275),
+        ("B2", (785, 940), 400, 385), ("C1", (945, 990), 490, 455)]
+
+
+def test_profiles_land_on_expected_level():
+    expected = {"PRE": [0, 0, 0, 0, 0], "A1": [1, .25, 0, 0, 0], "A2": [1, .75, .25, 0, 0], "B1": [1, 1, .75, .25, 0],
+                "B2": [1, 1, 1, .75, .25], "C1": [1, 1, 1, 1, .75]}
+    for code, pcts in expected.items():
+        r = _profile(pcts)
+        assert r["level"]["code"] == code, (code, r["level"])
+        assert 5 <= r["listening"]["score"] <= 495 and r["listening"]["score"] % 5 == 0
+
+
+def test_overall_level_is_the_lowest_section():
+    from learning_core import levels as L
+    r = L.overall_level(300, 200)             # Listening B1, Reading A2
+    assert r["code"] == "A2" and r["by_listening"] == "B1" and r["next"]["reading"] == 75
+
+
+def test_exit_test_cannot_exceed_measured_levels():
+    from learning_core import levels as L
+    ans = [{"section": s, "level": lv, "correct": True} for s in ("listening", "reading") for lv in ("A1", "A2", "B1") for _ in range(4)]
+    r = L.score_test(ans, max_level="B1")
+    assert r["listening"]["score"] == 395 and r["reading"]["score"] == 380 and r["level"]["code"] == "B1"
+
+
+def test_recommendation_by_level():
+    from learning_core import levels as L
+    assert L.recommend("PRE")["plan"]["slug"] == "A1"
+    assert L.recommend("A1")["plan"]["slug"] == "A2"
+    assert L.recommend("A2")["plan"]["slug"] == "B1"
+    assert L.recommend("B1")["plan"]["slug"] == "B2"
+    rec = L.recommend("B2")
+    assert rec["plan"]["slug"] == "C1" and rec["fallback"]["slug"] == "B2"
+
+
+def test_rut():
+    from learning_core import rut
+    assert rut.check_digit(12345678) == "5"
+    assert rut.clean("12.345.678-5") == "12345678-5"
+    assert rut.clean(" 12345678 5 ") == "12345678-5"
+    assert rut.clean("123456785") == "12345678-5"
+    assert rut.check_digit(10000013) == "K" and rut.clean("10.000.013-k") == "10000013-K"
+    assert rut.pretty("12345678-5") == "12.345.678-5" and rut.masked("12345678-5") == "12.345.***-5"
+    assert rut.looks_like_rut("12.345.678-5") and not rut.looks_like_rut("ana")
+    for bad in ("12.345.678-4", "", "abc", "5"):
+        assert not rut.is_valid(bad)
+
+
+def test_level_catalog():
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "content"
+    cat = json.loads((root / "niveles.json").read_text(encoding="utf-8"))
+    codes = [c for lv in cat["levels"] for c in lv["chapters"]]
+    assert [lv["code"] for lv in cat["levels"]] == ["A1", "A2", "B1", "B2", "C1"]
+    assert len(codes) == len(set(codes)) == 62
+    for c in codes:
+        sub = "chapters" if c.startswith("C") else "days"
+        data = json.loads((root / sub / f"{c}.json").read_text(encoding="utf-8"))
+        assert data["id"] == c
+        assert "plan de 40" not in data["title"] and not data["title"].startswith("Día ")
+
+
+def test_question_bank():
+    import json
+    from collections import Counter
+    from pathlib import Path
+    d = json.loads((Path(__file__).resolve().parents[1] / "content" / "levels" / "banco.json").read_text(encoding="utf-8"))
+    assert len(d["items"]) == 70 and len({i["id"] for i in d["items"]}) == 70
+    per = Counter((i["section"], i["level"]) for i in d["items"])
+    assert set(per.values()) == {7}
+    for it in d["items"]:
+        assert 0 <= it["answer"] < len(it["options"])
+        if it["section"] == "listening":
+            assert it["turns"] and all(t["gender"] in ("f", "m") for t in it["turns"])
+        if it["kind"] in ("oración", "texto"):
+            assert it["text"].count("____") == 1
+    pos = Counter(it["answer"] for it in d["items"])
+    assert max(pos.values()) - min(pos.values()) <= 6       # respuestas repartidas entre A–D
+    assert "no es un puntaje oficial" in d["note"]

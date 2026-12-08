@@ -1,13 +1,13 @@
 {
  "id": "B11",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "La ciudad: lugares y direcciones",
  "day": 11,
  "week": 3,
  "day_type": "aprendizaje",
- "intro": "Hoy aprendes a describir una ciudad con there is / there are y a pedir y dar direcciones (turn left, go straight).",
+ "intro": "En este capítulo aprendes a describir una ciudad con there is / there are y a pedir y dar direcciones (turn left, go straight).",
  "objectives": [
   {
    "id": "B11-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B11-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "street",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) There is a café on the [[1]].  (2) Is there a [[2]] near here?  (3) The [[3]] is open until ten.  (4) The [[4]] is in front of the bank.  (5) The museum is [[5]] the park.  (6) My hotel is [[6]] the station.",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "turn",
         "go straight"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,9 +626,41 @@
      "audio": {
       "text": "Excuse me, how do I get to the science museum? Go straight on this street for two blocks. Then turn left at the bank. The museum is on the right, opposite a big park. Is it near? Yes, it is about ten minutes on foot. Thank you very much! You're welcome.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Excuse me, how do I get to the science museum?"
+       },
+       {
+        "speaker": "Transeúnte",
+        "gender": "f",
+        "text": "Go straight on this street for two blocks. Then turn left at the bank. The museum is on the right, opposite a big park."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Is it near?"
+       },
+       {
+        "speaker": "Transeúnte",
+        "gender": "f",
+        "text": "Yes, it is about ten minutes on foot."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Thank you very much!"
+       },
+       {
+        "speaker": "Transeúnte",
+        "gender": "f",
+        "text": "You're welcome."
+       }
+      ]
      },
-     "transcript": "Excuse me, how do I get to the science museum? Go straight on this street for two blocks. Then turn left at the bank. The museum is on the right, opposite a big park. Is it near? Yes, it is about ten minutes on foot. Thank you very much! You're welcome.",
+     "transcript": "Tomás: Excuse me, how do I get to the science museum?\nTranseúnte: Go straight on this street for two blocks. Then turn left at the bank. The museum is on the right, opposite a big park.\nTomás: Is it near?\nTranseúnte: Yes, it is about ten minutes on foot.\nTomás: Thank you very much!\nTranseúnte: You're welcome.",
      "translation_es": "Disculpe, ¿cómo llego al museo de ciencias? Siga derecho por esta calle dos cuadras. Luego doble a la izquierda en el banco. El museo está a la derecha, frente a un parque grande. ¿Está cerca? Sí, a unos diez minutos a pie. ¡Muchas gracias! De nada.",
      "questions": [
       {
@@ -703,7 +735,9 @@
      "audio": {
       "text": "Then turn left at the bank.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Transeúnte",
+      "gender": "f"
      },
      "answer": "Then turn left at the bank."
     }
@@ -715,7 +749,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Linda's neighborhood",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B11-RR"
    ],
@@ -847,7 +881,7 @@
         "opposite",
         "near"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -888,7 +922,7 @@
         "opposite",
         "near"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -898,7 +932,7 @@
         "turn",
         "go straight"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -917,6 +951,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

@@ -1,17 +1,17 @@
 {
  "id": "D21",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Repaso semana 3: explicar un método en voz pasiva",
+ "title": "Repaso: explicar un método en voz pasiva",
  "day": 21,
  "week": 3,
  "day_type": "repaso",
- "intro": "Integras toda la pasiva de la semana y explicas un método completo en dos minutos.",
+ "intro": "Integras toda la pasiva de los últimos capítulos y explicas un método completo en dos minutos.",
  "objectives": [
   {
    "id": "D21-O1",
-   "text": "Recordar sin mirar el vocabulario de la semana (meta: 70 %)."
+   "text": "Recordar sin mirar el vocabulario de los últimos capítulos (meta: 70 %)."
   },
   {
    "id": "D21-O2",
@@ -69,7 +69,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) [[1]] studies focused on large companies.  (2) The [[2]] is not always important.  (3) Efficiency [[3]] output per kilowatt hour.  (4) Small sawmills have received [[4]].  (5) The schedule [[5]].  (6) Sensors [[6]] every month.",
      "gaps": {
       "1": {
@@ -184,7 +184,7 @@
    "kind": "gramatica",
    "minutes": 25,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -192,7 +192,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Efficiency is [[1]] as output per kilowatt hour. (define)  (2) The study was approved [[2]] the ethics committee.  (3) The analysis was [[3]] twice. (do)",
      "gaps": {
       "1": {
@@ -217,7 +217,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Old machines need to [[1]] replaced.  (2) The [[2]] of this study is to compare two schedules. (objetivo)  (3) Active: An engineer checks the machines. → Passive: The machines are [[3]] by an engineer.",
      "gaps": {
       "1": {
@@ -387,7 +387,9 @@
      "audio": {
       "text": "Energy use in large factories has been widely studied, but small sawmills have received little attention. In our study, three sawmills were selected. The data were obtained from ten sensors and stored in the cloud. Efficiency is defined as output per kilowatt hour. The results are shown in Table 2. We recommend that the model should be tested in other regions.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Energy use in large factories has been widely studied, but small sawmills have received little attention. In our study, three sawmills were selected. The data were obtained from ten sensors and stored in the cloud. Efficiency is defined as output per kilowatt hour. The results are shown in Table 2. We recommend that the model should be tested in other regions.",
      "translation_es": "El uso de energía en fábricas grandes ha sido muy estudiado, pero los aserraderos pequeños han recibido poca atención. En nuestro estudio se seleccionaron tres aserraderos. Los datos se obtuvieron de diez sensores y se almacenaron en la nube. La eficiencia se define como producción por kilovatio hora. Los resultados se muestran en la Tabla 2. Recomendamos que el modelo se pruebe en otras regiones.",
@@ -455,7 +457,9 @@
      "audio": {
       "text": "In our study, three sawmills were selected.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "In our study, three sawmills were selected."
     }
@@ -467,7 +471,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Abstract (first version)",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D21-RR"
    ],
@@ -598,7 +602,7 @@
         "was selected",
         "to date"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -652,7 +656,7 @@
         "was selected",
         "to date"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -672,6 +676,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

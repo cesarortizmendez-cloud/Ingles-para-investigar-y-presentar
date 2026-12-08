@@ -21,6 +21,11 @@ class Profile(models.Model):
     ]
 
     user = models.OneToOneField(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="profile")
+    full_name = models.CharField("Nombre completo", max_length=160, blank=True)
+    rut = models.CharField("RUT", max_length=12, unique=True, null=True, blank=True,
+                           help_text="Sin puntos y con guion (12345678-5). Se usa para ingresar y en el certificado.")
+    course = models.ForeignKey("school.Course", on_delete=models.SET_NULL, null=True, blank=True,
+                               related_name="students", verbose_name="Curso")
     display_name = models.CharField("Nombre para mostrar", max_length=80, blank=True)
     position = models.CharField("Cargo", max_length=120, blank=True)
     institution = models.CharField("Institución", max_length=160, blank=True)
@@ -42,12 +47,18 @@ class Profile(models.Model):
     updated_at = models.DateTimeField(auto_now=True)
 
     def __str__(self):
-        return self.display_name or self.user.get_username()
+        return self.full_name or self.display_name or self.user.get_username()
 
-    def program_start(self, slug: str):
-        """Fecha del día 1 de un programa (Base 20, Plan 40…), o None si no lo ha iniciado."""
-        from learning_core import programs
-        return getattr(self, programs.get(slug)["start_field"])
+    @property
+    def name(self) -> str:
+        """Nombre para certificados y el panel: el completo si existe."""
+        u = self.user
+        return self.full_name or self.display_name or u.get_full_name() or u.get_username()
+
+    @property
+    def rut_pretty(self) -> str:
+        from learning_core.rut import pretty
+        return pretty(self.rut or "")
 
     @property
     def tts_voice(self) -> str:

@@ -1,13 +1,13 @@
 {
  "id": "D32",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Condicionales reales: if + presente",
  "day": 32,
  "week": 5,
  "day_type": "aprendizaje",
- "intro": "Hoy usas el condicional cero (hechos generales) y el primer condicional (resultados probables), muy útiles en recomendaciones.",
+ "intro": "En este capítulo usas el condicional cero (hechos generales) y el primer condicional (resultados probables), muy útiles en recomendaciones.",
  "objectives": [
   {
    "id": "D32-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D32-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "if",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Costs will rise [[1]] the schedule changes.  (2) [[2]] a power cut, data are stored locally.  (3) The test needs one [[3]]: stable weather.  (4) Savings [[4]] the season.  (5) Other sawmills may [[5]] the schedule.  (6) There is a small [[6]] of delays.",
      "gaps": {
       "1": {
@@ -587,7 +587,7 @@
         "will",
         "unless"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -611,7 +611,9 @@
      "audio": {
       "text": "If other sawmills adopt the new schedule, they will probably save energy. But savings depend on the season. If the temperature is high, the difference is small. And the tool works only as long as the sensors are checked. Otherwise, data may be lost.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "If other sawmills adopt the new schedule, they will probably save energy. But savings depend on the season. If the temperature is high, the difference is small. And the tool works only as long as the sensors are checked. Otherwise, data may be lost.",
      "translation_es": "Si otros aserraderos adoptan la nueva programación, probablemente ahorrarán energía. Pero el ahorro depende de la estación. Si la temperatura es alta, la diferencia es pequeña. Y la herramienta funciona solo siempre que se revisen los sensores. De lo contrario, se pueden perder datos.",
@@ -675,7 +677,9 @@
      "audio": {
       "text": "But savings depend on the season.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "But savings depend on the season."
     }
@@ -687,7 +691,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Scenarios for the sector",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D32-RR"
    ],
@@ -807,7 +811,7 @@
         "otherwise",
         "whether"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -848,7 +852,7 @@
         "otherwise",
         "whether"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -857,7 +861,7 @@
         "will",
         "unless"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -876,6 +880,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

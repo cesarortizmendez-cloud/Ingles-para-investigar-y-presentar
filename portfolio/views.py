@@ -17,8 +17,8 @@ from learning_core import progression
 from review.models import ReviewItem
 from voice.models import Recording
 from voice.services import purge_expired
-from learning_core import programs
-from plan.services import day_titles, progress_for
+from assessment.models import LevelResult
+from curriculum import course_map
 
 
 @login_required
@@ -29,7 +29,7 @@ def index(request):
         messages.info(request, f"Se eliminaron {purged} grabaciones según tu plazo de conservación.")
     index = course_chapter_index()
     packages = current_packages()
-    titles = day_titles()
+    titles = course_map.chapter_titles(packages)
     evidence = []
     attempts = (Attempt.objects.filter(user=request.user, activity_type__in=["oral", "open_text"])
                 .exclude(source="diagnostico").select_related("package").order_by("chapter_code", "-created_at"))
@@ -47,17 +47,15 @@ def index(request):
         if pkg and prog.last_state in (progression.PROVISIONAL, progression.CONSOLIDATED):
             demonstrated.append({"code": prog.chapter_code, "label": progression.LABELS[prog.last_state],
                                  "objectives": pkg.data["objectives"]})
-    days_done = []  # por programa: Base 20 primero, luego Plan 40
-    for prg in programs.PROGRAMS:
-        for n, prog in sorted(progress_for(request.user, packages, prg["slug"]).items()):
-            pkg = packages.get(programs.day_code(prg["slug"], n))
-            if prog.get("done") and pkg:
-                days_done.append({"n": n, "title": pkg.data["title"], "objectives": pkg.data["objectives"],
-                                  "program": prg["short"], "main": prg["slug"] == programs.MAIN})
+    ov = course_map.overview(request.user, packages)
+    days_done = [{"n": c["n"], "title": c["title"], "level": c["level"], "score": c["score"],
+                  "objectives": packages[c["code"]].data["objectives"]}
+                 for lv in ov["levels"] for c in lv["chapters"] if c["state"] == "aprobado"]
     loose = Recording.objects.filter(user=request.user, attempt__isnull=True) \
         .only("id", "mime", "duration_s", "activity_id", "created_at")
     return render(request, "portfolio/index.html", {
         "evidence": evidence, "demonstrated": demonstrated, "loose_recordings": loose, "days_done": days_done,
+        "level_history": LevelResult.objects.filter(user=request.user)[:12],
     })
 
 

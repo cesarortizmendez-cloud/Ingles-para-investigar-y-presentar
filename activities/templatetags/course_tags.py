@@ -1,3 +1,4 @@
+import json
 from django import template
 
 register = template.Library()
@@ -41,3 +42,19 @@ def bar_width(value, maximum):
         return max(2, round(float(value) / float(maximum) * 100))
     except (TypeError, ValueError, ZeroDivisionError):
         return 0
+
+
+@register.filter
+def as_json(value):
+    """Valor → JSON (para atributos data-*; Django escapa las comillas al mostrarlo)."""
+    return json.dumps(value, ensure_ascii=False) if value else ""
+
+
+@register.filter
+def with_blank(text):
+    """Texto con «____» → el espacio en blanco marcado (para pruebas de Reading)."""
+    from django.template.defaultfilters import linebreaksbr
+    from django.utils.html import escape
+    from django.utils.safestring import mark_safe
+    html = str(linebreaksbr(escape(text or ""), autoescape=False))
+    return mark_safe(html.replace("____", '<span class="blank" aria-label="espacio en blanco">______</span>'))

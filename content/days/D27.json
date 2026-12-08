@@ -1,7 +1,7 @@
 {
  "id": "D27",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Artículos: a, an, the y sin artículo",
  "day": 27,
@@ -169,7 +169,7 @@
   {
    "id": "D27-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "the same",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] problem is the cost.  (2) [[2]] table shows the results.  (3) We found [[3]] difference.  (4) [[4]] 1 shows the process.  (5) The forestry [[5]] is important in Ñuble.  (6) Energy efficiency is good for [[6]].",
      "gaps": {
       "1": {
@@ -587,7 +587,7 @@
         "an",
         "the"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -611,7 +611,9 @@
      "audio": {
       "text": "Look at this sentence: the energy is expensive in Chile. In English we say: energy is expensive in Chile, with no article, because it is general. But: the energy used at night was higher. That is specific, so we use the.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "transcript": "Look at this sentence: the energy is expensive in Chile. In English we say: energy is expensive in Chile, with no article, because it is general. But: the energy used at night was higher. That is specific, so we use the.",
      "translation_es": "Mira esta oración: «the energy is expensive in Chile». En inglés decimos: «energy is expensive in Chile», sin artículo, porque es general. Pero: «the energy used at night was higher». Eso es específico, así que usamos «the».",
@@ -675,7 +677,9 @@
      "audio": {
       "text": "That is specific, so we use the.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "answer": "That is specific, so we use the."
     }
@@ -687,7 +691,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Results: first paragraph",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D27-RR"
    ],
@@ -810,7 +814,7 @@
         "society",
         "people"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -851,7 +855,7 @@
         "society",
         "people"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -860,7 +864,7 @@
         "an",
         "the"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -879,6 +883,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

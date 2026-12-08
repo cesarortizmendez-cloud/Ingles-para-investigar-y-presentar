@@ -1,13 +1,13 @@
 {
  "id": "D38",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Responder preguntas: aclarar, ganar tiempo y reconocer límites",
  "day": 38,
  "week": 6,
  "day_type": "aprendizaje",
- "intro": "Hoy practicas lo que más miedo da: las preguntas del público. Aprendes a pedir que repitan, ganar tiempo y decir «no lo sé» con profesionalismo.",
+ "intro": "En este capítulo practicas lo que más miedo da: las preguntas del público. Aprendes a pedir que repitan, ganar tiempo y decir «no lo sé» con profesionalismo.",
  "objectives": [
   {
    "id": "D38-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D38-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "Could you repeat the question?",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Sorry, [[1]]  (2) [[2]] the night shift?  (3) [[3]], but I think so.  (4) [[4]], no one has measured this.  (5) That is [[5]] of this study.  (6) Unfortunately, [[6]] humidity.",
      "gaps": {
       "1": {
@@ -586,7 +586,7 @@
         "i'm not sure",
         "let me think"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -610,9 +610,36 @@
      "audio": {
       "text": "Thank you. Did you consider the humidity of the wood? Sorry, could you repeat the question? Did you measure the humidity of the wood? Ah, that's a good question. Unfortunately, we didn't measure humidity. That's beyond the scope of this study, but it's an interesting point for future work.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "Thank you."
+       },
+       {
+        "speaker": "Persona del público",
+        "gender": "m",
+        "text": "Did you consider the humidity of the wood?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "Sorry, could you repeat the question?"
+       },
+       {
+        "speaker": "Persona del público",
+        "gender": "m",
+        "text": "Did you measure the humidity of the wood?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "Ah, that's a good question. Unfortunately, we didn't measure humidity. That's beyond the scope of this study, but it's an interesting point for future work."
+       }
+      ]
      },
-     "transcript": "Thank you. Did you consider the humidity of the wood? Sorry, could you repeat the question? Did you measure the humidity of the wood? Ah, that's a good question. Unfortunately, we didn't measure humidity. That's beyond the scope of this study, but it's an interesting point for future work.",
+     "transcript": "Ana: Thank you.\nPersona del público: Did you consider the humidity of the wood?\nAna: Sorry, could you repeat the question?\nPersona del público: Did you measure the humidity of the wood?\nAna: Ah, that's a good question. Unfortunately, we didn't measure humidity. That's beyond the scope of this study, but it's an interesting point for future work.",
      "translation_es": "Gracias. ¿Consideraron la humedad de la madera? Disculpe, ¿podría repetir la pregunta? ¿Midieron la humedad de la madera? Ah, es una buena pregunta. Lamentablemente, no medimos la humedad. Eso está fuera del alcance de este estudio, pero es una observación interesante para trabajo futuro.",
      "questions": [
       {
@@ -674,7 +701,9 @@
      "audio": {
       "text": "Unfortunately, we didn't measure humidity.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Unfortunately, we didn't measure humidity."
     }
@@ -686,7 +715,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Ana's Q&A card",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D38-RR"
    ],
@@ -805,7 +834,7 @@
         "rephrase",
         "in our case"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "model": {
@@ -851,7 +880,7 @@
         "rephrase",
         "in our case"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -863,7 +892,7 @@
         "i'm not sure",
         "let me think"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -882,6 +911,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

@@ -2,11 +2,13 @@
 {% block title %}Perfil{% endblock %}
 {% block content %}
 <h1>Perfil y preferencias</h1>
-<p class="muted">Estos datos ajustan tus planes (base de 20 días y plan de 40 días): la fecha del día 1 de cada uno define su calendario, la especialidad elige los textos de tu área y el acento define cómo suenan los audios.</p>
-{% if profile.base_start or profile.plan_start %}<p class="small">{% if profile.base_start %}Base 20: día 1 el {{ profile.base_start|date:"d-m-Y" }}. {% endif %}{% if profile.plan_start %}Plan 40: día 1 el {{ profile.plan_start|date:"d-m-Y" }}. {% endif %}Si cambias una fecha, ese calendario se recalcula; tu avance no se borra.</p>{% endif %}
+<p class="muted">Tu nombre completo y tu RUT aparecen en tu certificado. Con el código de curso quedas en el grupo de tu profesor/a, que podrá ver tu avance y tu puntaje.
+La especialidad elige los textos de tu área y el acento define cómo suenan los audios.</p>
+{% if profile.course %}<p class="small">Curso actual: <strong>{{ profile.course.name }}</strong> (código <span class="mono">{{ profile.course.code }}</span>).</p>{% endif %}
 <form method="post" class="form">
   {% csrf_token %}
   {{ form.as_p }}
   <button type="submit">Guardar</button>
 </form>
+<p class="small"><a href="{% url 'portfolio' %}">Mi portafolio y mis datos</a> · <a href="{% url 'privacy' %}">Privacidad</a></p>
 {% endblock %}

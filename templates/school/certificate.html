@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load course_tags %}
+{% block title %}Mi certificado{% endblock %}
+{% block content %}
+<h1>Certificado de avance</h1>
+<p class="muted">Tu certificado muestra tu avance y tu puntaje <strong>en el momento de emitirlo</strong>. Puedes emitir uno nuevo cuando quieras;
+cada uno tiene un código que tu profesor/a (o cualquier persona) puede verificar en línea.</p>
+
+<section class="card cert-preview">
+  <p class="cert-kicker">Inglés gratis · vista previa</p>
+  <h2>{{ snap.full_name }}</h2>
+  <p class="small muted">{% if rut %}RUT {{ rut }}{% else %}<a href="{% url 'profile' %}">Agrega tu RUT en tu perfil</a>{% endif %}{% if snap.course_name %} · Curso: {{ snap.course_name }}{% endif %}</p>
+  <p>{% if snap.reached_level %}Completó todos los capítulos del nivel <span class="lvl-badge small lvl-{{ snap.reached_level|lower }}">{{ snap.reached_level }}</span> y aprobó{% else %}Aprobó{% endif %}
+    <strong>{{ snap.chapters_done }}</strong> de {{ snap.chapters_total }} capítulos del curso.</p>
+  <div class="stats">
+    <div class="stat"><span class="muted small">Avance del curso</span><div class="kpi">{{ snap.progress_pct }}<small>%</small></div>
+      <div class="progress"><span style="width: {{ snap.progress_pct }}%"></span></div></div>
+    <div class="stat"><span class="muted small">Puntaje de ejercicios</span><div class="kpi">{% if snap.avg_score is not None %}{{ snap.avg_score }}<small>%</small>{% else %}—{% endif %}</div></div>
+    <div class="stat"><span class="muted small">Nivel estimado (prueba)</span>
+      {% if snap.test_level %}<div class="kpi"><span class="lvl-badge lvl-{{ snap.test_level|lower }}">{{ snap.test_level }}</span> <small>{{ snap.test_total }}/990</small></div>
+      <span class="small muted">L {{ snap.test_listening }} · R {{ snap.test_reading }} · {{ snap.test_name }}</span>
+      {% else %}<div class="kpi">—</div><a class="small" href="{% url 'level_test' 'ubicacion' %}">Haz una prueba de nivel</a> para incluir tu puntaje tipo TOEIC.{% endif %}</div>
+  </div>
+  <div class="table-wrap"><table class="table small">
+    <thead><tr><th>Nivel</th><th>Capítulos aprobados</th><th>Puntaje promedio</th></tr></thead>
+    <tbody>{% for lv in snap.detail.levels %}<tr><td><span class="lvl-badge small lvl-{{ lv.code|lower }}">{{ lv.code }}</span> {{ lv.name }}</td>
+      <td>{% if lv.count %}{{ lv.done }}/{{ lv.count }}{% if lv.complete %} ✓{% endif %}{% else %}en preparación{% endif %}</td>
+      <td>{% if lv.avg is not None %}{{ lv.avg }} %{% else %}—{% endif %}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <form method="post" class="center">{% csrf_token %}
+    <button type="submit" class="button green big">Emitir certificado en PDF</button>
+  </form>
+  {% if not profile.full_name %}<p class="small center">Antes, escribe tu nombre completo en tu <a href="{% url 'profile' %}">perfil</a>.</p>{% endif %}
+</section>
+
+{% if certificates %}
+<h2 class="section-title">Certificados emitidos</h2>
+<div class="table-wrap"><table class="table">
+  <thead><tr><th>Fecha</th><th>Código</th><th>Avance</th><th>Puntaje</th><th>Nivel (prueba)</th><th>Estado</th><th></th></tr></thead>
+  <tbody>
+  {% for c in certificates %}
+    <tr><td>{{ c.issued_at|date:"d-m-Y H:i" }}</td><td class="mono">{{ c.code }}</td>
+      <td>{{ c.chapters_done }}/{{ c.chapters_total }} ({{ c.progress_pct }} %)</td>
+      <td>{% if c.avg_score is not None %}{{ c.avg_score }} %{% else %}—{% endif %}</td>
+      <td>{% if c.test_level %}{{ c.test_level }} · {{ c.test_total }}/990{% else %}—{% endif %}</td>
+      <td>{% if c.revoked %}<span class="tag tag-warn">anulado</span>{% else %}<span class="tag conf-alta">vigente</span>{% endif %}</td>
+      <td><a href="{% url 'certificate_pdf' c.code %}" target="_blank" rel="noopener">Ver PDF</a> · <a href="{% url 'certificate_pdf' c.code %}?descargar=1">Descargar</a></td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% endif %}
+<p class="small muted">Los niveles siguen la escala MCER; el puntaje 10–990 es una estimación tipo TOEIC Listening &amp; Reading con preguntas propias del curso. No es un certificado oficial de ETS ni de otra institución.</p>
+{% endblock %}

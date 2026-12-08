@@ -1,14 +1,15 @@
 # Configuración para Vercel (Python). Las dependencias son las mismas de requirements.txt.
 [project]
-name = "ingles-para-investigar"
-version = "1.0.0"
-description = "Inglés para investigar y presentar (Django)"
+name = "ingles-gratis"
+version = "2.0.0"
+description = "Inglés gratis: desde cero hasta C1 (Django)"
 requires-python = ">=3.12"
 dependencies = [
     "Django>=5.2,<6.0",
     "dj-database-url>=2.2",
     "psycopg[binary]>=3.2",
     "whitenoise>=6.7",
+    "reportlab>=4.2",
 ]
 
 [tool.vercel]

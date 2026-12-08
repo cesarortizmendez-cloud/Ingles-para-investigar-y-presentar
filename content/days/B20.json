@@ -1,13 +1,13 @@
 {
  "id": "B20",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Prueba de salida: listo para el plan de 40 días",
+ "title": "Repaso final del nivel A2",
  "day": 20,
  "week": 4,
  "day_type": "final",
- "intro": "Último día del plan base: repaso mixto de lo más importante, una presentación final y preguntas como en una conversación real. Al terminar, pasas al plan de 40 días.",
+ "intro": "Último capítulo del nivel A2: repaso mixto de lo más importante, una presentación final y preguntas como en una conversación real. Al terminar, estás listo/a para el nivel B1.",
  "objectives": [
   {
    "id": "B20-O1",
@@ -19,7 +19,7 @@
   },
   {
    "id": "B20-O3",
-   "text": "Confirmar que estás listo/a para comenzar el plan de 40 días."
+   "text": "Confirmar que estás listo/a para comenzar el nivel B1."
   }
  ],
  "language_focus": {
@@ -32,8 +32,8 @@
    "id": "B20-RR",
    "type": "text",
    "title": "Back home",
-   "body": "Tomás is back in Concepción. His trip was a great experience. He went to many places, he met people from all over the world, and he used English every day. Now he understands simple conversations and he can ask questions without fear. His next goal is to read articles and present his work in English. Next Monday he is going to start a forty-day plan with his colleague Ana Rojas.",
-   "translation_es": "Tomás está de vuelta en Concepción. Su viaje fue una gran experiencia. Fue a muchos lugares, conoció gente de todo el mundo y usó el inglés todos los días. Ahora entiende conversaciones simples y puede hacer preguntas sin miedo. Su próxima meta es leer artículos y presentar su trabajo en inglés. El próximo lunes va a empezar un plan de cuarenta días con su colega Ana Rojas.",
+   "body": "Tomás is back in Concepción. His trip was a great experience. He went to many places, he met people from all over the world, and he used English every day. Now he understands simple conversations and he can ask questions without fear. His next goal is to read articles and present his work in English. Next Monday he is going to start a new course with his colleague Ana Rojas.",
+   "translation_es": "Tomás está de vuelta en Concepción. Su viaje fue una gran experiencia. Fue a muchos lugares, conoció gente de todo el mundo y usó el inglés todos los días. Ahora entiende conversaciones simples y puede hacer preguntas sin miedo. Su próxima meta es leer artículos y presentar su trabajo en inglés. El próximo lunes va a empezar un nuevo curso con su colega Ana Rojas.",
    "glossary": [
     [
      "experience",
@@ -73,7 +73,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) [[1]] we were in New York.  (2) [[2]] is your English teacher?  (3) I [[3]] reading on the weekend.  (4) What time do we [[4]] in Miami?  (5) My hotel is [[5]] the station.  (6) [[6]] I will help you.",
      "gaps": {
       "1": {
@@ -188,7 +188,7 @@
    "kind": "gramatica",
    "minutes": 15,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -196,7 +196,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Would you like [[1]] coffee?  (2) We [[2]] go to the cinema, maybe once a month. (a veces)  (3) There [[3]] any taxis at night.",
      "gaps": {
       "1": {
@@ -225,7 +225,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) How much [[1]] these shoes?  (2) Look! The plane is [[2]] now. (arrive)  (3) Would you like a coffee? Yes, [[3]].",
      "gaps": {
       "1": {
@@ -253,7 +253,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) There [[1]] many people at the station.  (2) They [[2]] Chile in 2019. (visit)  (3) [[3]] go to the cinema tonight! (invitación: vamos)",
      "gaps": {
       "1": {
@@ -282,7 +282,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) How [[1]] do you go to the gym? Twice a week.",
      "gaps": {
       "1": {
@@ -528,7 +528,7 @@
    "order": 3,
    "kind": "escucha",
    "minutes": 10,
-   "title": "Escucha: Bienvenida al plan de 40 días",
+   "title": "Escucha: Bienvenida al nivel B1",
    "intro": "Escucha dos veces sin leer. Primero la idea general, después los detalles. Si te cuesta, baja la velocidad a 0,85× (queda registrado como ayuda). La transcripción y la traducción se abren después de responder.",
    "resources": [],
    "activities": [
@@ -537,14 +537,16 @@
      "type": "listening",
      "role": "practice",
      "skill": "listening",
-     "prompt": "Bienvenida al plan de 40 días: escucha sin leer y responde.",
+     "prompt": "Bienvenida al nivel B1: escucha sin leer y responde.",
      "audio": {
-      "text": "Welcome to the course. My name is Ana Rojas. I am a researcher at a university in Chillán. In the next forty days, you are going to read, listen and speak about research. Every day there are six short blocks. Don't worry if you don't understand everything. Listen, repeat and come back tomorrow. You will be surprised!",
+      "text": "Welcome to level B1. My name is Ana Rojas. I am a researcher at a university in Chillán. In the next chapters, you are going to read, listen and speak about research. Every chapter has six short blocks. Don't worry if you don't understand everything. Listen, repeat and come back tomorrow. You will be surprised!",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
-     "transcript": "Welcome to the course. My name is Ana Rojas. I am a researcher at a university in Chillán. In the next forty days, you are going to read, listen and speak about research. Every day there are six short blocks. Don't worry if you don't understand everything. Listen, repeat and come back tomorrow. You will be surprised!",
-     "translation_es": "Bienvenidos al curso. Me llamo Ana Rojas. Soy investigadora en una universidad de Chillán. En los próximos cuarenta días van a leer, escuchar y hablar sobre investigación. Cada día hay seis bloques cortos. No se preocupen si no entienden todo. Escuchen, repitan y vuelvan mañana. ¡Se van a sorprender!",
+     "transcript": "Welcome to level B1. My name is Ana Rojas. I am a researcher at a university in Chillán. In the next chapters, you are going to read, listen and speak about research. Every chapter has six short blocks. Don't worry if you don't understand everything. Listen, repeat and come back tomorrow. You will be surprised!",
+     "translation_es": "Bienvenidos al nivel B1. Me llamo Ana Rojas. Soy investigadora en una universidad de Chillán. En los próximos capítulos van a leer, escuchar y hablar sobre investigación. Cada capítulo tiene seis bloques cortos. No se preocupen si no entienden todo. Escuchen, repitan y vuelvan mañana. ¡Se van a sorprender!",
      "questions": [
       {
        "id": "q1",
@@ -568,20 +570,20 @@
       },
       {
        "id": "q2",
-       "prompt": "¿Cuántos días dura el plan siguiente?",
-       "label": "¿Cuántos días dura el plan siguiente?",
+       "prompt": "¿Cuántos bloques cortos tiene cada capítulo?",
+       "label": "¿Cuántos bloques cortos tiene cada capítulo?",
        "options": [
         {
          "id": "a",
-         "text": "20"
+         "text": "Cuatro"
         },
         {
          "id": "b",
-         "text": "30"
+         "text": "Cinco"
         },
         {
          "id": "c",
-         "text": "40"
+         "text": "Seis"
         }
        ],
        "answer": "c"
@@ -615,11 +617,13 @@
      "skill": "listening",
      "prompt": "Dictado breve de una oración del audio.",
      "audio": {
-      "text": "Every day there are six short blocks.",
+      "text": "Every chapter has six short blocks.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
-     "answer": "Every day there are six short blocks."
+     "answer": "Every chapter has six short blocks."
     }
    ]
   },
@@ -629,7 +633,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Back home",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B20-RR"
    ],
@@ -739,7 +743,7 @@
      "type": "oral",
      "role": "practice",
      "skill": "speaking",
-     "prompt": "Presentación final (60–120 s): preséntate, describe tu rutina, cuenta un viaje o un fin de semana pasado y di qué vas a hacer en el plan de 40 días.",
+     "prompt": "Presentación final (60–120 s): preséntate, describe tu rutina, cuenta un viaje o un fin de semana pasado y di qué vas a hacer en el nivel B1.",
      "min_seconds": 60,
      "max_seconds": 150,
      "checks": [
@@ -772,7 +776,7 @@
         "called",
         "plan"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -814,7 +818,7 @@
      "type": "open_text",
      "role": "practice",
      "skill": "writing",
-     "prompt": "Escribe 60–100 palabras: quién eres, qué hiciste en estos 20 días y qué vas a hacer en el plan de 40 días.",
+     "prompt": "Escribe 60–100 palabras: quién eres, qué aprendiste en el nivel A2 y qué vas a hacer en el nivel B1.",
      "min_words": 50,
      "max_words": 120,
      "checks": [
@@ -847,7 +851,7 @@
         "called",
         "plan"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -867,6 +871,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

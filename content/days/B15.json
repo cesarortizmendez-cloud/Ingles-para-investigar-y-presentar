@@ -1,9 +1,9 @@
 {
  "id": "B15",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Repaso unidad 3: viajar y moverme",
+ "title": "Repaso: viajar y moverme",
  "day": 15,
  "week": 3,
  "day_type": "repaso",
@@ -73,7 +73,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) What time do I [[1]]?  (2) Is there a room [[2]] for tonight?  (3) There is a [[3]] with the shower.  (4) The flight is [[4]] one hour.  (5) There is a café on the [[5]].  (6) [[6]] for two blocks.",
      "gaps": {
       "1": {
@@ -188,7 +188,7 @@
    "kind": "gramatica",
    "minutes": 15,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -196,7 +196,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) There [[1]] any taxis at night.  (2) How much [[2]] these shoes?  (3) Look! The plane is [[3]] now. (arrive)",
      "gaps": {
       "1": {
@@ -225,7 +225,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Would you like a coffee? Yes, [[1]].",
      "gaps": {
       "1": {
@@ -347,9 +347,36 @@
      "audio": {
       "text": "Excuse me, I'm looking for the train station. Is it far? No, it's near. Go straight on this street and turn right at the pharmacy. The station is next to a big supermarket. How much is a ticket to the airport? I think it's about ten dollars. Thank you! My flight is leaving at six, so I am in a hurry.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Viajera",
+        "gender": "f",
+        "text": "Excuse me, I'm looking for the train station. Is it far?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "No, it's near. Go straight on this street and turn right at the pharmacy. The station is next to a big supermarket."
+       },
+       {
+        "speaker": "Viajera",
+        "gender": "f",
+        "text": "How much is a ticket to the airport?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "I think it's about ten dollars."
+       },
+       {
+        "speaker": "Viajera",
+        "gender": "f",
+        "text": "Thank you! My flight is leaving at six, so I am in a hurry."
+       }
+      ]
      },
-     "transcript": "Excuse me, I'm looking for the train station. Is it far? No, it's near. Go straight on this street and turn right at the pharmacy. The station is next to a big supermarket. How much is a ticket to the airport? I think it's about ten dollars. Thank you! My flight is leaving at six, so I am in a hurry.",
+     "transcript": "Viajera: Excuse me, I'm looking for the train station. Is it far?\nTomás: No, it's near. Go straight on this street and turn right at the pharmacy. The station is next to a big supermarket.\nViajera: How much is a ticket to the airport?\nTomás: I think it's about ten dollars.\nViajera: Thank you! My flight is leaving at six, so I am in a hurry.",
      "translation_es": "Disculpe, estoy buscando la estación de tren. ¿Está lejos? No, está cerca. Siga derecho por esta calle y doble a la derecha en la farmacia. La estación está al lado de un supermercado grande. ¿Cuánto cuesta un pasaje al aeropuerto? Creo que unos diez dólares. ¡Gracias! Mi vuelo sale a las seis, así que estoy apurado.",
      "questions": [
       {
@@ -423,7 +450,9 @@
      "audio": {
       "text": "Go straight on this street and turn right at the pharmacy.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "Go straight on this street and turn right at the pharmacy."
     }
@@ -435,7 +464,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Tomás's travel notes",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B15-RR"
    ],
@@ -578,7 +607,7 @@
         "receipt",
         "password"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -632,7 +661,7 @@
         "receipt",
         "password"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -652,6 +681,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

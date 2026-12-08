@@ -1,13 +1,13 @@
 {
  "id": "B03",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Países, nacionalidades e idiomas",
  "day": 3,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas de países, nacionalidades e idiomas, y aprendes a usar a/an, los plurales y this/that/these/those.",
+ "intro": "En este capítulo hablas de países, nacionalidades e idiomas, y aprendes a usar a/an, los plurales y this/that/these/those.",
  "objectives": [
   {
    "id": "B03-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B03-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "country",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Chile is a long [[1]].  (2) I [[2]] Spanish and a little English.  (3) This is my [[3]] book.  (4) Where are you [[4]]?  (5) These students are from all over the [[5]].  (6) This [[6]] shows the city.",
      "gaps": {
       "1": {
@@ -601,7 +601,7 @@
         "these",
         "those"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -625,7 +625,9 @@
      "audio": {
       "text": "Hi, I am Mei. I am from China. I speak Chinese and English. This is Carlos. He is from Mexico. He speaks Spanish. And those two people are Anna and Paul. They are from Germany. We are all students in the same English class.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mei",
+      "gender": "f"
      },
      "transcript": "Hi, I am Mei. I am from China. I speak Chinese and English. This is Carlos. He is from Mexico. He speaks Spanish. And those two people are Anna and Paul. They are from Germany. We are all students in the same English class.",
      "translation_es": "Hola, soy Mei. Soy de China. Hablo chino e inglés. Él es Carlos. Es de México. Habla español. Y esas dos personas son Anna y Paul. Son de Alemania. Todos somos estudiantes de la misma clase de inglés.",
@@ -701,7 +703,9 @@
      "audio": {
       "text": "We are all students in the same English class.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mei",
+      "gender": "f"
      },
      "answer": "We are all students in the same English class."
     }
@@ -713,7 +717,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: A class of many countries",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B03-RR"
    ],
@@ -845,7 +849,7 @@
         "map",
         "capital"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -886,7 +890,7 @@
         "map",
         "capital"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -896,7 +900,7 @@
         "these",
         "those"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -915,6 +919,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

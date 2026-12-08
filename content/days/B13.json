@@ -1,13 +1,13 @@
 {
  "id": "B13",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "En el aeropuerto y en el transporte",
  "day": 13,
  "week": 3,
  "day_type": "aprendizaje",
- "intro": "Hoy viajas: vocabulario de aeropuerto, tren y estación, y el presente continuo para decir lo que está pasando ahora (I am waiting).",
+ "intro": "En este capítulo viajas: vocabulario de aeropuerto, tren y estación, y el presente continuo para decir lo que está pasando ahora (I am waiting).",
  "objectives": [
   {
    "id": "B13-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B13-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "flight",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Can I see your [[1]], please?  (2) I have a train [[2]] to New York.  (3) Here is my [[3]].  (4) We need to [[4]] two hours before.  (5) The flight is [[5]] one hour.  (6) The [[6]] is very fast.",
      "gaps": {
       "1": {
@@ -597,7 +597,7 @@
        "any_of": [
         "ing"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -621,7 +621,9 @@
      "audio": {
       "text": "Attention, please. Flight 845 to Miami is now boarding at gate 22. Passengers, please have your passport and boarding pass ready. Flight 312 to Chicago is delayed. The new departure time is 4:30. We are sorry for the delay. Thank you for flying with us.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Altavoz",
+      "gender": "f"
      },
      "transcript": "Attention, please. Flight 845 to Miami is now boarding at gate 22. Passengers, please have your passport and boarding pass ready. Flight 312 to Chicago is delayed. The new departure time is 4:30. We are sorry for the delay. Thank you for flying with us.",
      "translation_es": "Atención, por favor. El vuelo 845 a Miami está embarcando ahora en la puerta 22. Pasajeros, tengan listos su pasaporte y su tarjeta de embarque. El vuelo 312 a Chicago está atrasado. La nueva hora de salida es 4:30. Lamentamos el atraso. Gracias por volar con nosotros.",
@@ -697,7 +699,9 @@
      "audio": {
       "text": "Flight 312 to Chicago is delayed.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Altavoz",
+      "gender": "f"
      },
      "answer": "Flight 312 to Chicago is delayed."
     }
@@ -709,7 +713,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: A trip to New York",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B13-RR"
    ],
@@ -840,7 +844,7 @@
         "train",
         "station"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -881,14 +885,14 @@
         "train",
         "station"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
        "any_of": [
         "ing"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -907,6 +911,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

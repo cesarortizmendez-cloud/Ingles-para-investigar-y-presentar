@@ -134,7 +134,7 @@
    "day": 5,
    "code": "B05",
    "week": 1,
-   "title": "Repaso unidad 1: me presento",
+   "title": "Repaso: me presento",
    "type": "repaso"
   },
   {
@@ -169,7 +169,7 @@
    "day": 10,
    "code": "B10",
    "week": 2,
-   "title": "Repaso unidad 2: mi día a día",
+   "title": "Repaso: mi día a día",
    "type": "repaso"
   },
   {
@@ -204,7 +204,7 @@
    "day": 15,
    "code": "B15",
    "week": 3,
-   "title": "Repaso unidad 3: viajar y moverme",
+   "title": "Repaso: viajar y moverme",
    "type": "repaso"
   },
   {
@@ -239,7 +239,7 @@
    "day": 20,
    "code": "B20",
    "week": 4,
-   "title": "Prueba de salida: listo para el plan de 40 días",
+   "title": "Repaso final del nivel A2",
    "type": "final"
   }
  ]

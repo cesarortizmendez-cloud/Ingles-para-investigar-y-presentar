@@ -1,7 +1,16 @@
-# Inglés para investigar y presentar
+# Inglés gratis
 
-Aplicación Django para adultos chilenos hispanohablantes (base aproximada B1) que necesitan leer publicaciones
-científicas y presentar investigación en ámbitos comercial, industrial e informático.
+Aplicación Django para aprender inglés gratis **desde cero hasta el nivel avanzado C1, paso a paso**, pensada para
+quienes pasaron por muchos cursos y todavía no logran leer ni hablar (en especial profesores e ingenieros).
+
+- **Capítulos por nivel** (`content/niveles.json`): A1 (10), A2 (17), B1 (15), B2 (20) y C1 (en preparación).
+  Cada capítulo tiene vocabulario, gramática, escucha, lectura, habla y escritura. Se aprueba con el 80 % de los
+  ejercicios respondidos y el 70 % de aciertos en el primer intento (`curriculum/course_map.py`).
+- **Avance y puntaje** de cada alumno; pruebas de nivel con puntaje estimado tipo TOEIC (10–990) y nivel MCER.
+- **Cursos con código**: el alumno se registra con nombre, RUT y el código que le da su profesor/a.
+- **Certificado de avance en PDF** (reportlab) con código y QR de verificación pública (`/certificado/verificar/`).
+- **Panel del profesor** (`/panel/`, cuentas de staff): filtros por curso, RUT y nombre, detalle por alumno,
+  exportación a Excel (CSV), creación de cursos y anulación de certificados.
 
 - Requisitos pedagógicos: [`docs/ESPECIFICACION.md`](docs/ESPECIFICACION.md) (v1.0, C. Ortiz)
 - Arquitectura y decisiones: [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md)
@@ -26,7 +35,6 @@ pip install -r requirements.txt
 # Desarrollo local sin variables: DEBUG=1 usa SQLite y una clave de desarrollo
 set DJANGO_DEBUG=1            # PowerShell: $env:DJANGO_DEBUG="1"   ·   bash: export DJANGO_DEBUG=1
 
-python manage.py makemigrations accounts curriculum activities voice review assessment
 python manage.py migrate
 python manage.py validate_content      # revisa el contrato editorial de content/
 python manage.py import_content        # carga C01, C11 y el diagnóstico DX01
@@ -34,8 +42,6 @@ python manage.py createsuperuser       # acceso a /admin/ (edición de contenido
 python manage.py runserver
 ```
 
-> Las migraciones no vienen generadas porque este incremento se escribió en un entorno sin Django instalado.
-> Genérelas una vez con el comando de arriba y súbalas al repositorio junto con el resto.
 
 ## Pruebas
 

@@ -1,13 +1,13 @@
 {
  "id": "D31",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Causa y efecto: because, due to, therefore, as a result",
  "day": 31,
  "week": 5,
  "day_type": "aprendizaje",
- "intro": "Hoy explicas por qué ocurre algo y qué consecuencias tiene, con los conectores más usados en textos técnicos.",
+ "intro": "En este capítulo explicas por qué ocurre algo y qué consecuencias tiene, con los conectores más usados en textos técnicos.",
  "objectives": [
   {
    "id": "D31-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D31-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "due to",
@@ -341,7 +341,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Costs rose [[1]] the cold weather.  (2) [[2]], the schedule should change.  (3) [[3]], costs fell by eight percent.  (4) The [[4]] on workers was positive.  (5) One [[5]] is higher energy use.  (6) The [[6]] were about eight percent.",
      "gaps": {
       "1": {
@@ -592,7 +592,7 @@
         "results in",
         "thus"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -616,7 +616,9 @@
      "audio": {
       "text": "In the pilot test, part of the work moved from the night shift to the day shift. As a result, energy use per unit fell by eight percent. The savings were due to two factors: warmer hours and more experienced operators. Therefore, we recommend the new schedule.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "In the pilot test, part of the work moved from the night shift to the day shift. As a result, energy use per unit fell by eight percent. The savings were due to two factors: warmer hours and more experienced operators. Therefore, we recommend the new schedule.",
      "translation_es": "En la prueba piloto, parte del trabajo se trasladó del turno de noche al de día. Como resultado, el uso de energía por unidad bajó un ocho por ciento. El ahorro se debió a dos factores: horas más cálidas y operarios con más experiencia. Por lo tanto, recomendamos la nueva programación.",
@@ -684,7 +686,9 @@
      "audio": {
       "text": "As a result, energy use per unit fell by eight percent.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "As a result, energy use per unit fell by eight percent."
     }
@@ -696,7 +700,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Pilot test results",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D31-RR"
    ],
@@ -816,7 +820,7 @@
         "thus",
         "savings"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -857,7 +861,7 @@
         "thus",
         "savings"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -870,7 +874,7 @@
         "results in",
         "thus"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -889,6 +893,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

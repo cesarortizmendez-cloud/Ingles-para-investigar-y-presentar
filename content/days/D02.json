@@ -1,13 +1,13 @@
 {
  "id": "D02",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Lo que hago cada semana",
  "day": 2,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas de tu trabajo habitual con el presente simple y aprendes la -s de la tercera persona (she works).",
+ "intro": "En este capítulo hablas de tu trabajo habitual con el presente simple y aprendes la -s de la tercera persona (she works).",
  "objectives": [
   {
    "id": "D02-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D02-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "teach",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) I [[1]] statistics on Mondays.  (2) Each [[2]] writes a short report.  (3) I [[3]] two master's students.  (4) We have a team [[4]] every Friday.  (5) She visits a factory [[5]].  (6) This [[6]] is about energy efficiency.",
      "gaps": {
       "1": {
@@ -606,7 +606,7 @@
         "analyses",
         "supervises"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -630,7 +630,9 @@
      "audio": {
       "text": "I am Mark. I teach two courses at my university in Boston. On Mondays and Wednesdays I teach. On Tuesdays I usually analyse data. Every Friday the team has a meeting. I also supervise three students.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "transcript": "I am Mark. I teach two courses at my university in Boston. On Mondays and Wednesdays I teach. On Tuesdays I usually analyse data. Every Friday the team has a meeting. I also supervise three students.",
      "translation_es": "Soy Mark. Dicto dos cursos en mi universidad en Boston. Los lunes y miércoles hago clases. Los martes normalmente analizo datos. Cada viernes el equipo tiene una reunión. También dirijo a tres estudiantes.",
@@ -706,7 +708,9 @@
      "audio": {
       "text": "Every Friday the team has a meeting.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "answer": "Every Friday the team has a meeting."
     }
@@ -718,7 +722,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Ana's week",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D02-RR"
    ],
@@ -850,7 +854,7 @@
         "every week",
         "paper"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -891,7 +895,7 @@
         "every week",
         "paper"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -904,7 +908,7 @@
         "analyses",
         "supervises"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -923,6 +927,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

@@ -1,13 +1,13 @@
 {
  "id": "D12",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Experiencia y resultados: present perfect",
  "day": 12,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy usas el present perfect (have done) para hablar de experiencia y de resultados que importan ahora.",
+ "intro": "En este capítulo usas el present perfect (have done) para hablar de experiencia y de resultados que importan ahora.",
  "objectives": [
   {
    "id": "D12-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D12-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "so far",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] we have collected six months of data.  (2) We haven't published the results [[2]].  (3) I have [[3]] been to Boston.  (4) Diego has to [[4]] his thesis.  (5) The [[5]] is in Boston.  (6) I have [[6]] in logistics.",
      "gaps": {
       "1": {
@@ -600,7 +600,7 @@
         "never",
         "yet"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -624,9 +624,31 @@
      "audio": {
       "text": "Have you ever presented at an international conference? No, I haven't. This will be my first time. I have presented in Chile many times, but never in English. Have you finished the paper yet? Not yet. We have already written the method section.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Mark",
+        "gender": "m",
+        "text": "Have you ever presented at an international conference?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "No, I haven't. This will be my first time. I have presented in Chile many times, but never in English."
+       },
+       {
+        "speaker": "Mark",
+        "gender": "m",
+        "text": "Have you finished the paper yet?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "Not yet. We have already written the method section."
+       }
+      ]
      },
-     "transcript": "Have you ever presented at an international conference? No, I haven't. This will be my first time. I have presented in Chile many times, but never in English. Have you finished the paper yet? Not yet. We have already written the method section.",
+     "transcript": "Mark: Have you ever presented at an international conference?\nAna: No, I haven't. This will be my first time. I have presented in Chile many times, but never in English.\nMark: Have you finished the paper yet?\nAna: Not yet. We have already written the method section.",
      "translation_es": "¿Alguna vez has presentado en un congreso internacional? No. Será mi primera vez. He presentado en Chile muchas veces, pero nunca en inglés. ¿Ya terminaste el artículo? Todavía no. Ya hemos escrito la sección de método.",
      "questions": [
       {
@@ -693,7 +715,9 @@
      "audio": {
       "text": "We have already written the method section.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "We have already written the method section."
     }
@@ -705,7 +729,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Progress so far",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D12-RR"
    ],
@@ -824,7 +848,7 @@
         "recently",
         "achieve"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -865,7 +889,7 @@
         "recently",
         "achieve"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -877,7 +901,7 @@
         "never",
         "yet"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -896,6 +920,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

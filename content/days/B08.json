@@ -1,13 +1,13 @@
 {
  "id": "B08",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Comida, bebida y el restaurante",
  "day": 8,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy aprendes a pedir en un restaurante con cortesía (I'd like…, Can I have…?) y a usar some/any con cosas contables e incontables.",
+ "intro": "En este capítulo aprendes a pedir en un restaurante con cortesía (I'd like…, Can I have…?) y a usar some/any con cosas contables e incontables.",
  "objectives": [
   {
    "id": "B08-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B08-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "menu",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Can we see the [[1]], please?  (2) A glass of [[2]], please.  (3) The [[3]] is very good here.  (4) I want a green [[4]].  (5) Is there any [[5]]?  (6) This soup is [[6]].",
      "gaps": {
       "1": {
@@ -600,7 +600,7 @@
         "i would like",
         "can i have"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -622,17 +622,59 @@
      "skill": "listening",
      "prompt": "En el restaurante: escucha sin leer y responde.",
      "audio": {
-      "text": "Good evening. Are you ready to order? Yes. I'd like the chicken with rice, please. And for you? Can I have a green salad and some bread? Of course. Anything to drink? Two glasses of water, please. Thank you. Later: Excuse me, can we have the bill, please?",
+      "text": "Good evening. Are you ready to order? Yes. I'd like the chicken with rice, please. And for you? Can I have a green salad and some bread? Of course. Anything to drink? Two glasses of water, please. Thank you. Excuse me, can we have the bill, please?",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Mesero",
+        "gender": "m",
+        "text": "Good evening. Are you ready to order?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes. I'd like the chicken with rice, please."
+       },
+       {
+        "speaker": "Mesero",
+        "gender": "m",
+        "text": "And for you?"
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Can I have a green salad and some bread?"
+       },
+       {
+        "speaker": "Mesero",
+        "gender": "m",
+        "text": "Of course. Anything to drink?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Two glasses of water, please."
+       },
+       {
+        "speaker": "Mesero",
+        "gender": "m",
+        "text": "Thank you."
+       },
+       {
+        "speaker": "Linda",
+        "gender": "f",
+        "text": "Excuse me, can we have the bill, please?"
+       }
+      ]
      },
-     "transcript": "Good evening. Are you ready to order? Yes. I'd like the chicken with rice, please. And for you? Can I have a green salad and some bread? Of course. Anything to drink? Two glasses of water, please. Thank you. Later: Excuse me, can we have the bill, please?",
-     "translation_es": "Buenas noches. ¿Están listos para pedir? Sí. Quisiera el pollo con arroz, por favor. ¿Y usted? ¿Me trae una ensalada verde y pan? Por supuesto. ¿Algo para tomar? Dos vasos de agua, por favor. Gracias. Más tarde: Disculpe, ¿nos trae la cuenta, por favor?",
+     "transcript": "Mesero: Good evening. Are you ready to order?\nTomás: Yes. I'd like the chicken with rice, please.\nMesero: And for you?\nLinda: Can I have a green salad and some bread?\nMesero: Of course. Anything to drink?\nTomás: Two glasses of water, please.\nMesero: Thank you.\nLinda: Excuse me, can we have the bill, please?",
+     "translation_es": "Buenas noches. ¿Están listos para pedir? Sí. Quisiera el pollo con arroz, por favor. ¿Y usted? ¿Me trae una ensalada verde y pan? Por supuesto. ¿Algo para tomar? Dos vasos de agua, por favor. Gracias. (Más tarde) Disculpe, ¿nos trae la cuenta, por favor?",
      "questions": [
       {
        "id": "q1",
-       "prompt": "¿Qué pide la primera persona?",
-       "label": "¿Qué pide la primera persona?",
+       "prompt": "¿Qué pide Tomás?",
+       "label": "¿Qué pide Tomás?",
        "options": [
         {
          "id": "a",
@@ -701,7 +743,9 @@
      "audio": {
       "text": "I'd like the chicken with rice, please.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "I'd like the chicken with rice, please."
     }
@@ -713,7 +757,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: A Sunday lunch",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B08-RR"
    ],
@@ -846,7 +890,7 @@
         "can I have",
         "delicious"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -887,7 +931,7 @@
         "can I have",
         "delicious"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -896,7 +940,7 @@
         "i would like",
         "can i have"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -915,6 +959,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

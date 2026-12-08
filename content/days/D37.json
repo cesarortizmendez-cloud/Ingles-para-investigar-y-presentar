@@ -1,13 +1,13 @@
 {
  "id": "D37",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Explicar un gráfico en voz alta",
  "day": 37,
  "week": 6,
  "day_type": "aprendizaje",
- "intro": "Hoy practicas el momento más importante de una charla científica: explicar un gráfico de forma clara y ordenada.",
+ "intro": "En este capítulo practicas el momento más importante de una charla científica: explicar un gráfico de forma clara y ordenada.",
  "objectives": [
   {
    "id": "D37-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D37-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "horizontal axis",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) The [[1]] shows the months.  (2) This [[2]] compares the shifts.  (3) The [[3]] shows the trend.  (4) The blue line will [[4]] the night shift.  (5) Please [[5]] the peak in July.  (6) [[6]] you can see the day shift.",
      "gaps": {
       "1": {
@@ -583,7 +583,7 @@
         "in other words",
         "represents"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -607,7 +607,9 @@
      "audio": {
       "text": "This line graph shows monthly energy use in the three sawmills. The horizontal axis shows the months, and the vertical axis shows kilowatt hours. As you can see, energy use rises sharply in May and reaches a peak in July. In other words, winter is the critical period.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "This line graph shows monthly energy use in the three sawmills. The horizontal axis shows the months, and the vertical axis shows kilowatt hours. As you can see, energy use rises sharply in May and reaches a peak in July. In other words, winter is the critical period.",
      "translation_es": "Este gráfico de líneas muestra el uso mensual de energía en los tres aserraderos. El eje horizontal muestra los meses y el eje vertical muestra los kilovatios hora. Como pueden ver, el uso de energía sube bruscamente en mayo y alcanza su máximo en julio. En otras palabras, el invierno es el período crítico.",
@@ -671,7 +673,9 @@
      "audio": {
       "text": "In other words, winter is the critical period.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "In other words, winter is the critical period."
     }
@@ -683,7 +687,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Script for Figure 3",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D37-RR"
    ],
@@ -802,7 +806,7 @@
         "striking",
         "on the left"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -822,7 +826,7 @@
      "type": "open_text",
      "role": "practice",
      "skill": "writing",
-     "prompt": "Escribe el guion (50–90 palabras) para explicar un gráfico de tu área, con los 4 pasos de hoy.",
+     "prompt": "Escribe el guion (50–90 palabras) para explicar un gráfico de tu área, con los 4 pasos de este capítulo.",
      "min_words": 45,
      "max_words": 100,
      "checks": [
@@ -843,7 +847,7 @@
         "striking",
         "on the left"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -854,7 +858,7 @@
         "in other words",
         "represents"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -873,6 +877,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

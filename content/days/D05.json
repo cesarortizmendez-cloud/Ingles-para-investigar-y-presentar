@@ -1,13 +1,13 @@
 {
  "id": "D05",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Números, cantidades y datos",
  "day": 5,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy aprendes a decir y entender números, porcentajes y cantidades, y a usar there is / there are.",
+ "intro": "En este capítulo aprendes a decir y entender números, porcentajes y cantidades, y a usar there is / there are.",
  "objectives": [
   {
    "id": "D05-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D05-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "there are",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] three factories in the study.  (2) Energy use fell by ten [[2]].  (3) The [[3]] cost is high.  (4) Each machine works ten hours [[4]].  (5) The [[5]] workers is small.  (6) The value is three [[6]] five.",
      "gaps": {
       "1": {
@@ -594,7 +594,7 @@
         "there is",
         "there are"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -618,7 +618,9 @@
      "audio": {
       "text": "There are three factories in our sample. In total there are about forty workers. Each machine works ten hours per day. The average energy use is twelve point five kilowatt hours per machine. Energy use fell by fifteen percent in one factory.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "There are three factories in our sample. In total there are about forty workers. Each machine works ten hours per day. The average energy use is twelve point five kilowatt hours per machine. Energy use fell by fifteen percent in one factory.",
      "translation_es": "Hay tres fábricas en nuestra muestra. En total hay unos cuarenta trabajadores. Cada máquina funciona diez horas por día. El uso promedio de energía es de doce coma cinco kilovatios hora por máquina. El uso de energía bajó un quince por ciento en una fábrica.",
@@ -697,7 +699,9 @@
      "audio": {
       "text": "Each machine works ten hours per day.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Each machine works ten hours per day."
     }
@@ -709,7 +713,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: The sample",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D05-RR"
    ],
@@ -842,7 +846,7 @@
         "thousand",
         "half"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "model": {
@@ -888,7 +892,7 @@
         "thousand",
         "half"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -896,7 +900,7 @@
         "there is",
         "there are"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -915,6 +919,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

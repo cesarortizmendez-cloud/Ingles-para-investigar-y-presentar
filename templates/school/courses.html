@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Cursos · Panel{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{% url 'panel' %}">Panel</a> › Cursos</p>
+<h1>Cursos y códigos de inscripción</h1>
+<p class="muted">Crea un curso y entrega su código a tus alumnos: lo escriben al crear su cuenta (o en su perfil). También puedes compartir el enlace de inscripción, que trae el código ya escrito.</p>
+
+<div class="table-wrap"><table class="table">
+  <thead><tr><th>Curso</th><th>Código</th><th>Alumnos</th><th>Inscripciones</th><th>Enlace de inscripción</th></tr></thead>
+  <tbody>
+  {% for row in courses %}
+    <tr><td><a href="{% url 'panel' %}?curso={{ row.c.pk }}"><strong>{{ row.c.name }}</strong></a>{% if row.c.description %}<br><span class="small muted">{{ row.c.description }}</span>{% endif %}</td>
+      <td class="mono big-code">{{ row.c.code }}</td><td>{{ row.n }}</td>
+      <td><form method="post" action="{% url 'course_toggle' row.c.pk %}" class="inline-form">{% csrf_token %}
+        {% if row.c.active %}<span class="tag conf-alta">abiertas</span> <button type="submit" class="small ghost">Cerrar</button>{% else %}<span class="tag tag-warn">cerradas</span> <button type="submit" class="small ghost">Abrir</button>{% endif %}</form></td>
+      <td class="small"><input class="copy-field" value="{{ row.url }}" readonly onclick="this.select()"></td></tr>
+  {% empty %}
+    <tr><td colspan="5" class="muted">Todavía no hay cursos. Crea el primero abajo.</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+
+<section class="card card-accent">
+  <h2>Nuevo curso</h2>
+  <form method="post" class="form narrow">{% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Crear curso</button>
+  </form>
+</section>
+{% endblock %}

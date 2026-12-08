@@ -38,7 +38,8 @@ class RememberSessionTests(TestCase):
         self.assertTrue(self.client.session.get_expire_at_browser_close())
 
     def test_signup_can_remember(self):
-        r = self.client.post(reverse("signup"), {"username": "nuevo", "password1": "Otra-clave-larga-987",
+        r = self.client.post(reverse("signup"), {"full_name": "Nuevo Alumno", "rut": "12.345.678-5",
+                                                 "password1": "Otra-clave-larga-987",
                                                  "password2": "Otra-clave-larga-987", "remember": "on"})
         self.assertEqual(r.status_code, 302)
         self.assertFalse(self.client.session.get_expire_at_browser_close())

@@ -1,7 +1,7 @@
 {
  "id": "D34",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Grupos nominales: cómo leer «energy use reduction strategy»",
  "day": 34,
@@ -169,7 +169,7 @@
   {
    "id": "D34-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "energy use",
@@ -341,7 +341,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] is measured every hour.  (2) This is a small [[2]].  (3) Each [[3]] takes one minute.  (4) The solution is [[4]].  (5) This is a [[5]] study.  (6) [[6]] were interviewed.",
      "gaps": {
       "1": {
@@ -585,7 +585,7 @@
         "process",
         "schedule"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -609,7 +609,9 @@
      "audio": {
       "text": "Here are three titles. One: energy use reduction in small-scale sawmills. Two: a cost-effective production scheduling tool. Three: data collection methods for night-shift workers. Remember: the main noun is at the end.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "transcript": "Here are three titles. One: energy use reduction in small-scale sawmills. Two: a cost-effective production scheduling tool. Three: data collection methods for night-shift workers. Remember: the main noun is at the end.",
      "translation_es": "Aquí hay tres títulos. Uno: reducción del uso de energía en aserraderos de pequeña escala. Dos: una herramienta costo-eficiente de programación de la producción. Tres: métodos de recolección de datos para trabajadores del turno de noche. Recuerda: el sustantivo principal está al final.",
@@ -677,7 +679,9 @@
      "audio": {
       "text": "Remember: the main noun is at the end.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mark",
+      "gender": "m"
      },
      "answer": "Remember: the main noun is at the end."
     }
@@ -689,7 +693,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Title and keywords",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D34-RR"
    ],
@@ -812,7 +816,7 @@
         "small-scale",
         "night-shift workers"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -853,7 +857,7 @@
         "small-scale",
         "night-shift workers"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -866,7 +870,7 @@
         "process",
         "schedule"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -885,6 +889,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

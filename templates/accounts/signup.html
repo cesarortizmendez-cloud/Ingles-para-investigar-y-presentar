@@ -2,9 +2,11 @@
 {% block title %}Crear cuenta{% endblock %}
 {% block content %}
 <h1>Crear cuenta</h1>
+<p class="muted">Es gratis. Ingresarás con tu RUT y tu contraseña. Si tu profesor/a te dio un código de curso, escríbelo para que pueda seguir tu avance.</p>
 <form method="post" class="form narrow">
   {% csrf_token %}
   {{ form.as_p }}
   <button type="submit">Crear cuenta</button>
 </form>
+<p>¿Ya tienes cuenta? <a href="{% url 'login' %}">Ingresar</a></p>
 {% endblock %}

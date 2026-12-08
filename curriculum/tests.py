@@ -234,8 +234,21 @@ class ContentVersioningTests(TestCase):
             publish_version(data)
 
 
+def _complete(user, code, score=1.0):
+    """Registra un intento correcto en cada ejercicio de un capítulo (para simular avance)."""
+    pkg = ContentPackage.objects.get(code=code, is_current=True)
+    for lsn in pkg.data["lessons"]:
+        for a in lsn["activities"]:
+            Attempt.objects.create(user=user, package=pkg, chapter_code=code, lesson_id=lsn["id"],
+                                   activity_id=a["id"], activity_type=a["type"], status="corregido", score=score,
+                                   correct=score >= 0.7, response={"text": "x"})
+    return pkg
+
+
 @override_settings(**STATIC)
-class Plan40Tests(TestCase):
+class ChapterTests(TestCase):
+    """Inglés gratis: niveles A1 → C1 con capítulos con nombre, sin días ni calendario."""
+
     @classmethod
     def setUpTestData(cls):
         import_directory()
@@ -244,164 +257,100 @@ class Plan40Tests(TestCase):
     def setUp(self):
         self.client.login(username="eva", password="clave-segura-789")
 
-    def test_calendar_start_and_day_pages(self):
-        self.assertEqual(ContentPackage.objects.filter(kind="day", is_current=True, code__startswith="D").count(), 40)
-        self.assertEqual(ContentPackage.objects.filter(kind="day", is_current=True, code__startswith="B").count(), 20)
-        r = self.client.get(reverse("plan_calendar"))
-        self.assertContains(r, "Comenzar el plan")
-        r = self.client.post(reverse("plan_start"), {"start": timezone.localdate().isoformat()})
-        self.assertRedirects(r, reverse("plan_day", args=[1]))
-        self.user.refresh_from_db()
-        self.assertEqual(self.user.profile.plan_start, timezone.localdate())
-        for n in (1, 7, 15, 40):
-            self.assertEqual(self.client.get(reverse("plan_day", args=[n])).status_code, 200, n)
-        self.assertEqual(self.client.get(reverse("plan_day", args=[41])).status_code, 404)
+    def test_menu_has_levels_and_named_chapters(self):
+        self.assertEqual(ContentPackage.objects.filter(kind="day", is_current=True).count(), 60)
+        r = self.client.get(reverse("catalog"))
+        for txt in ("Nivel A1 · Principiante", "Nivel A2 · Elemental", "Nivel B1 · Intermedio",
+                    "Nivel B2 · Intermedio alto", "Nivel C1 · Avanzado", "En preparación",
+                    "Hola: saludar y presentarte", "Tu presentación final", "Identidad académica",
+                    "Comenzar: capítulo 1 · Hola"):
+            self.assertContains(r, txt)
+        html = r.content.decode()
+        self.assertEqual(html.count('class="cm-item'), 62)
+        for bad in ("Día ", "40 días", "20 días", "calendario", "Plan 40", "Base 20"):
+            self.assertNotIn(bad, html)
+        self.assertRedirects(self.client.get("/ruta/"), reverse("catalog"), fetch_redirect_response=False)
 
-    def test_all_day_lessons_render(self):
+    def test_chapter_pages_and_lessons(self):
+        for code in ("B01", "B20", "D07", "D40", "C01", "C11"):
+            r = self.client.get(reverse("chapter", args=[code]))
+            self.assertEqual(r.status_code, 200, code)
+            self.assertContains(r, "Paso a paso")
+            self.assertNotContains(r, "Día ")
+        r = self.client.get(reverse("chapter", args=["B03"]))
+        self.assertContains(r, "Países, nacionalidades e idiomas")
+        self.assertContains(r, "capítulo 3 de 10 del nivel")
+        self.assertContains(r, reverse("chapter", args=["B04"]))
+        r = self.client.get(reverse("chapter", args=["B20"]))
+        self.assertContains(r, "Repaso final del nivel A2")
+        self.assertContains(r, reverse("chapter", args=["D01"]))   # el capítulo siguiente sigue el orden del menú
         for n in (1, 15, 21, 40):
             pkg = ContentPackage.objects.get(code=f"D{n:02d}", is_current=True)
             for lsn in pkg.data["lessons"]:
                 r = self.client.get(reverse("lesson", args=[pkg.code, lsn["id"]]))
                 self.assertEqual(r.status_code, 200, lsn["id"])
+                self.assertNotContains(r, "del día")
         r = self.client.get(reverse("lesson", args=["D15", "D15.2"]))
         self.assertContains(r, "is measured")
+        r = self.client.get(reverse("lesson", args=["D15", "D15.6"]))
+        self.assertContains(r, "Terminar: volver al capítulo 36")
+        self.assertEqual(self.client.get(reverse("chapter", args=["C05"])).status_code, 404)
+        self.assertEqual(self.client.get(reverse("chapter", args=["DX01"])).status_code, 404)
 
-    def test_answer_vocab_and_progress(self):
+    def test_old_day_urls_redirect_to_chapters(self):
+        self.assertRedirects(self.client.get("/plan/dia/5/"), reverse("chapter", args=["D05"]), fetch_redirect_response=False)
+        self.assertRedirects(self.client.get("/plan/base20/dia/3/"), reverse("chapter", args=["B03"]), fetch_redirect_response=False)
+        self.assertEqual(self.client.get("/plan/").status_code, 302)
+        self.assertEqual(self.client.get("/plan/dia/41/").status_code, 404)
+
+    def test_progress_and_score(self):
+        from curriculum import course_map
         pkg = ContentPackage.objects.get(code="D01", is_current=True)
         act = next(a for a in pkg.data["lessons"][0]["activities"] if a["type"] == "short_text")
         self.client.get(reverse("lesson", args=["D01", "D01.1"]))
         self.assertEqual(ReviewItem.objects.filter(user=self.user, kind="lexis", chapter_code="D01").count(), 12)
         self.client.post(reverse("activity_submit", args=[pkg.pk, act["id"]]), {"text": act["accept"][0]})
-        att = Attempt.objects.get(activity_id=act["id"])
-        self.assertTrue(att.correct)
-        r = self.client.get(reverse("plan_day", args=[1]))
-        self.assertContains(r, "1 de ")
-        self.assertEqual(self.client.get(reverse("review")).status_code, 200)
-        self.assertEqual(self.client.get(reverse("home")).status_code, 200)
+        self.assertTrue(Attempt.objects.get(activity_id=act["id"]).correct)
+        self.assertContains(self.client.get(reverse("chapter", args=["D01"])), "1 de ")
+        _complete(self.user, "B01")
+        _complete(self.user, "B02", score=0.5)   # todo respondido, pero con 50 %: no se aprueba
+        ov = course_map.overview(self.user)
+        a1 = ov["levels"][0]
+        self.assertEqual((a1["code"], a1["done"], a1["count"]), ("A1", 1, 10))
+        self.assertEqual(ov["done"], 1)
+        self.assertIsNone(ov["reached"])
+        self.assertEqual(ov["next"]["code"], "B02")       # sigue el que está en curso
+        for c in [f"B{i:02d}" for i in range(3, 11)]:
+            _complete(self.user, c)
+        ov = course_map.overview(self.user)
+        self.assertIsNone(ov["reached"])                  # cuenta el primer intento: B02 sigue sin aprobar
+        self.assertEqual(ov["next"]["code"], "B02")
+        Attempt.objects.filter(user=self.user, chapter_code="B02").delete()
+        _complete(self.user, "B02")
+        ov = course_map.overview(self.user)
+        self.assertEqual(ov["reached"], "A1")
+        self.assertEqual(ov["next"]["code"], "B11")
+        home = self.client.get(reverse("home"))
+        self.assertContains(home, "Abrir el capítulo 11")
+        self.assertContains(self.client.get(reverse("portfolio")), "Capítulo 1 · Hola")
+        self.assertContains(self.client.get(reverse("review")), "capítulo 11")
 
-
-@override_settings(**STATIC)
-class PlanPagesTests(TestCase):
-    @classmethod
-    def setUpTestData(cls):
-        import_directory()
-        cls.user = get_user_model().objects.create_user("leo", password="clave-segura-321")
-
-    def test_plan_pages_without_avatar(self):
-        self.client.login(username="leo", password="clave-segura-321")
-        for url in (reverse("home"), reverse("plan_calendar"), reverse("plan_day", args=[3])):
-            r = self.client.get(url)
-            self.assertEqual(r.status_code, 200)
-            self.assertNotContains(r, "data-avatar")
-            self.assertNotContains(r, "avatar.js")
-        r = self.client.get(reverse("plan_calendar"))
-        self.assertContains(r, 'class="ring"')
-        self.assertEqual(r.content.decode().count("<path "), 40)
-        r = self.client.get(reverse("plan_day", args=[3]))
-        self.assertContains(r, 'class="day-strip"')
-        self.assertContains(r, "Metas de hoy")
-        self.assertContains(r, "Tu día, paso a paso")
-
-    def test_sections_are_coordinated_with_plan(self):
-        """Inicio, ruta, repaso, diagnóstico, portafolio y perfil apuntan al plan y no tienen enlaces rotos."""
-        from accounts.models import get_profile
-        profile = get_profile(self.user)
-        profile.plan_start = timezone.localdate() - timedelta(days=4)
-        profile.save()
-        self.client.login(username="leo", password="clave-segura-321")
-        d1 = ContentPackage.objects.get(code="D01", is_current=True)
-        lsn = d1.data["lessons"][4]  # bloque de habla
-        self.client.get(reverse("lesson", args=["D01", lsn["id"]]))  # registra el día como abierto
-        act = next(a for a in lsn["activities"] if a["type"] in ("oral", "open_text"))
-        Attempt.objects.create(user=self.user, package=d1, chapter_code="D01", lesson_id=lsn["id"],
-                               activity_id=act["id"], activity_type=act["type"], status="pendiente_rubrica",
-                               response={"text": "I am a researcher."})
-        pages = {"home": reverse("home"), "plan": reverse("plan_calendar"), "ruta": reverse("catalog"),
-                 "repaso": reverse("review"), "diag": reverse("diagnostic"), "diag_res": reverse("diagnostic_result"),
-                 "portafolio": reverse("portfolio"), "perfil": reverse("profile")}
-        bodies = {}
+    def test_sections_link_without_broken_links(self):
+        _complete(self.user, "B01")
+        pages = {"home": reverse("home"), "capitulos": reverse("catalog"), "repaso": reverse("review"),
+                 "diag": reverse("diagnostic"), "diag_res": reverse("diagnostic_result"), "nivel": reverse("level_index"),
+                 "portafolio": reverse("portfolio"), "perfil": reverse("profile"), "certificado": reverse("certificate")}
         for name, url in pages.items():
             r = self.client.get(url)
             self.assertEqual(r.status_code, 200, name)
-            bodies[name] = r.content.decode()
-            for link in set(re.findall(r'href="(/(?:capitulo|plan|repaso|evaluacion|portafolio|ruta|diagnostico)[^"#]*)', bodies[name])):
+            body = r.content.decode()
+            self.assertNotIn("plan de 40", body.lower(), name)
+            self.assertNotIn("Plan 40", body, name)
+            for link in set(re.findall(r'href="(/(?:capitulo|capitulos|repaso|evaluacion|portafolio|nivel|diagnostico|certificado)[^"#]*)', body)):
+                if link.endswith("/pdf/"):
+                    continue
                 self.assertLess(self.client.get(link).status_code, 400, f"{name} → {link}")
-        day5 = reverse("plan_day", args=[5])
-        self.assertNotIn("/capitulo/D01/\"", bodies["home"])
-        self.assertIn(day5, bodies["home"])
-        self.assertIn("Plan intensivo de 40 días", bodies["ruta"])
-        self.assertIn("Plan base de 20 días", bodies["ruta"])
-        self.assertIn("estás aquí", bodies["ruta"])
-        self.assertIn(day5, bodies["repaso"])
-        self.assertIn("plan de 40 días", bodies["diag"])
-        self.assertIn("Día 1 · ", bodies["portafolio"])
-        self.assertIn("Inicio del plan intensivo de 40 días", bodies["perfil"])
-        self.assertNotIn("360 minutos semanales", bodies["perfil"])
-
-
-@override_settings(**STATIC)
-class Base20Tests(TestCase):
-    """Plan base de 20 días: calendario propio, días B01…B20 y avance separado del plan de 40."""
-
-    @classmethod
-    def setUpTestData(cls):
-        import_directory()
-        cls.user = get_user_model().objects.create_user("bea", password="clave-segura-321")
-
-    def setUp(self):
-        self.client.login(username="bea", password="clave-segura-321")
-
-    def test_start_calendar_and_day(self):
-        r = self.client.get(reverse("program_calendar", args=["base20"]))
-        self.assertContains(r, "Plan base de 20 días")
-        self.assertContains(r, "Elige tu día 1")
-        r = self.client.post(reverse("program_start", args=["base20"]), {"start": timezone.localdate().isoformat()})
-        self.assertRedirects(r, reverse("program_day", args=["base20", 1]))
-        from accounts.models import get_profile
-        profile = get_profile(self.user)
-        self.assertEqual(profile.base_start, timezone.localdate())
-        self.assertIsNone(profile.plan_start)  # el plan de 40 no se inicia solo
-        r = self.client.get(reverse("program_calendar", args=["base20"]))
-        self.assertEqual(r.content.decode().count("<path "), 20)
-        self.assertContains(r, "Unidad 4")
-        r = self.client.get(reverse("program_day", args=["base20", 3]))
-        self.assertContains(r, "Países, nacionalidades e idiomas")
-        self.assertContains(r, "/20")
-        self.assertContains(r, reverse("program_day", args=["base20", 4]))
-        lsn = ContentPackage.objects.get(code="B03", is_current=True).data["lessons"][0]["id"]
-        r = self.client.get(reverse("lesson", args=["B03", lsn]))
-        self.assertContains(r, "Plan base de 20 días")
-        self.assertContains(r, reverse("program_day", args=["base20", 3]))
-        self.assertEqual(self.client.get(reverse("program_day", args=["base20", 21])).status_code, 404)
-        self.assertEqual(self.client.get(reverse("program_calendar", args=["nada"])).status_code, 404)
-
-    def test_progress_is_separate_per_program(self):
-        from plan.services import progress_for
-        from curriculum.services import current_packages
-        pkg = ContentPackage.objects.get(code="B01", is_current=True)
-        for lsn in pkg.data["lessons"]:
-            for a in lsn["activities"]:
-                Attempt.objects.create(user=self.user, package=pkg, chapter_code="B01", lesson_id=lsn["id"],
-                                       activity_id=a["id"], activity_type=a["type"], status="calificado", score=1.0,
-                                       response={"text": "x"})
-        packages = current_packages()
-        self.assertTrue(progress_for(self.user, packages, "base20")[1]["done"])
-        self.assertFalse(progress_for(self.user, packages, "plan40").get(1, {}).get("done"))
-        r = self.client.get(reverse("portfolio"))
-        self.assertContains(r, "Base 20 · Día 1 · Hola")
-        r = self.client.get(reverse("home"))
-        self.assertContains(r, "Plan base de 20 días")
-        self.assertContains(r, "1</strong>/20 días completados")
-
-    def test_home_shows_base_ring_when_only_base_started(self):
-        from accounts.models import get_profile
-        profile = get_profile(self.user)
-        profile.base_start = timezone.localdate()
-        profile.save()
-        r = self.client.get(reverse("home"))
-        self.assertContains(r, "Tu camino al plan de 40 días")
-        self.assertEqual(r.content.decode().count("<path "), 20)
-        self.assertContains(r, reverse("program_day", args=["base20", 1]))
+            self.assertNotContains(r, "data-avatar")
 
 
 @override_settings(**STATIC)
@@ -426,9 +375,114 @@ class PronunciationTests(TestCase):
 
     def test_phrase_of_day_and_grammar_examples(self):
         self.client.login(username="pia", password="clave-segura-321")
-        html = self.client.get(reverse("program_day", args=["base20", 1])).content.decode()
+        html = self.client.get(reverse("chapter", args=["B01"])).content.decode()
         self.assertIn("data-speak-start", html)
         pkg = ContentPackage.objects.get(code="B01", is_current=True)
         gram = next(l for l in pkg.data["lessons"] if l["kind"] == "gramatica")
         html = self.client.get(reverse("lesson", args=["B01", gram["id"]])).content.decode()
         self.assertIn('data-speak data-text="I am Tomás. I&#x27;m from Chile."', html)
+
+
+@override_settings(**STATIC)
+class DialogueVoicesTests(TestCase):
+    """Diálogos con una voz por personaje: los turnos llegan al reproductor."""
+
+    @classmethod
+    def setUpTestData(cls):
+        import_directory()
+        cls.user = get_user_model().objects.create_user("teo", password="clave-segura-321")
+
+    def test_listening_dialogue_has_turns(self):
+        self.client.login(username="teo", password="clave-segura-321")
+        html = self.client.get(reverse("lesson", args=["B01", "B01.3"])).content.decode()
+        self.assertIn("data-turns=", html)
+        self.assertIn("&quot;speaker&quot;: &quot;Linda&quot;, &quot;gender&quot;: &quot;f&quot;", html)
+        self.assertIn("&quot;speaker&quot;: &quot;Tomás&quot;, &quot;gender&quot;: &quot;m&quot;", html)
+        self.assertIn("una voz por personaje", html)
+
+    def test_monologue_has_gender(self):
+        self.client.login(username="teo", password="clave-segura-321")
+        html = self.client.get(reverse("lesson", args=["D01", "D01.3"])).content.decode()
+        self.assertIn('data-gender="f"', html)   # Ana
+        html = self.client.get(reverse("lesson", args=["D02", "D02.3"])).content.decode()
+        self.assertIn('data-gender="m"', html)   # Mark
+
+
+@override_settings(**STATIC)
+class LevelTestsTests(TestCase):
+    """Escala MCER/TOEIC: prueba de ubicación, pruebas de salida, resultados e integración con la app."""
+
+    @classmethod
+    def setUpTestData(cls):
+        import_directory()
+        cls.user = get_user_model().objects.create_user("lia", password="clave-segura-321")
+
+    def setUp(self):
+        self.client.login(username="lia", password="clave-segura-321")
+
+    def _take(self, slug, correct=True):
+        from assessment.levels_service import load_bank
+        html = self.client.get(reverse("level_test", args=[slug])).content.decode()
+        ids = re.search(r'name="items" value="([^"]+)"', html).group(1).split(",")
+        by = load_bank()["by_id"]
+        data = {"items": ",".join(ids)}
+        for i in ids:
+            data[f"q-{i}"] = str(by[i]["answer"] if correct else (by[i]["answer"] + 1) % len(by[i]["options"]))
+        r = self.client.post(reverse("level_test", args=[slug]), data)
+        self.assertEqual(r.status_code, 302)
+        return r, ids
+
+    def test_level_page_and_scale(self):
+        r = self.client.get(reverse("level_index"))
+        self.assertContains(r, "Hacer la prueba de ubicación")
+        for txt in ("945 – 990", "785 – 940", "Intermedio alto", "Nivel A1 · Principiante", "Nivel B2 · Intermedio alto",
+                    "Prueba de nivel B2"):
+            self.assertContains(r, txt)
+        self.assertContains(self.client.get(reverse("home")), "Hacer la prueba de ubicación")
+
+    def test_placement_all_correct_is_c1(self):
+        r, ids = self._take("ubicacion", correct=True)
+        self.assertEqual(len(ids), 30)
+        from assessment.models import LevelResult
+        res = LevelResult.objects.get(user=self.user)
+        self.assertEqual((res.level, res.listening, res.reading), ("C1", 495, 495))
+        page = self.client.get(r["Location"])
+        self.assertContains(page, "Revisión de cada pregunta")
+        self.assertContains(page, "990")
+        home = self.client.get(reverse("home")).content.decode()
+        self.assertIn('<span class="lvl-badge lvl-c1">C1</span> <small>990/990</small>', home)
+        self.assertIn("Nivel B2", home)          # C1 aún en preparación: se recomienda B2
+
+    def test_placement_all_wrong_and_recommendation(self):
+        r, _ = self._take("ubicacion", correct=False)
+        page = self.client.get(r["Location"])
+        self.assertContains(page, "Inferior a A1")
+        self.assertContains(page, "Nivel A1 · Principiante")
+        self.assertContains(page, reverse("catalog") + "#nivel-A1")
+
+    def test_exit_test_reaches_target_and_avoids_repeats(self):
+        _, first = self._take("salida-base20", correct=True)
+        from assessment.models import LevelResult
+        res = LevelResult.objects.get(user=self.user, test="salida-base20")
+        self.assertEqual(res.level, "B1")                    # tope: no puede dar B2 sin preguntas B2
+        self.assertLessEqual(res.listening, 395)
+        page = self.client.get(reverse("level_result", args=[res.pk]))
+        self.assertContains(page, "Alcanzaste la meta de esta prueba")
+        html = self.client.get(reverse("level_test", args=["salida-base20"])).content.decode()
+        second = re.search(r'name="items" value="([^"]+)"', html).group(1).split(",")
+        self.assertLess(len(set(first) & set(second)), len(first))   # prioriza preguntas no vistas
+
+    def test_listening_has_voices_and_play_limit(self):
+        html = self.client.get(reverse("level_test", args=["ubicacion"])).content.decode()
+        self.assertIn('data-max-plays="2"', html)
+        self.assertIn("&quot;gender&quot;: &quot;f&quot;", html)
+        self.assertIn('class="blank"', html)
+
+    def test_other_users_result_is_private(self):
+        self._take("ubicacion")
+        from assessment.models import LevelResult
+        res = LevelResult.objects.get(user=self.user)
+        other = get_user_model().objects.create_user("otro", password="clave-segura-321")
+        self.client.logout()
+        self.client.login(username="otro", password="clave-segura-321")
+        self.assertEqual(self.client.get(reverse("level_result", args=[res.pk])).status_code, 404)

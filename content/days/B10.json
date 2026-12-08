@@ -1,9 +1,9 @@
 {
  "id": "B10",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Repaso unidad 2: mi día a día",
+ "title": "Repaso: mi día a día",
  "day": 10,
  "week": 2,
  "day_type": "repaso",
@@ -73,7 +73,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) We [[1]] eat at home.  (2) The [[2]] is nice today.  (3) I [[3]] at six o'clock.  (4) Concepción is [[4]] in winter.  (5) I [[5]] at six.  (6) Where do you [[6]]?",
      "gaps": {
       "1": {
@@ -188,7 +188,7 @@
    "kind": "gramatica",
    "minutes": 15,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -196,7 +196,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) What time [[1]] it? It's ten.  (2) He [[2]] TV in the evening. (watch)  (3) Would you like [[3]] coffee?",
      "gaps": {
       "1": {
@@ -224,7 +224,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) We [[1]] go to the cinema, maybe once a month. (a veces)",
      "gaps": {
       "1": {
@@ -347,9 +347,36 @@
      "audio": {
       "text": "Hi, Carmen! How are you? I'm fine. The children are at school. How is Boston? It's cold, but I like it. I get up early, I have classes every morning, and in the evening I study. Do you eat well? Yes, Linda cooks every day and the food is delicious. On Saturday I want to visit a museum.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Hi, Carmen! How are you?"
+       },
+       {
+        "speaker": "Carmen",
+        "gender": "f",
+        "text": "I'm fine. The children are at school. How is Boston?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "It's cold, but I like it. I get up early, I have classes every morning, and in the evening I study."
+       },
+       {
+        "speaker": "Carmen",
+        "gender": "f",
+        "text": "Do you eat well?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes, Linda cooks every day and the food is delicious. On Saturday I want to visit a museum."
+       }
+      ]
      },
-     "transcript": "Hi, Carmen! How are you? I'm fine. The children are at school. How is Boston? It's cold, but I like it. I get up early, I have classes every morning, and in the evening I study. Do you eat well? Yes, Linda cooks every day and the food is delicious. On Saturday I want to visit a museum.",
+     "transcript": "Tomás: Hi, Carmen! How are you?\nCarmen: I'm fine. The children are at school. How is Boston?\nTomás: It's cold, but I like it. I get up early, I have classes every morning, and in the evening I study.\nCarmen: Do you eat well?\nTomás: Yes, Linda cooks every day and the food is delicious. On Saturday I want to visit a museum.",
      "translation_es": "¡Hola, Carmen! ¿Cómo estás? Bien. Los niños están en el colegio. ¿Cómo está Boston? Hace frío, pero me gusta. Me levanto temprano, tengo clases todas las mañanas y en la tarde-noche estudio. ¿Comes bien? Sí, Linda cocina todos los días y la comida es deliciosa. El sábado quiero visitar un museo.",
      "questions": [
       {
@@ -423,7 +450,9 @@
      "audio": {
       "text": "Linda cooks every day and the food is delicious.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "Linda cooks every day and the food is delicious."
     }
@@ -435,7 +464,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: My week in Boston (a blog post)",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B10-RR"
    ],
@@ -579,7 +608,7 @@
         "free time",
         "often"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -633,7 +662,7 @@
         "free time",
         "often"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -653,6 +682,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

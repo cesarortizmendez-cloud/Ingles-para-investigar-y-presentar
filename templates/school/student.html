@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}{{ row.name }} · Panel{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{% url 'panel' %}">Panel</a>{% if row.course %} › <a href="{% url 'panel' %}?curso={{ row.course.pk }}">{{ row.course.name }}</a>{% endif %}</p>
+<h1>{{ row.name }}</h1>
+<p class="muted">{% if row.rut %}RUT {{ row.rut }} · {% endif %}{{ student.email|default:student.username }} · cuenta creada el {{ student.date_joined|date:"d-m-Y" }}{% if row.last %} · última actividad {{ row.last|date:"d-m-Y H:i" }}{% endif %}</p>
+
+<form method="post" action="{% url 'panel_student_course' student.pk %}" class="filters">{% csrf_token %}
+  <label>Curso
+    <select name="course"><option value="">Sin curso</option>
+      {% for c in courses %}<option value="{{ c.pk }}"{% if row.course.pk == c.pk %} selected{% endif %}>{{ c.name }} ({{ c.code }})</option>{% endfor %}
+    </select></label>
+  <button type="submit" class="ghost">Cambiar curso</button>
+</form>
+
+<section class="stats">
+  <div class="stat"><span class="muted small">Avance</span><div class="kpi">{{ ov.pct }}<small>%</small></div><span class="small muted">{{ ov.done }}/{{ ov.count }} capítulos</span></div>
+  <div class="stat"><span class="muted small">Puntaje de ejercicios</span><div class="kpi">{% if ov.avg is not None %}{{ ov.avg }}<small>%</small>{% else %}—{% endif %}</div></div>
+  <div class="stat"><span class="muted small">Nivel completado</span><div class="kpi">{% if ov.reached %}<span class="lvl-badge lvl-{{ ov.reached|lower }}">{{ ov.reached }}</span>{% else %}—{% endif %}</div>{% if ov.current %}<span class="small muted">cursando {{ ov.current.code }}</span>{% endif %}</div>
+  <div class="stat"><span class="muted small">Última prueba</span>{% if row.test %}<div class="kpi"><span class="lvl-badge lvl-{{ row.test.level|lower }}">{{ row.test.level }}</span> <small>{{ row.test.total }}/990</small></div>{% else %}<div class="kpi">—</div>{% endif %}</div>
+</section>
+
+<h2 class="section-title">Avance por nivel</h2>
+{% for lv in ov.levels %}{% if lv.count %}
+<details class="card"{% if lv.started and not lv.complete %} open{% endif %}>
+  <summary><span class="lvl-badge small lvl-{{ lv.code|lower }}">{{ lv.code }}</span> <strong>{{ lv.name }}</strong> · {{ lv.done }}/{{ lv.count }} aprobados{% if lv.avg is not None %} · puntaje {{ lv.avg }} %{% endif %}</summary>
+  <div class="table-wrap"><table class="table small">
+    <thead><tr><th>#</th><th>Capítulo</th><th>Ejercicios</th><th>Puntaje</th><th>Estado</th></tr></thead>
+    <tbody>{% for c in lv.chapters %}<tr><td>{{ c.n }}</td><td>{{ c.title }}</td>
+      <td>{{ c.progress.attempted|default:0 }}/{{ c.progress.total|default:"—" }}</td>
+      <td>{% if c.score is not None %}{% widthratio c.score 1 100 %} %{% else %}—{% endif %}</td>
+      <td>{% if c.state == "aprobado" %}<span class="tag conf-alta">aprobado</span>{% elif c.state == "en_curso" %}<span class="tag">en curso</span>{% else %}<span class="muted">pendiente</span>{% endif %}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</details>
+{% endif %}{% endfor %}
+
+<h2 class="section-title">Pruebas de nivel</h2>
+{% if tests %}<div class="table-wrap"><table class="table">
+  <thead><tr><th>Fecha</th><th>Prueba</th><th>Nivel</th><th>Total</th><th>Listening</th><th>Reading</th></tr></thead>
+  <tbody>{% for t in tests %}<tr><td>{{ t.created_at|date:"d-m-Y" }}</td><td>{{ t.get_test_display }}</td><td><span class="lvl-badge small lvl-{{ t.level|lower }}">{{ t.level }}</span></td><td>{{ t.total }}</td><td>{{ t.listening }}</td><td>{{ t.reading }}</td></tr>{% endfor %}</tbody>
+</table></div>{% else %}<p class="muted">Aún no rinde pruebas de nivel.</p>{% endif %}
+
+<h2 class="section-title">Certificados</h2>
+{% if certificates %}<div class="table-wrap"><table class="table">
+  <thead><tr><th>Fecha</th><th>Código</th><th>Avance</th><th>Puntaje</th><th>Nivel</th><th>Estado</th><th>Acción</th></tr></thead>
+  <tbody>{% for c in certificates %}<tr>
+    <td>{{ c.issued_at|date:"d-m-Y H:i" }}</td><td><a class="mono" href="{% url 'certificate_pdf' c.code %}" target="_blank" rel="noopener">{{ c.code }}</a></td>
+    <td>{{ c.chapters_done }}/{{ c.chapters_total }}</td><td>{% if c.avg_score is not None %}{{ c.avg_score }} %{% else %}—{% endif %}</td>
+    <td>{{ c.reached_level|default:"—" }}{% if c.test_level %} · prueba {{ c.test_level }} {{ c.test_total }}/990{% endif %}</td>
+    <td>{% if c.revoked %}<span class="tag tag-warn">anulado</span><br><span class="small muted">{{ c.revoked_reason }}</span>{% else %}<span class="tag conf-alta">vigente</span>{% endif %}</td>
+    <td><form method="post" action="{% url 'certificate_revoke' c.code %}" class="inline-form">{% csrf_token %}
+      {% if c.revoked %}<input type="hidden" name="accion" value="restaurar"><button type="submit" class="small ghost">Restaurar</button>
+      {% else %}<input name="motivo" placeholder="Motivo (opcional)" maxlength="255"><button type="submit" class="small danger">Anular</button>{% endif %}
+    </form></td></tr>{% endfor %}</tbody>
+</table></div>{% else %}<p class="muted">Aún no emite certificados.</p>{% endif %}
+{% endblock %}

@@ -1,13 +1,13 @@
 {
  "id": "D22",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Planes y predicciones: will y be going to",
  "day": 22,
  "week": 4,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas del futuro de un proyecto: planes ya decididos (be going to) y predicciones o decisiones (will).",
+ "intro": "En este capítulo hablas del futuro de un proyecto: planes ya decididos (be going to) y predicciones o decisiones (will).",
  "objectives": [
   {
    "id": "D22-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D22-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "next step",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) The [[1]] is a pilot test.  (2) We hope to [[2]] the sample next year.  (3) [[3]] should include more companies.  (4) Costs will [[4]] increase.  (5) It is [[5]] that prices will rise.  (6) The [[6]] is in May.",
      "gaps": {
       "1": {
@@ -589,7 +589,7 @@
         "will",
         "won't"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -613,9 +613,21 @@
      "audio": {
       "text": "What are your plans for next year? We are going to expand the study to five sawmills. We are also going to start a pilot test in March. I think the new schedule will reduce energy use. We will submit the first paper in June.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Mark",
+        "gender": "m",
+        "text": "What are your plans for next year?"
+       },
+       {
+        "speaker": "Ana",
+        "gender": "f",
+        "text": "We are going to expand the study to five sawmills. We are also going to start a pilot test in March. I think the new schedule will reduce energy use. We will submit the first paper in June."
+       }
+      ]
      },
-     "transcript": "What are your plans for next year? We are going to expand the study to five sawmills. We are also going to start a pilot test in March. I think the new schedule will reduce energy use. We will submit the first paper in June.",
+     "transcript": "Mark: What are your plans for next year?\nAna: We are going to expand the study to five sawmills. We are also going to start a pilot test in March. I think the new schedule will reduce energy use. We will submit the first paper in June.",
      "translation_es": "¿Cuáles son sus planes para el próximo año? Vamos a ampliar el estudio a cinco aserraderos. También vamos a empezar una prueba piloto en marzo. Creo que la nueva programación reducirá el uso de energía. Enviaremos el primer artículo en junio.",
      "questions": [
       {
@@ -685,7 +697,9 @@
      "audio": {
       "text": "We will submit the first paper in June.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "We will submit the first paper in June."
     }
@@ -697,7 +711,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Plans for the next phase",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D22-RR"
    ],
@@ -820,7 +834,7 @@
         "next year",
         "timeline"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -861,7 +875,7 @@
         "next year",
         "timeline"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -870,7 +884,7 @@
         "will",
         "won't"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -889,6 +903,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

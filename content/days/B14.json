@@ -1,13 +1,13 @@
 {
  "id": "B14",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "En el hotel: reservas y peticiones",
  "day": 14,
  "week": 3,
  "day_type": "aprendizaje",
- "intro": "Hoy llegas a un hotel: haces el check-in, pides cosas con cortesía (Could you…? Could I have…?) y resuelves un problema.",
+ "intro": "En este capítulo llegas a un hotel: haces el check-in, pides cosas con cortesía (Could you…? Could I have…?) y resuelves un problema.",
  "objectives": [
   {
    "id": "B14-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B14-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "reservation",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) I have a [[1]] for three nights.  (2) Here is your [[2]].  (3) The air conditioner is [[3]].  (4) Could I have a [[4]] room?  (5) The restaurant is [[5]].  (6) What time do I [[6]]?",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "i'd like",
         "i would like"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,9 +626,46 @@
      "audio": {
       "text": "Good evening. I have a reservation. My name is Tomás Muñoz. Welcome, Mr. Muñoz. A single room for two nights, right? Yes. Here is your key. Your room is 512, on the fifth floor. Breakfast is from seven to ten. Could I have the wifi password, please? Of course, it's on this card. Would you like help with your luggage? No, thank you.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Good evening. I have a reservation. My name is Tomás Muñoz."
+       },
+       {
+        "speaker": "Recepcionista del hotel",
+        "gender": "m",
+        "text": "Welcome, Mr. Muñoz. A single room for two nights, right?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes."
+       },
+       {
+        "speaker": "Recepcionista del hotel",
+        "gender": "m",
+        "text": "Here is your key. Your room is 512, on the fifth floor. Breakfast is from seven to ten."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Could I have the wifi password, please?"
+       },
+       {
+        "speaker": "Recepcionista del hotel",
+        "gender": "m",
+        "text": "Of course, it's on this card. Would you like help with your luggage?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "No, thank you."
+       }
+      ]
      },
-     "transcript": "Good evening. I have a reservation. My name is Tomás Muñoz. Welcome, Mr. Muñoz. A single room for two nights, right? Yes. Here is your key. Your room is 512, on the fifth floor. Breakfast is from seven to ten. Could I have the wifi password, please? Of course, it's on this card. Would you like help with your luggage? No, thank you.",
+     "transcript": "Tomás: Good evening. I have a reservation. My name is Tomás Muñoz.\nRecepcionista del hotel: Welcome, Mr. Muñoz. A single room for two nights, right?\nTomás: Yes.\nRecepcionista del hotel: Here is your key. Your room is 512, on the fifth floor. Breakfast is from seven to ten.\nTomás: Could I have the wifi password, please?\nRecepcionista del hotel: Of course, it's on this card. Would you like help with your luggage?\nTomás: No, thank you.",
      "translation_es": "Buenas noches. Tengo una reserva. Me llamo Tomás Muñoz. Bienvenido, señor Muñoz. Una habitación individual por dos noches, ¿verdad? Sí. Aquí está su llave. Su habitación es la 512, en el quinto piso. El desayuno es de siete a diez. ¿Me podría dar la contraseña del wifi, por favor? Por supuesto, está en esta tarjeta. ¿Quiere ayuda con su equipaje? No, gracias.",
      "questions": [
       {
@@ -700,7 +737,9 @@
      "audio": {
       "text": "Could I have the wifi password, please?",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "Could I have the wifi password, please?"
     }
@@ -712,7 +751,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: A problem in room 512",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B14-RR"
    ],
@@ -843,7 +882,7 @@
         "upstairs",
         "check out"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -884,7 +923,7 @@
         "upstairs",
         "check out"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -894,7 +933,7 @@
         "i'd like",
         "i would like"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -913,6 +952,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

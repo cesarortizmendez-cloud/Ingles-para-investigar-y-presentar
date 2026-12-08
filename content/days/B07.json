@@ -1,13 +1,13 @@
 {
  "id": "B07",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "La rutina de otras personas",
  "day": 7,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas de la rutina de otras personas: la -s de he/she (she works) y las preguntas y negativas con do/does.",
+ "intro": "En este capítulo hablas de la rutina de otras personas: la -s de he/she (she works) y las preguntas y negativas con do/does.",
  "objectives": [
   {
    "id": "B07-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B07-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "live",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) Where do you [[1]]?  (2) I [[2]] at night.  (3) We [[3]] the news at nine.  (4) I [[4]] the newspaper on Sundays.  (5) I [[5]] Boston.  (6) I [[6]] a new phone.",
      "gaps": {
       "1": {
@@ -603,7 +603,7 @@
         "lives",
         "gets"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -627,7 +627,9 @@
      "audio": {
       "text": "Linda gets up at six. She doesn't have breakfast at home; she has a coffee on the way. She drives to the university and starts work at eight. She works in the international office. In the evening, she cooks dinner and reads. Robert doesn't cook, but he washes the dishes.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Narradora",
+      "gender": "f"
      },
      "transcript": "Linda gets up at six. She doesn't have breakfast at home; she has a coffee on the way. She drives to the university and starts work at eight. She works in the international office. In the evening, she cooks dinner and reads. Robert doesn't cook, but he washes the dishes.",
      "translation_es": "Linda se levanta a las seis. No toma desayuno en casa: toma un café en el camino. Maneja a la universidad y empieza a trabajar a las ocho. Trabaja en la oficina internacional. En la tarde-noche cocina la cena y lee. Robert no cocina, pero lava la loza.",
@@ -704,7 +706,9 @@
      "audio": {
       "text": "She drives to the university and starts work at eight.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Narradora",
+      "gender": "f"
      },
      "answer": "She drives to the university and starts work at eight."
     }
@@ -716,7 +720,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Two different days",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B07-RR"
    ],
@@ -848,7 +852,7 @@
         "need",
         "want"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -889,7 +893,7 @@
         "need",
         "want"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -900,7 +904,7 @@
         "lives",
         "gets"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -919,6 +923,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

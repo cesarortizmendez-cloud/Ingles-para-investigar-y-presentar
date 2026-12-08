@@ -1,9 +1,9 @@
 {
  "id": "B05",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Repaso unidad 1: me presento",
+ "title": "Repaso: me presento",
  "day": 5,
  "week": 1,
  "day_type": "repaso",
@@ -73,7 +73,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) This is my [[1]] book.  (2) What is your room [[2]]?  (3) Linda's [[3]] is at university.  (4) Her [[4]] is a pilot.  (5) We have two [[5]].  (6) I have a class now. [[6]]!",
      "gaps": {
       "1": {
@@ -188,7 +188,7 @@
    "kind": "gramatica",
    "minutes": 15,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -196,7 +196,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Linda is American. [[1]] is from Boston.  (2) I [[2]] forty-two years old.  (3) [[3]] students here are from Peru.",
      "gaps": {
       "1": {
@@ -224,7 +224,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Hello, what is [[1]] name?",
      "gaps": {
       "1": {
@@ -347,9 +347,46 @@
      "audio": {
       "text": "Excuse me, is this seat free? Yes, please sit down. Thank you. My name is Tomás. I am from Chile. Nice to meet you, Tomás. I am Mei, from China. Are you a student? No, I am not. I am an engineer and a teacher. Are you married? Yes, I am. My wife is a doctor and we have two children.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Excuse me, is this seat free?"
+       },
+       {
+        "speaker": "Mei",
+        "gender": "f",
+        "text": "Yes, please sit down."
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Thank you. My name is Tomás. I am from Chile."
+       },
+       {
+        "speaker": "Mei",
+        "gender": "f",
+        "text": "Nice to meet you, Tomás. I am Mei, from China. Are you a student?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "No, I am not. I am an engineer and a teacher."
+       },
+       {
+        "speaker": "Mei",
+        "gender": "f",
+        "text": "Are you married?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes, I am. My wife is a doctor and we have two children."
+       }
+      ]
      },
-     "transcript": "Excuse me, is this seat free? Yes, please sit down. Thank you. My name is Tomás. I am from Chile. Nice to meet you, Tomás. I am Mei, from China. Are you a student? No, I am not. I am an engineer and a teacher. Are you married? Yes, I am. My wife is a doctor and we have two children.",
+     "transcript": "Tomás: Excuse me, is this seat free?\nMei: Yes, please sit down.\nTomás: Thank you. My name is Tomás. I am from Chile.\nMei: Nice to meet you, Tomás. I am Mei, from China. Are you a student?\nTomás: No, I am not. I am an engineer and a teacher.\nMei: Are you married?\nTomás: Yes, I am. My wife is a doctor and we have two children.",
      "translation_es": "Disculpa, ¿este asiento está libre? Sí, siéntate por favor. Gracias. Me llamo Tomás. Soy de Chile. Encantada, Tomás. Soy Mei, de China. ¿Eres estudiante? No. Soy ingeniero y profesor. ¿Estás casado? Sí. Mi esposa es doctora y tenemos dos hijos.",
      "questions": [
       {
@@ -423,7 +460,9 @@
      "audio": {
       "text": "Are you a student?",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Mei",
+      "gender": "f"
      },
      "answer": "Are you a student?"
     }
@@ -435,7 +474,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: An email to a new friend",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B05-RR"
    ],
@@ -579,7 +618,7 @@
         "how are you",
         "married"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -633,7 +672,7 @@
         "how are you",
         "married"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -653,6 +692,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

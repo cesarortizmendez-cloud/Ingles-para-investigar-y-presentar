@@ -1,13 +1,13 @@
 {
  "id": "D18",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Pasiva con modales: can be, should be, must be",
  "day": 18,
  "week": 3,
  "day_type": "aprendizaje",
- "intro": "Hoy combinas la pasiva con modales para recomendaciones y posibilidades: «can be reduced», «should be tested».",
+ "intro": "En este capítulo combinas la pasiva con modales para recomendaciones y posibilidades: «can be reduced», «should be tested».",
  "objectives": [
   {
    "id": "D18-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D18-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "can be reduced",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) The model [[1]] in other regions.  (2) Sensors [[2]] every month.  (3) The schedule [[3]].  (4) We [[4]] a simple change.  (5) Managers want to [[5]] long night shifts.  (6) The plan is easy to [[6]].",
      "gaps": {
       "1": {
@@ -593,7 +593,7 @@
         "may be",
         "need to be"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -617,7 +617,9 @@
      "audio": {
       "text": "Our main recommendation is simple. Energy use can be reduced by changing the production schedule. Long night shifts should be avoided. Sensors must be checked every month, and old machines need to be replaced in the next two years.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Our main recommendation is simple. Energy use can be reduced by changing the production schedule. Long night shifts should be avoided. Sensors must be checked every month, and old machines need to be replaced in the next two years.",
      "translation_es": "Nuestra principal recomendación es simple. El uso de energía puede reducirse cambiando la programación de la producción. Deberían evitarse los turnos de noche largos. Los sensores deben revisarse cada mes, y las máquinas antiguas necesitan reemplazarse en los próximos dos años.",
@@ -689,7 +691,9 @@
      "audio": {
       "text": "Long night shifts should be avoided.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Long night shifts should be avoided."
     }
@@ -701,7 +705,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Recommendations",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D18-RR"
    ],
@@ -820,7 +824,7 @@
         "avoid",
         "implement"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -840,7 +844,7 @@
      "type": "open_text",
      "role": "practice",
      "skill": "writing",
-     "prompt": "Escribe 40–80 palabras con recomendaciones en pasiva con modales, como el texto de hoy (First…, Second…, Finally…).",
+     "prompt": "Escribe 40–80 palabras con recomendaciones en pasiva con modales, como el texto de este capítulo (First…, Second…, Finally…).",
      "min_words": 40,
      "max_words": 100,
      "checks": [
@@ -861,7 +865,7 @@
         "avoid",
         "implement"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -873,7 +877,7 @@
         "may be",
         "need to be"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -892,6 +896,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

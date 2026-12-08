@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% load course_tags %}
+{% block title %}{{ test.title }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{% url 'level_index' %}">Nivel</a> › {{ test.title }}</p>
+<h1>{{ test.title }}</h1>
+<p class="lead">{{ test.intro }}</p>
+<section class="card notice-card">
+  <ul class="small">
+    <li>{{ count }} preguntas: primero <strong>Listening</strong> (escuchar) y luego <strong>Reading</strong> (leer). Unos {{ test.minutes }} minutos.</li>
+    <li>Cada audio se puede escuchar <strong>máximo dos veces</strong>. Usa audífonos si puedes.</li>
+    <li>Si no sabes una respuesta, elige la que te parezca mejor: las preguntas en blanco cuentan como incorrectas.</li>
+    <li>Al final verás tu puntaje estimado, tu nivel y la revisión de cada pregunta.</li>
+  </ul>
+</section>
+
+<form method="post" class="level-test" data-level-test>
+  {% csrf_token %}
+  <input type="hidden" name="items" value="{{ ids }}">
+
+  <h2 class="section-title">Parte 1 · Listening</h2>
+  {% for it in listening %}
+  <fieldset class="card lt-item" data-item>
+    <legend class="lt-num">Pregunta {{ forloop.counter }}</legend>
+    {% if it.kind == "pregunta-respuesta" %}
+      <p class="small muted">Escucha una pregunta o comentario y tres respuestas (A, B y C). Elige la mejor respuesta.</p>
+    {% elif it.kind == "conversación" %}
+      <p class="small muted">Escucha la conversación y responde.</p>
+    {% else %}
+      <p class="small muted">Escucha y responde.</p>
+    {% endif %}
+    {% include "activities/_tts.html" with text="" turns=it.turns label="Escuchar" maxplays=2 voice="en-US" %}
+    {% if it.question %}<p class="lt-question" lang="en"><strong>{{ it.question }}</strong></p>{% endif %}
+    <div class="lt-options{% if it.kind == 'pregunta-respuesta' %} letters-only{% endif %}">
+      {% for opt in it.options %}
+      <label class="lt-option"><input type="radio" name="q-{{ it.id }}" value="{{ forloop.counter0 }}">
+        <span class="lt-letter">{{ "ABCD"|slice:forloop.counter|last }}</span>{% if it.kind != "pregunta-respuesta" %} <span lang="en">{{ opt }}</span>{% endif %}</label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  {% endfor %}
+
+  <h2 class="section-title">Parte 2 · Reading</h2>
+  {% for it in reading %}
+  <fieldset class="card lt-item" data-item>
+    <legend class="lt-num">Pregunta {{ listening|length|add:forloop.counter }}</legend>
+    {% if it.kind == "lectura" %}
+      <p class="small muted">Lee el texto y responde.</p>
+      <div class="lt-text" lang="en">{{ it.text|linebreaksbr }}</div>
+      <p class="lt-question" lang="en"><strong>{{ it.question }}</strong></p>
+    {% else %}
+      <p class="small muted">Elige la palabra o expresión que completa {% if it.kind == "texto" %}el texto{% else %}la oración{% endif %}.</p>
+      <div class="lt-text" lang="en">{{ it.text|with_blank }}</div>
+    {% endif %}
+    <div class="lt-options">
+      {% for opt in it.options %}
+      <label class="lt-option"><input type="radio" name="q-{{ it.id }}" value="{{ forloop.counter0 }}">
+        <span class="lt-letter">{{ "ABCD"|slice:forloop.counter|last }}</span> <span lang="en">{{ opt }}</span></label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  {% endfor %}
+
+  <div class="lt-submit card">
+    <p><span data-answered>0</span> de {{ count }} preguntas respondidas.</p>
+    <button type="submit" class="button green big">Terminar y ver mi puntaje</button>
+  </div>
+</form>
+<p class="small muted">{{ note }}</p>
+{% endblock %}

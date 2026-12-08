@@ -1,13 +1,13 @@
 {
  "id": "B19",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Preguntar bien: wh- y una consulta médica",
  "day": 19,
  "week": 4,
  "day_type": "aprendizaje",
- "intro": "Hoy ordenas todas las preguntas (what, where, when, who, why, how…) y las usas en una situación real: pedir hora al médico.",
+ "intro": "En este capítulo ordenas todas las preguntas (what, where, when, who, why, how…) y las usas en una situación real: pedir hora al médico.",
  "objectives": [
   {
    "id": "B19-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B19-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "who",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]] do you do?  (2) [[2]] do you feel today?  (3) I have a terrible [[3]].  (4) You need to see a [[4]].  (5) I don't [[5]] well.  (6) Can you [[6]] me, please?",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "how",
         "who"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,9 +626,56 @@
      "audio": {
       "text": "Good morning, Boston Health Center. How can I help you? Hello. I don't feel well. I have a headache and a fever. I'd like to make an appointment, please. Of course. What is your name? Tomás Muñoz. When can you come? Today, if possible. Can you come at three o'clock? Yes, thank you. Where is the center? It's on Main Street, next to the bank.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "turns": [
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "Good morning, Boston Health Center. How can I help you?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Hello. I don't feel well. I have a headache and a fever. I'd like to make an appointment, please."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "Of course. What is your name?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Tomás Muñoz."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "When can you come?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Today, if possible."
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "Can you come at three o'clock?"
+       },
+       {
+        "speaker": "Tomás",
+        "gender": "m",
+        "text": "Yes, thank you. Where is the center?"
+       },
+       {
+        "speaker": "Recepcionista",
+        "gender": "f",
+        "text": "It's on Main Street, next to the bank."
+       }
+      ]
      },
-     "transcript": "Good morning, Boston Health Center. How can I help you? Hello. I don't feel well. I have a headache and a fever. I'd like to make an appointment, please. Of course. What is your name? Tomás Muñoz. When can you come? Today, if possible. Can you come at three o'clock? Yes, thank you. Where is the center? It's on Main Street, next to the bank.",
+     "transcript": "Recepcionista: Good morning, Boston Health Center. How can I help you?\nTomás: Hello. I don't feel well. I have a headache and a fever. I'd like to make an appointment, please.\nRecepcionista: Of course. What is your name?\nTomás: Tomás Muñoz.\nRecepcionista: When can you come?\nTomás: Today, if possible.\nRecepcionista: Can you come at three o'clock?\nTomás: Yes, thank you. Where is the center?\nRecepcionista: It's on Main Street, next to the bank.",
      "translation_es": "Buenos días, Centro de Salud Boston. ¿En qué le puedo ayudar? Hola. No me siento bien. Tengo dolor de cabeza y fiebre. Quisiera pedir una hora, por favor. Por supuesto. ¿Cuál es su nombre? Tomás Muñoz. ¿Cuándo puede venir? Hoy, si es posible. ¿Puede venir a las tres? Sí, gracias. ¿Dónde queda el centro? En Main Street, al lado del banco.",
      "questions": [
       {
@@ -702,7 +749,9 @@
      "audio": {
       "text": "I'd like to make an appointment, please.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "I'd like to make an appointment, please."
     }
@@ -714,7 +763,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: At the doctor's",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B19-RR"
    ],
@@ -846,7 +895,7 @@
         "feel",
         "help"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -887,7 +936,7 @@
         "feel",
         "help"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -899,7 +948,7 @@
         "how",
         "who"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -918,6 +967,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

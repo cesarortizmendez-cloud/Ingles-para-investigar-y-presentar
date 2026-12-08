@@ -1,13 +1,13 @@
 {
  "id": "B04",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "La familia y las personas",
  "day": 4,
  "week": 1,
  "day_type": "aprendizaje",
- "intro": "Hoy hablas de tu familia y aprendes los posesivos (my, his, her, their…) y el «'s» para decir «de» una persona.",
+ "intro": "En este capítulo hablas de tu familia y aprendes los posesivos (my, his, her, their…) y el «'s» para decir «de» una persona.",
  "objectives": [
   {
    "id": "B04-O1",
@@ -169,7 +169,7 @@
   {
    "id": "B04-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "family",
@@ -349,7 +349,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) My [[1]] is in Chile.  (2) My [[2]] is a retired teacher.  (3) Linda's [[3]] is at university.  (4) His [[4]] is a doctor.  (5) We have two [[5]].  (6) Are you [[6]]?",
      "gaps": {
       "1": {
@@ -602,7 +602,7 @@
         "our",
         "their"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -626,7 +626,9 @@
      "audio": {
       "text": "This is a photo of my family. This is my wife, Carmen. She is a doctor. These are our children, Diego and Sofía. Diego is ten years old and Sofía is fifteen. And this is my mother. Her name is Rosa. My father is not in the photo.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "transcript": "This is a photo of my family. This is my wife, Carmen. She is a doctor. These are our children, Diego and Sofía. Diego is ten years old and Sofía is fifteen. And this is my mother. Her name is Rosa. My father is not in the photo.",
      "translation_es": "Esta es una foto de mi familia. Ella es mi esposa, Carmen. Es doctora. Estos son nuestros hijos, Diego y Sofía. Diego tiene diez años y Sofía quince. Y ella es mi madre. Se llama Rosa. Mi padre no está en la foto.",
@@ -703,7 +705,9 @@
      "audio": {
       "text": "These are our children, Diego and Sofía.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Tomás",
+      "gender": "m"
      },
      "answer": "These are our children, Diego and Sofía."
     }
@@ -715,7 +719,7 @@
    "kind": "lectura",
    "minutes": 10,
    "title": "Lectura: Linda's family",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "B04-RR"
    ],
@@ -847,7 +851,7 @@
         "married",
         "parents"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -888,7 +892,7 @@
         "married",
         "parents"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -899,7 +903,7 @@
         "our",
         "their"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -918,6 +922,16 @@
     "version": "1.0.0",
     "date": "2026-11-08",
     "change": "Plan base de 20 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje con su propia voz (Tomás hombre, Linda mujer…) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre de los niveles A1 y A2."
    }
   ]
  }

@@ -42,3 +42,28 @@ class DiagnosticResult(models.Model):
     class Meta:
         ordering = ["-created_at"]
         verbose_name = "resultado de diagnóstico"
+
+
+class LevelResult(models.Model):
+    """Resultado de una prueba de nivel (ubicación o cierre de un nivel) con puntaje estimado tipo TOEIC L&R."""
+    TESTS = [("ubicacion", "Prueba de ubicación"), ("salida-base20", "Prueba de nivel A2"),
+             ("salida-plan40", "Prueba de nivel B1"), ("nivel-b2", "Prueba de nivel B2")]
+
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="level_results")
+    test = models.CharField("Prueba", max_length=32, choices=TESTS)
+    bank_version = models.CharField(max_length=20)
+    listening = models.PositiveSmallIntegerField("Listening estimado (5–495)")
+    reading = models.PositiveSmallIntegerField("Reading estimado (5–495)")
+    total = models.PositiveSmallIntegerField("Total estimado (10–990)")
+    level = models.CharField("Nivel MCER", max_length=4)
+    detail = models.JSONField(default=dict)    # aciertos por nivel y sección
+    answers = models.JSONField(default=list)   # [{id, chosen, correct}]
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["-created_at"]
+        verbose_name = "resultado de prueba de nivel"
+        verbose_name_plural = "resultados de pruebas de nivel"
+
+    def __str__(self):
+        return f"{self.user} · {self.get_test_display()} · {self.level} ({self.total})"

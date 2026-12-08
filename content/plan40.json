@@ -126,7 +126,7 @@
    "day": 7,
    "code": "D07",
    "week": 1,
-   "title": "Repaso semana 1 y mini presentación",
+   "title": "Repaso y mini presentación",
    "type": "repaso"
   },
   {
@@ -175,7 +175,7 @@
    "day": 14,
    "code": "D14",
    "week": 2,
-   "title": "Repaso semana 2: contar la historia del proyecto",
+   "title": "Repaso: contar la historia del proyecto",
    "type": "repaso"
   },
   {
@@ -224,7 +224,7 @@
    "day": 21,
    "code": "D21",
    "week": 3,
-   "title": "Repaso semana 3: explicar un método en voz pasiva",
+   "title": "Repaso: explicar un método en voz pasiva",
    "type": "repaso"
   },
   {
@@ -273,7 +273,7 @@
    "day": 28,
    "code": "D28",
    "week": 4,
-   "title": "Repaso semana 4: presentar resultados con cautela",
+   "title": "Repaso: presentar resultados con cautela",
    "type": "repaso"
   },
   {
@@ -322,7 +322,7 @@
    "day": 35,
    "code": "D35",
    "week": 5,
-   "title": "Repaso semana 5: escribir una discusión",
+   "title": "Repaso: escribir una discusión",
    "type": "repaso"
   },
   {
@@ -357,7 +357,7 @@
    "day": 40,
    "code": "D40",
    "week": 6,
-   "title": "Día 40: tu presentación final",
+   "title": "Tu presentación final",
    "type": "final"
   }
  ]

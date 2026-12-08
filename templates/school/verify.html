@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Verificar certificado{% endblock %}
+{% block content %}
+<h1>Verificar un certificado</h1>
+<form method="get" action="{% url 'certificate_verify_form' %}" class="form narrow verify-form">
+  <p><label for="codigo">Código del certificado</label>
+    <input id="codigo" name="codigo" value="{{ code }}" placeholder="ABCD-2345" autocomplete="off" required></p>
+  <button type="submit">Verificar</button>
+</form>
+{% if code %}
+  {% if cert %}
+  <section class="card card-accent {% if cert.revoked %}red{% else %}green{% endif %} verify-result">
+    {% if cert.revoked %}
+      <h2>✗ Certificado ANULADO</h2>
+      <p>El certificado <span class="mono">{{ cert.code }}</span> fue anulado el {{ cert.revoked_at|date:"d-m-Y" }}{% if cert.revoked_reason %}: {{ cert.revoked_reason }}{% endif %}. No es válido.</p>
+    {% else %}
+      <h2>✓ Certificado válido</h2>
+      <p>El certificado <span class="mono">{{ cert.code }}</span> fue emitido por Inglés gratis el {{ cert.issued_at|date:"d-m-Y" }} y está vigente.</p>
+    {% endif %}
+    <dl class="verify-data">
+      <dt>Nombre</dt><dd>{{ cert.full_name }}</dd>
+      {% if rut_masked %}<dt>RUT</dt><dd>{{ rut_masked }}</dd>{% endif %}
+      {% if cert.course_name %}<dt>Curso</dt><dd>{{ cert.course_name }}</dd>{% endif %}
+      <dt>Capítulos aprobados</dt><dd>{{ cert.chapters_done }} de {{ cert.chapters_total }} ({{ cert.progress_pct }} %)</dd>
+      <dt>Nivel completado</dt><dd>{% if cert.reached_level %}{{ cert.reached_level }}{% else %}—{% endif %}</dd>
+      <dt>Puntaje de ejercicios</dt><dd>{% if cert.avg_score is not None %}{{ cert.avg_score }} %{% else %}—{% endif %}</dd>
+      <dt>Nivel estimado (prueba)</dt><dd>{% if cert.test_level %}{{ cert.test_level }} · {{ cert.test_total }}/990 (Listening {{ cert.test_listening }}, Reading {{ cert.test_reading }}){% else %}sin prueba de nivel{% endif %}</dd>
+    </dl>
+    <p class="small muted">Los datos corresponden al momento de la emisión. El puntaje 10–990 es una estimación tipo TOEIC con preguntas propias del curso, no una certificación oficial.</p>
+  </section>
+  {% else %}
+  <section class="card card-accent red"><h2>No encontrado</h2><p>No existe un certificado con el código <span class="mono">{{ code }}</span>. Revisa que esté bien escrito (por ejemplo ABCD-2345).</p></section>
+  {% endif %}
+{% endif %}
+{% endblock %}

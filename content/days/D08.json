@@ -1,13 +1,13 @@
 {
  "id": "D08",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Cómo empezó todo: pasado regular",
  "day": 8,
  "week": 2,
  "day_type": "aprendizaje",
- "intro": "Hoy cuentas cómo empezó un proyecto con el pasado simple regular (-ed) y aprendes a pronunciar sus tres sonidos.",
+ "intro": "En este capítulo cuentas cómo empezó un proyecto con el pasado simple regular (-ed) y aprendes a pronunciar sus tres sonidos.",
  "objectives": [
   {
    "id": "D08-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D08-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "start",
@@ -345,7 +345,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) We wanted to [[1]] in March.  (2) The team had to [[2]] quickly.  (3) Ana wanted to [[3]] the first sawmill in April.  (4) Each [[4]] sends data every minute.  (5) The project started [[5]].  (6) The project received [[6]] from the government.",
      "gaps": {
       "1": {
@@ -591,7 +591,7 @@
         "ago",
         "last year"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -615,7 +615,9 @@
      "audio": {
       "text": "The project started two years ago. First we contacted ten companies. Three companies agreed to take part. Then we installed sensors in each sawmill. We collected data for six months.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "The project started two years ago. First we contacted ten companies. Three companies agreed to take part. Then we installed sensors in each sawmill. We collected data for six months.",
      "translation_es": "El proyecto empezó hace dos años. Primero contactamos a diez empresas. Tres empresas aceptaron participar. Luego instalamos sensores en cada aserradero. Recolectamos datos durante seis meses.",
@@ -691,7 +693,9 @@
      "audio": {
       "text": "Then we installed sensors in each sawmill.",
       "voice": "en-US",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "Then we installed sensors in each sawmill."
     }
@@ -703,7 +707,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: How the project started",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D08-RR"
    ],
@@ -834,7 +838,7 @@
         "then",
         "funding"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -875,7 +879,7 @@
         "then",
         "funding"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -884,7 +888,7 @@
         "ago",
         "last year"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -903,6 +907,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

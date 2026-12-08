@@ -12,3 +12,13 @@ class RubricScoreAdmin(admin.ModelAdmin):
 @admin.register(DiagnosticResult)
 class DiagnosticResultAdmin(admin.ModelAdmin):
     list_display = ("user", "package_version", "created_at")
+
+
+from .models import LevelResult  # noqa: E402
+
+
+@admin.register(LevelResult)
+class LevelResultAdmin(admin.ModelAdmin):
+    list_display = ("user", "test", "level", "total", "listening", "reading", "created_at")
+    list_filter = ("test", "level")
+    search_fields = ("user__username",)

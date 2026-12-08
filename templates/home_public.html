@@ -2,30 +2,42 @@
 {% load static %}
 {% block content %}
 <section class="hero" style="--hero-flag: url('{% static 'img/flag.svg' %}')">
-  <span class="eyebrow">★ Para académicos e ingenieros</span>
-  <h1>Lee papers y presenta tu investigación en inglés</h1>
-  <p>Para quienes pasaron por muchos cursos y todavía no logran leer ni hablar. Aquí todo se explica en español,
-  y practicas con artículos, gráficos y presentaciones de tu propia área: comercial, industrial o informática.</p>
+  <span class="eyebrow">★ Gratis · desde cero hasta C1</span>
+  <h1>Inglés gratis, paso a paso</h1>
+  <p>Para quienes pasaron por muchos cursos y todavía no logran leer ni hablar, en especial profesores e ingenieros.
+  Todo se explica en español y avanzas capítulo a capítulo, del nivel A1 al C1, con muchos ejercicios de vocabulario,
+  gramática, escucha, lectura, habla y escritura.</p>
   <div class="hero-actions">
-    <a class="button" href="{% url 'signup' %}">Comenzar gratis</a>
+    <a class="button" href="{% url 'signup' %}">Crear mi cuenta gratis</a>
     <a class="button ghost" href="{% url 'login' %}">Ya tengo cuenta</a>
   </div>
 </section>
 
+<div class="level-cards public">
+  {% for lv in cmap.levels %}
+  <div class="level-card{% if not lv.chapters %} soon{% endif %}">
+    <span class="lvl-badge lvl-{{ lv.code|lower }}">{{ lv.code }}</span>
+    <strong>{{ lv.name }}</strong>
+    <span class="small muted">{% if lv.chapters %}{{ lv.chapters|length }} capítulos{% else %}En preparación{% endif %}</span>
+    <span class="small">{{ lv.goal }}</span>
+  </div>
+  {% endfor %}
+</div>
+
 <div class="features">
-  <article class="feature"><div class="ico">📄</div><h3>Leer publicaciones</h3>
-    <p class="small">Problema, método, resultados y limitaciones. Distinguir correlación de causalidad.</p></article>
-  <article class="feature"><div class="ico">🎧</div><h3>Escuchar exposiciones</h3>
-    <p class="small">Cifras, acentos y preguntas de congreso. Primero sin transcripción, luego la revisas.</p></article>
-  <article class="feature"><div class="ico">🎙️</div><h3>Hablar y presentar</h3>
-    <p class="small">Grabas, te escuchas, comparas con el modelo y mejoras dos o tres frases cada vez.</p></article>
+  <article class="feature"><div class="ico">📊</div><h3>Tu avance y tu puntaje</h3>
+    <p class="small">Cada capítulo aprobado suma; las pruebas de nivel estiman tu puntaje tipo TOEIC y tu nivel MCER.</p></article>
+  <article class="feature"><div class="ico">📜</div><h3>Certificado en PDF</h3>
+    <p class="small">Emítelo cuando quieras, con un código que cualquiera puede verificar en línea.</p></article>
+  <article class="feature"><div class="ico">🎙️</div><h3>Hablar con nota</h3>
+    <p class="small">Repite las frases y la app te da un puntaje de pronunciación de 0 a 100.</p></article>
   <article class="feature"><div class="ico">🔁</div><h3>Recordar de verdad</h3>
     <p class="small">Repaso espaciado: lo aprendido vuelve en días distintos para que no se olvide.</p></article>
 </div>
 
 <section class="card card-accent blue">
-  <h2>Sin promesas falsas</h2>
-  <p>El curso no promete un nivel en un plazo fijo. Cada habilidad se diagnostica y se evalúa por separado,
-  y la eficacia se comprueba con retención, materiales nuevos y revisión humana de muestras orales.</p>
+  <h2>¿Eres profesor/a?</h2>
+  <p>Crea un curso, entrega su código a tus alumnos y sigue el avance y el puntaje de cada uno por curso, RUT y nombre.
+  El administrador del sitio habilita las cuentas de profesor.</p>
 </section>
 {% endblock %}

@@ -1,9 +1,9 @@
 {
  "id": "D28",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
- "title": "Repaso semana 4: presentar resultados con cautela",
+ "title": "Repaso: presentar resultados con cautela",
  "day": 28,
  "week": 4,
  "day_type": "repaso",
@@ -11,7 +11,7 @@
  "objectives": [
   {
    "id": "D28-O1",
-   "text": "Recordar sin mirar el vocabulario de la semana (meta: 70 %)."
+   "text": "Recordar sin mirar el vocabulario de los últimos capítulos (meta: 70 %)."
   },
   {
    "id": "D28-O2",
@@ -69,7 +69,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso acumulado: completa con palabras de la semana (sin mirar).",
+     "prompt": "Repaso acumulado: completa con palabras de los últimos capítulos (sin mirar).",
      "text": "(1) The defect rate fell by two [[1]].  (2) It is [[2]] that prices will rise.  (3) The [[3]] is clear.  (4) The new schedule [[4]] reduce costs.  (5) It is [[5]] that the sensors failed.  (6) Our [[6]] are similar to previous studies.",
      "gaps": {
       "1": {
@@ -184,7 +184,7 @@
    "kind": "gramatica",
    "minutes": 25,
    "title": "Repaso mixto de gramática",
-   "intro": "Mezcla de todo lo de la semana: así se aprende a elegir la forma correcta, no solo a repetirla.",
+   "intro": "Mezcla de todo lo de los últimos capítulos: así se aprende a elegir la forma correcta, no solo a repetirla.",
    "resources": [],
    "activities": [
     {
@@ -192,7 +192,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) We will [[1]] the paper in June. (submit)  (2) The evidence is not very [[2]]. (fuerte)  (3) [[3]], the results are positive. (en general)",
      "gaps": {
       "1": {
@@ -217,7 +217,7 @@
      "type": "cloze",
      "role": "check",
      "skill": "lexis_grammar",
-     "prompt": "Repaso mixto de la gramática de la semana.",
+     "prompt": "Repaso mixto de la gramática de los últimos capítulos.",
      "text": "(1) Output remained [[1]]. (estable)  (2) There is [[2]] information about this sector. (poca)  (3) We used [[3]] same method as Mark.",
      "gaps": {
       "1": {
@@ -386,7 +386,9 @@
      "audio": {
       "text": "Energy use rose sharply in May and reached a peak in July. Night shifts appear to use about twelve percent more energy per unit. The defect rate fell from six to five percent, a decrease of one percentage point. These results suggest that the schedule matters, but they do not prove causality. Next year we are going to test a new schedule.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Energy use rose sharply in May and reached a peak in July. Night shifts appear to use about twelve percent more energy per unit. The defect rate fell from six to five percent, a decrease of one percentage point. These results suggest that the schedule matters, but they do not prove causality. Next year we are going to test a new schedule.",
      "translation_es": "El uso de energía subió bruscamente en mayo y alcanzó su máximo en julio. Los turnos de noche parecen usar alrededor de un doce por ciento más de energía por unidad. La tasa de defectos bajó de seis a cinco por ciento, una disminución de un punto porcentual. Estos resultados sugieren que la programación importa, pero no demuestran causalidad. El próximo año vamos a probar una nueva programación.",
@@ -454,7 +456,9 @@
      "audio": {
       "text": "These results suggest that the schedule matters, but they do not prove causality.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "These results suggest that the schedule matters, but they do not prove causality."
     }
@@ -466,7 +470,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Results and discussion (summary)",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D28-RR"
    ],
@@ -597,7 +601,7 @@
         "relationship",
         "increase"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ],
      "rubric": "oral"
@@ -651,7 +655,7 @@
         "relationship",
         "increase"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       }
      ],
      "rubric": "writing"
@@ -671,6 +675,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }

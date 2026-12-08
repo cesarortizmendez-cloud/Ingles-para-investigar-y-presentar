@@ -1,13 +1,13 @@
 {
  "id": "D36",
  "kind": "day",
- "version": "1.0.0",
+ "version": "1.2.0",
  "status": "borrador",
  "title": "Organizar una presentación: frases de señalización",
  "day": 36,
  "week": 6,
  "day_type": "aprendizaje",
- "intro": "Hoy aprendes las frases que guían al público: cómo empezar, pasar de una parte a otra y cerrar.",
+ "intro": "En este capítulo aprendes las frases que guían al público: cómo empezar, pasar de una parte a otra y cerrar.",
  "objectives": [
   {
    "id": "D36-O1",
@@ -169,7 +169,7 @@
   {
    "id": "D36-RV",
    "type": "wordlist",
-   "title": "Palabras y expresiones del día",
+   "title": "Palabras y expresiones del capítulo",
    "words": [
     {
      "form": "Good morning, everyone",
@@ -337,7 +337,7 @@
      "type": "cloze",
      "role": "practice",
      "skill": "lexis_grammar",
-     "prompt": "Completa cada oración con la palabra o expresión del día que corresponde (sin mirar la lista).",
+     "prompt": "Completa cada oración con la palabra o expresión del capítulo que corresponde (sin mirar la lista).",
      "text": "(1) [[1]], let's look at the method.  (2) [[2]], energy use peaks in July.  (3) [[3]], the schedule matters.  (4) The [[4]] is simple.  (5) This [[5]] shows the sample.  (6) My [[6]] has three parts.",
      "gaps": {
       "1": {
@@ -583,7 +583,7 @@
         "finally",
         "my talk"
        ],
-       "feedback": "Usa la estructura de hoy (revisa la cápsula y los ejemplos)."
+       "feedback": "Usa la estructura de este capítulo (revisa la cápsula y los ejemplos)."
       }
      ]
     }
@@ -607,7 +607,9 @@
      "audio": {
       "text": "Good morning, everyone, and thank you for coming. My name is Ana Rojas, and I'm from Chile. Today I'm going to talk about energy use in small sawmills. My talk has three parts. First of all, I will explain the problem. Then I will describe our method. Finally, I will present the main results.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "transcript": "Good morning, everyone, and thank you for coming. My name is Ana Rojas, and I'm from Chile. Today I'm going to talk about energy use in small sawmills. My talk has three parts. First of all, I will explain the problem. Then I will describe our method. Finally, I will present the main results.",
      "translation_es": "Buenos días a todos, y gracias por venir. Me llamo Ana Rojas y soy de Chile. Hoy voy a hablar sobre el uso de energía en aserraderos pequeños. Mi charla tiene tres partes. En primer lugar, explicaré el problema. Luego describiré nuestro método. Por último, presentaré los resultados principales.",
@@ -679,7 +681,9 @@
      "audio": {
       "text": "My talk has three parts.",
       "voice": "en-GB",
-      "source": "sintetizada"
+      "source": "sintetizada",
+      "speaker": "Ana",
+      "gender": "f"
      },
      "answer": "My talk has three parts."
     }
@@ -691,7 +695,7 @@
    "kind": "lectura",
    "minutes": 20,
    "title": "Lectura: Ana's speaker notes",
-   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del día. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
+   "intro": "Lee primero sin traducción y subraya mentalmente las palabras del capítulo. Escucha el texto completo mientras lo sigues con la vista. Usa la traducción solo al final, para comprobar.",
    "resources": [
     "D36-RR"
    ],
@@ -793,7 +797,7 @@
      "type": "oral",
      "role": "practice",
      "skill": "speaking",
-     "prompt": "Graba la apertura de tu presentación (45–60 s): saludo, quién eres, tema, estructura en tres partes. Usa las frases de hoy.",
+     "prompt": "Graba la apertura de tu presentación (45–60 s): saludo, quién eres, tema, estructura en tres partes. Usa las frases de este capítulo.",
      "min_seconds": 45,
      "max_seconds": 75,
      "checks": [
@@ -814,7 +818,7 @@
         "talk",
         "thank you for your attention"
        ],
-       "feedback": "Intenta usar al menos dos palabras o expresiones del día."
+       "feedback": "Intenta usar al menos dos palabras o expresiones del capítulo."
       }
      ]
     }
@@ -855,7 +859,7 @@
         "talk",
         "thank you for your attention"
        ],
-       "feedback": "Incluye al menos tres palabras o expresiones del día."
+       "feedback": "Incluye al menos tres palabras o expresiones del capítulo."
       },
       {
        "id": "gram",
@@ -866,7 +870,7 @@
         "finally",
         "my talk"
        ],
-       "feedback": "Usa la estructura gramatical del día."
+       "feedback": "Usa la estructura gramatical del capítulo."
       }
      ]
     }
@@ -885,6 +889,16 @@
     "version": "1.0.0",
     "date": "2026-11-07",
     "change": "Plan 40 días, versión inicial."
+   },
+   {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "change": "Cada personaje del audio con su propia voz (mujer u hombre) y transcripción con nombres."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-12-08",
+    "change": "Inglés gratis: los días pasan a ser capítulos con nombre (sin calendario ni «hoy»)."
    }
   ]
  }
