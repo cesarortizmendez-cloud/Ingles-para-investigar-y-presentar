@@ -1,0 +1,21 @@
+{# Explicación de una tarjeta del repaso (review/teach.py). Se inserta bajo la pregunta, que no desaparece. #}
+<div class="rv-fb {% if fb.correct %}ok{% else %}bad{% endif %}">
+  <p class="rv-fb-title">{% if fb.correct %}✓{% else %}✗{% endif %} {{ fb.title }}{% if fb.correct and fb.helped %} <span class="small">(con pista: vuelve mañana)</span>{% endif %}</p>
+  {% if fb.yours or fb.expected %}
+  <dl class="rv-compare">
+    {% if fb.yours %}<div><dt>Tu respuesta</dt><dd lang="en" class="rv-yours">{{ fb.yours }}</dd></div>{% endif %}
+    {% if fb.expected %}<div><dt>{% if fb.correct %}Respuesta{% else %}Respuesta correcta{% endif %}</dt><dd lang="en" class="rv-right">{{ fb.expected }}</dd></div>{% endif %}
+  </dl>
+  {% endif %}
+  {% if fb.meaning %}<p class="rv-meaning"><strong>Significa:</strong> {{ fb.meaning }}</p>{% endif %}
+  {% if fb.sentence_html %}
+  <div class="rv-example">
+    <p class="rv-ex-en" lang="en">{{ fb.sentence_html }}</p>
+    {% if fb.sentence_es %}<p class="rv-ex-es">{{ fb.sentence_es }}</p>{% endif %}
+  </div>
+  {% endif %}
+  {% if fb.notes %}
+  <ul class="rv-notes">{% for label, text in fb.notes %}<li><strong>{{ label }}:</strong> {{ text }}</li>{% endfor %}</ul>
+  {% endif %}
+  <p class="rv-when small muted">{% if fb.correct and not fb.helped %}Vuelve a aparecer el {{ fb.next_due|date:"l d \d\e F" }}: cada acierto la espacia más.{% else %}Vuelve mañana para afianzarla.{% endif %}</p>
+</div>

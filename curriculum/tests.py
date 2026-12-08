@@ -182,6 +182,32 @@ class VerticalSliceTests(TestCase):
         self.assertEqual(lx.stage, 1)
         self.assertEqual(lx.due, timezone.localdate() + timedelta(days=3))
 
+    def test_review_answer_json_is_educational(self):
+        self.post_activity(self.c11, "C11.2.a1", {"num_rel": "15", "num_pp": "0.5"})
+        ReviewItem.objects.filter(user=self.user).update(due=timezone.localdate())
+        r = self.client.get(reverse("review"))
+        self.assertContains(r, "data-rv-card")
+        self.assertContains(r, "js/review.js")
+        lx = ReviewItem.objects.get(user=self.user, key="lexis:C11-LX01")
+        # incorrecta: la explicación trae la forma correcta marcada, el ejemplo y pide escribirla una vez
+        r = self.client.post(reverse("review_answer", args=[lx.pk]), {"text": "was asociated whit"})
+        data = r.json()
+        self.assertTrue(data["ok"]); self.assertFalse(data["correct"])
+        self.assertIn("Respuesta correcta", data["html"])
+        self.assertIn("<ins>", data["html"])
+        self.assertEqual(data["copy"], "was associated with")
+        self.assertTrue(data["say"])
+        lx.refresh_from_db()
+        self.assertEqual(lx.due, timezone.localdate() + timedelta(days=1))
+        # vacía: no cuenta como intento
+        r = self.client.post(reverse("review_answer", args=[lx.pk]), {"text": "  "})
+        self.assertFalse(r.json()["ok"])
+        # actividad del capítulo: también responde en JSON y queda registrada como repaso
+        act = ReviewItem.objects.get(user=self.user, key="C11.2.a1")
+        r = self.client.post(reverse("review_answer", args=[act.pk]), {"num_rel": "15", "num_pp": "0.5"})
+        self.assertTrue(r.json()["ok"])
+        self.assertTrue(Attempt.objects.filter(activity_id="C11.2.a1", source="repaso").exists())
+
     # ---------------------------------------------------------------- diagnóstico
     def test_diagnostic_result(self):
         dx = ContentPackage.objects.get(code="DX01")

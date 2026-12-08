@@ -1,0 +1,21 @@
+{# Tarjeta de expresión del repaso: escribir o decir la expresión que falta. #}
+<article class="activity rv-lexis" id="rev-{{ card.item.pk }}">
+  <header class="activity-head"><span class="tag">expresión</span><span class="muted small">{{ card.origin }}</span></header>
+  <p class="rv-ask">¿Cómo se dice <strong>«{{ card.entry.meaning_es }}»</strong> en esta oración?</p>
+  <p class="rv-gap" lang="en">{{ card.gapped }}</p>
+  {% if card.entry.example_es %}<p class="rv-gap-es small muted">{{ card.entry.example_es }}</p>{% endif %}
+  <form method="post" action="{% url 'review_lexis' card.item.pk %}" class="rv-form" data-rv-form>
+    {% csrf_token %}
+    <input type="hidden" name="helped" value="0" data-helped>
+    <div class="rv-input-row">
+      <input type="text" name="text" class="wide" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" required
+             aria-label="Expresión que falta" placeholder="Escribe la expresión…" data-rv-input>
+      <button type="button" class="rv-mic" data-rv-dictate title="Decir la respuesta con la voz" aria-label="Decir la respuesta con la voz">🎤</button>
+    </div>
+    <p class="rv-hint small" data-rv-hint-out aria-live="polite"></p>
+    <div class="rv-form-actions">
+      <button type="submit">Comprobar</button>
+      <button type="button" class="button ghost small" data-rv-hint data-form="{{ card.entry.form }}">💡 Pista</button>
+    </div>
+  </form>
+</article>
