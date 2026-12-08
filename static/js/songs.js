@@ -80,28 +80,51 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
   }
 
   // ---- Subtítulos con la letra: inglés (pista del video), español (traducción de YouTube) o sin ----
-  function applyCaptions(player, mode) {
+  // Videos con subtítulos del sello: la lista de pistas trae la pista. Videos con subtítulos solo automáticos:
+  // YouTube entrega la lista vacía, pero acepta pedir la pista automática {languageCode:"en", kind:"asr"}.
+  function translationTo(player, code) {
+    try {
+      return (player.getOption("captions", "translationLanguages") || []).filter(function (l) { return l.languageCode === code; })[0];
+    } catch (e) { return null; }
+  }
+
+  function setTrack(player, mode, list, auto) {
+    var pick = function (code) { return list.filter(function (t) { return (t.languageCode || "").indexOf(code) === 0; })[0]; };
+    var en = pick("en"), es = pick("es");
+    var base = en || list[0] || (auto ? { languageCode: "en", kind: "asr" } : null);
+    if (!base) return false;
+    if (mode === "en") {
+      if (en || (!list.length && auto)) { player.setOption("captions", "track", base); return true; }
+      var ten = translationTo(player, "en");
+      player.setOption("captions", "track", ten ? Object.assign({}, base, { translationLanguage: ten }) : base);
+      return true;
+    }
+    if (es) { player.setOption("captions", "track", es); return true; }
+    var tes = translationTo(player, "es");
+    if (!tes) return false;
+    player.setOption("captions", "track", Object.assign({}, base, { translationLanguage: tes }));
+    return true;
+  }
+
+  function applyCaptions(box, tries) {
+    var player = box._player, mode = box._cc;
+    if (!player || !player.setOption) return;
+    tries = tries || 0;
     try {
       if (mode === "off") { player.unloadModule("captions"); return; }
       player.loadModule("captions");
       var list = player.getOption("captions", "tracklist") || [];
-      if (!list.length) return;                               // el módulo aún no carga: se reintenta
-      var pick = function (code) { return list.filter(function (t) { return (t.languageCode || "").indexOf(code) === 0; })[0]; };
-      var en = pick("en"), es = pick("es");
-      if (mode === "en") {
-        if (en) player.setOption("captions", "track", en);
-        else {
-          var tl = (player.getOption("captions", "translationLanguages") || []).filter(function (l) { return l.languageCode === "en"; })[0];
-          player.setOption("captions", "track", tl ? Object.assign({}, list[0], { translationLanguage: tl }) : list[0]);
-        }
-      } else if (mode === "es") {
-        if (es) player.setOption("captions", "track", es);
-        else {
-          var tes = (player.getOption("captions", "translationLanguages") || []).filter(function (l) { return l.languageCode === "es"; })[0];
-          if (tes) player.setOption("captions", "track", Object.assign({}, en || list[0], { translationLanguage: tes }));
-        }
+      var auto = box.dataset.captions === "A";
+      if (!list.length && !auto && tries < 8) {            // la lista aún no carga: reintentar
+        setTimeout(function () { if (box._cc === mode) applyCaptions(box, tries + 1); }, 700);
+        return;
       }
-    } catch (e) { /* el reproductor puede no estar listo */ }
+      if (!setTrack(player, mode, list, true) && tries < 8) {
+        setTimeout(function () { if (box._cc === mode) applyCaptions(box, tries + 1); }, 700);
+      }
+    } catch (e) {
+      if (tries < 8) setTimeout(function () { if (box._cc === mode) applyCaptions(box, tries + 1); }, 700);
+    }
   }
 
   function setPressed(group, sel, value, attr) {
@@ -126,9 +149,8 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
         playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: hasCc ? 1 : 0, cc_lang_pref: "en", hl: "es", origin: location.origin },
         events: {
           onReady: function (e) { try { e.target.playVideo(); } catch (err) { /* nada */ } },
-          onApiChange: function () { if (box._cc && box._cc !== "en") applyCaptions(box._player, box._cc); },
           onStateChange: function (e) {
-            if (e.data === 1 && box._cc && !box._ccApplied) { box._ccApplied = true; setTimeout(function () { applyCaptions(box._player, box._cc); }, 600); }
+            if (e.data === 1 && box._cc && !box._ccApplied) { box._ccApplied = true; setTimeout(function () { applyCaptions(box); }, 500); }
           },
           onError: function (e) {
             // 2 = ID inválido · 5 = error HTML5 · 100 = no existe/privado · 101/150/153 = no permite incrustar
@@ -142,12 +164,12 @@ el botón «Ver en YouTube», en vez de una caja negra. Si la API no carga, se u
   document.querySelectorAll("[data-song-tools]").forEach(function (tools) {
     var box = tools.parentNode.querySelector("[data-yt]");
     if (!box) return;
-    box._cc = "en";
+    box._cc = (box.dataset.captions === "M" || box.dataset.captions === "A") ? "en" : null;
     tools.querySelectorAll("[data-cc]").forEach(function (b) {
       b.addEventListener("click", function () {
         box._cc = b.dataset.cc;
         setPressed(tools, "[data-cc]", box._cc, "data-cc");
-        if (box._player && box._player.getOption) { box._ccApplied = true; applyCaptions(box._player, box._cc); }
+        if (box._player && box._player.getOption) { box._ccApplied = true; applyCaptions(box); }
         else { box._ccApplied = false; play(box); }
       });
     });
