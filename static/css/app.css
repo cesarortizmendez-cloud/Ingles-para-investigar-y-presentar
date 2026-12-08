@@ -963,3 +963,7 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
 .rv-summary h2 { margin-top: 0; }
 @media (max-width: 600px) { .rv-compare div { grid-template-columns: 1fr; gap: 0; } .rv-gap { font-size: 1.12rem; } }
 .rv-done .rv-form-actions, .rv-done .rv-mic, .rv-done > button[type=submit], .rv-done details.help { display: none; }
+.rv-copy-target { font-size: 1.15rem; font-weight: 700; color: var(--green); background: var(--green-soft); display: inline-block; padding: 4px 12px; border-radius: 8px; margin: 0 0 8px !important; }
+.rv-copy-msg { margin: 6px 0 0 !important; min-height: 1.1em; color: #A36A00; font-weight: 600; }
+.rv-copy p.small { margin: 4px 0 0; }
+.rv-copy-msg.ok { color: var(--green); }

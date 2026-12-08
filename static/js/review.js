@@ -196,11 +196,28 @@
         copyBox.hidden = false;
         next.disabled = true;
         var ci = copyBox.querySelector("[data-rv-copy-input]"), cok = copyBox.querySelector("[data-rv-copy-ok]");
+        var cmsg = copyBox.querySelector("[data-rv-copy-msg]"), target = norm(data.copy);
+        copyBox.querySelector("[data-rv-copy-target]").textContent = data.copy;
         ci.placeholder = "Escribe: " + data.copy;
         ci.addEventListener("input", function () {
-          var good = norm(ci.value) === norm(data.copy);
-          cok.hidden = !good; ci.classList.toggle("ok", good);
-          if (good) { next.disabled = false; ci.disabled = true; next.focus(); }
+          var v = norm(ci.value);
+          // vale la expresión sola o una oración que la contenga completa
+          var good = v === target || (" " + v + " ").indexOf(" " + target + " ") !== -1;
+          cok.hidden = !good; ci.classList.toggle("ok", good); cmsg.classList.toggle("ok", good);
+          if (good) {
+            cmsg.textContent = "¡Bien! Ya puedes seguir.";
+            next.disabled = false; ci.disabled = true; next.focus();
+          } else if (v.length >= target.length) {
+            var tw = target.split(" "), vw = v.split(" ");
+            var missing = tw.filter(function (w) { return vw.indexOf(w) === -1; });
+            cmsg.textContent = missing.length ? "Aún no coincide: falta «" + missing.join(" ") + "». Copia exactamente lo que está arriba."
+                                              : "Aún no coincide: revisa el orden y la ortografía.";
+          } else {
+            cmsg.textContent = "";
+          }
+        });
+        copyBox.querySelector("[data-rv-copy-skip]").addEventListener("click", function () {
+          next.disabled = false; ci.disabled = true; cmsg.textContent = "Paso omitido."; next.focus();
         });
         setTimeout(function () { ci.focus(); }, 200);
       }
