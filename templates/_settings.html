@@ -1,0 +1,39 @@
+{# Ajustes (static/js/settings.js): voces en inglés (3 de hombre y 3 de mujer, las más naturales del equipo) y velocidad. #}
+<div class="setx-backdrop" data-setx-backdrop hidden></div>
+<section class="setx" data-setx role="dialog" aria-modal="true" aria-labelledby="setx-title" hidden>
+  <header class="setx-head">
+    <h2 id="setx-title">⚙️ Ajustes</h2>
+    <button type="button" class="trx-icon" data-setx-close aria-label="Cerrar ajustes" title="Cerrar">×</button>
+  </header>
+  <div class="setx-body">
+    <h3>Voz principal del curso</h3>
+    <p class="small muted">La voz que lee las palabras, ejemplos y textos. En los diálogos, cada personaje usa la voz de su género.</p>
+    <div class="seg" role="radiogroup" aria-label="Voz principal">
+      <button type="button" class="seg-btn" data-setx-main="m" role="radio">👨 Hombre</button>
+      <button type="button" class="seg-btn" data-setx-main="f" role="radio">👩 Mujer</button>
+    </div>
+
+    <h3>Voz de hombre</h3>
+    <div class="setx-voices" data-setx-list="m"></div>
+
+    <h3>Voz de mujer</h3>
+    <div class="setx-voices" data-setx-list="f"></div>
+
+    <div class="setx-tip" data-setx-tip hidden></div>
+
+    <h3><label for="setx-rate">Velocidad de la voz: <span data-setx-rate-label>100 %</span></label></h3>
+    <input id="setx-rate" type="range" min="0.7" max="1.3" step="0.05" value="1" data-setx-rate>
+    <div class="setx-scale small muted"><span>Más lenta</span><span>Normal</span><span>Más rápida</span></div>
+
+    <h3>Acento preferido</h3>
+    <div class="seg" role="radiogroup" aria-label="Acento">
+      <button type="button" class="seg-btn" data-setx-accent="en-US" role="radio">🇺🇸 Estados Unidos</button>
+      <button type="button" class="seg-btn" data-setx-accent="en-GB" role="radio">🇬🇧 Reino Unido</button>
+    </div>
+
+    <p class="setx-foot">
+      <button type="button" class="trx-btn" data-setx-reset>Restablecer</button>
+      <span class="small muted">Los ajustes se guardan en este navegador.</span>
+    </p>
+  </div>
+</section>

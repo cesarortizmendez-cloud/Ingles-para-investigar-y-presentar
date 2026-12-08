@@ -332,6 +332,8 @@ class ChapterTests(TestCase):
             self.assertContains(r, "data-trx-open")
             self.assertContains(r, "data-trx-say-out")
             self.assertContains(r, "js/translator.js")
+            self.assertContains(r, "data-setx-open")
+            self.assertContains(r, "js/settings.js")
 
     def test_chapter_page_shows_songs(self):
         r = self.client.get(reverse("chapter", args=["B01"]))

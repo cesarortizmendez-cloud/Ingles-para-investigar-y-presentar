@@ -21,6 +21,73 @@
   var FEMALE = /female|mujer|zira|aria|jenny|michelle|samantha|victoria|karen|moira|tessa|ava|emma|ana\b|paulina|sabina|helena|laura|dalia|paloma|elena|m[oó]nica|catalina|google us english|google español/i;
   var voices = [];
 
+  // ---- Catálogo de voces en inglés ordenadas por naturalidad (para Ajustes y para elegir por defecto).
+  // Cada patrón se busca en el nombre o el voiceURI. q: 3 = casi humana (neuronal), 2 = natural, 1 = aceptable.
+  var CATALOG = [
+    // Microsoft Edge (voces neuronales «Online (Natural)», gratis en Edge con conexión)
+    { re: /\bAndrew(Multilingual)?\b.*(Natural|Online)/i, g: "m", q: 3, label: "Andrew", src: "Microsoft Edge" },
+    { re: /\bBrian(Multilingual)?\b.*(Natural|Online)/i, g: "m", q: 3, label: "Brian", src: "Microsoft Edge" },
+    { re: /\bGuy\b.*(Natural|Online)/i, g: "m", q: 3, label: "Guy", src: "Microsoft Edge" },
+    { re: /\bChristopher\b.*(Natural|Online)/i, g: "m", q: 3, label: "Christopher", src: "Microsoft Edge" },
+    { re: /\b(Eric|Roger|Steffan)\b.*(Natural|Online)/i, g: "m", q: 3, src: "Microsoft Edge" },
+    { re: /\b(Ryan|Thomas)\b.*(Natural|Online)/i, g: "m", q: 3, src: "Microsoft Edge", note: "británico" },
+    { re: /\b(William)\b.*(Natural|Online)/i, g: "m", q: 3, src: "Microsoft Edge", note: "australiano" },
+    { re: /\bAva(Multilingual)?\b.*(Natural|Online)/i, g: "f", q: 3, label: "Ava", src: "Microsoft Edge" },
+    { re: /\bEmma(Multilingual)?\b.*(Natural|Online)/i, g: "f", q: 3, label: "Emma", src: "Microsoft Edge" },
+    { re: /\bJenny\b.*(Natural|Online)/i, g: "f", q: 3, label: "Jenny", src: "Microsoft Edge" },
+    { re: /\bAria\b.*(Natural|Online)/i, g: "f", q: 3, label: "Aria", src: "Microsoft Edge" },
+    { re: /\bMichelle\b.*(Natural|Online)/i, g: "f", q: 3, label: "Michelle", src: "Microsoft Edge" },
+    { re: /\b(Sonia|Libby|Maisie)\b.*(Natural|Online)/i, g: "f", q: 3, src: "Microsoft Edge", note: "británica" },
+    { re: /\b(Natasha)\b.*(Natural|Online)/i, g: "f", q: 3, src: "Microsoft Edge", note: "australiana" },
+    // Apple (macOS, iPhone, iPad): variantes Premium / Mejorada
+    { re: /\b(Evan|Nathan)\b.*(Premium|Enhanced|Mejorad)/i, g: "m", q: 3, src: "Apple" },
+    { re: /\b(Tom|Aaron|Daniel|Oliver)\b.*(Premium|Enhanced|Mejorad)/i, g: "m", q: 2, src: "Apple" },
+    { re: /\b(Ava|Zoe|Allison|Serena)\b.*(Premium|Enhanced|Mejorad)/i, g: "f", q: 3, src: "Apple" },
+    { re: /\b(Samantha|Susan|Kate|Karen|Moira|Tessa|Nicky)\b.*(Premium|Enhanced|Mejorad)/i, g: "f", q: 2, src: "Apple" },
+    { re: /^(Evan|Nathan|Tom|Aaron|Alex|Daniel|Oliver|Lee)\b/i, g: "m", q: 1, src: "Apple" },
+    { re: /^(Ava|Zoe|Allison|Samantha|Susan|Karen|Moira|Tessa|Kate|Serena|Nicky|Martha)\b/i, g: "f", q: 1, src: "Apple" },
+    // Google (Chrome en computador)
+    { re: /Google US English/i, g: "f", q: 2, label: "Google (EE. UU.)", src: "Google Chrome" },
+    { re: /Google UK English Female/i, g: "f", q: 2, label: "Google (Reino Unido)", src: "Google Chrome", note: "británica" },
+    { re: /Google UK English Male/i, g: "m", q: 2, label: "Google (Reino Unido)", src: "Google Chrome", note: "británico" },
+    // Android y Chromebook (voces de Google con conexión): códigos internos con género conocido
+    { re: /en-us-x-(tpd|iol|iom)/i, g: "m", q: 2, src: "Google (Android)" },
+    { re: /en-us-x-(tpc|tpf|sfg|iob|iog)/i, g: "f", q: 2, src: "Google (Android)" }
+  ];
+  // Voces que suenan robóticas o de juguete: nunca se ofrecen ni se eligen solas.
+  var ROBOTIC = /\b(Desktop|eSpeak|Eloquence|Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Junior|Ralph|Fred|Kathy|Princess|Deranged|Hysterical|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Agnes|Bruce|Vicki|Victoria)\b|Microsoft (David|Zira|Mark|Hazel|George|Susan)\b(?!.*(Natural|Online))|\bAna\b.*(Natural|Online)/i;
+
+  function info(v) {
+    var hay = (v.name || "") + " " + (v.voiceURI || "");
+    if (ROBOTIC.test(hay)) return null;
+    for (var i = 0; i < CATALOG.length; i++) {
+      var c = CATALOG[i];
+      if (c.re.test(hay)) {
+        var m = hay.match(/\b([A-Z][a-z]+)(Multilingual)?\b/);
+        var label = c.label || (v.name || "").replace(/^Microsoft\s+/, "").replace(/\s+Online.*$/, "").replace(/\s*\(.*$/, "").replace(/Multilingual/, "").trim() || (m && m[1]) || v.name;
+        if (/^Android|^English|x-/.test(label)) label = (c.g === "m" ? "Voz masculina" : "Voz femenina") + " de Google";
+        return { voice: v, gender: c.g, q: c.q, rank: CATALOG.length - i, label: label, src: c.src, note: c.note || "" };
+      }
+    }
+    return null;
+  }
+  /** Voces en inglés recomendadas en este equipo: {f:[…], m:[…]} ordenadas de más a menos natural. */
+  function recommended(lang) {
+    var base = (lang || "en").slice(0, 2), out = { f: [], m: [] }, seen = {};
+    var acc = (prefs().accent || "en-US").toLowerCase();
+    (synth ? synth.getVoices() : []).forEach(function (v) {
+      if ((v.lang || "").replace("_", "-").toLowerCase().indexOf(base) !== 0) return;
+      var it = info(v);
+      if (!it || seen[v.voiceURI]) return;
+      seen[v.voiceURI] = 1;
+      it.score = it.q * 100 + it.rank + ((v.lang || "").replace("_", "-").toLowerCase() === acc ? 15 : 0) + (v.localService ? 0 : 1);
+      out[it.gender].push(it);
+    });
+    out.f.sort(function (a, b) { return b.score - a.score; });
+    out.m.sort(function (a, b) { return b.score - a.score; });
+    return out;
+  }
+
   function emit(ev, data) {
     (listeners[ev] || []).slice().forEach(function (fn) { try { fn(data || {}); } catch (e) { /* un oyente no debe cortar la voz */ } });
   }
@@ -45,6 +112,8 @@
     if (MALE.test(v.name) && !isFemale) s += 100;
     if (isFemale) s -= 60;
     if (/natural|neural|online|premium|enhanced/i.test(v.name)) s += 30;
+    var it = info(v);
+    if (it) s += it.q * 40; else if (ROBOTIC.test(v.name + " " + v.voiceURI)) s -= 400;
     return s;
   }
   function list(lang) {
@@ -53,9 +122,27 @@
     return voices.filter(function (v) { return norm(v.lang).indexOf(base) === 0; })
       .sort(function (a, b) { return score(b, lang) - score(a, lang); });
   }
+  function byUri(L, uri) {
+    if (!uri) return null;
+    for (var i = 0; i < L.length; i++) if (L[i].voiceURI === uri) return L[i];
+    return null;
+  }
+  function chosen(lang, g) {                      // voz elegida en Ajustes para ese género (o la mejor del equipo)
+    var base = lang.slice(0, 2), p = prefs(), L = list(lang);
+    var v = byUri(L, p[base + "_" + g]);
+    if (v) return v;
+    var rec = recommended(lang)[g];
+    return rec.length ? rec[0].voice : null;
+  }
   function pick(lang) {
-    var base = lang.slice(0, 2), wanted = prefs()[base], L = list(lang);
-    if (wanted) { for (var i = 0; i < L.length; i++) if (L[i].voiceURI === wanted) return L[i]; }
+    var base = lang.slice(0, 2), p = prefs(), L = list(lang);
+    if (base === "en" && (p.main === "f" || p.main === "m")) {
+      var c = chosen(lang, p.main);
+      if (c) return c;
+    }
+    var wanted = byUri(L, p[base]);
+    if (wanted) return wanted;
+    if (base === "en") { var m = chosen(lang, "m"); if (m) return m; }
     return L[0] || null;
   }
 
@@ -79,6 +166,10 @@
   function pickFor(lang, gender) {
     var def = pick(lang);
     if (gender !== "f" && gender !== "m") return { voice: def, pitch: 1 };
+    if (lang.slice(0, 2) === "en") {
+      var mine = chosen(lang, gender);
+      if (mine) return { voice: mine, pitch: 1 };
+    }
     var L = list(lang);
     if (gender === "m") {
       if (def && isMale(def)) return { voice: def, pitch: 1 };
@@ -121,7 +212,8 @@
       var choice = pickFor(lang, seg.gender), v = choice.voice;
       u.lang = v ? v.lang : lang;
       if (v) u.voice = v;
-      var rate = (opts.rate || 1) * (lang.indexOf("en") === 0 ? (opts.enRate || 0.94) : 1);
+      var rate = (opts.rate || 1) * (lang.indexOf("en") === 0 ? (opts.enRate || 0.94) : 1) * (parseFloat(prefs().rate) || 1);
+      rate = Math.max(0.5, Math.min(1.6, rate));
       u.rate = rate;
       u.pitch = Math.max(0.1, Math.min(2, (opts.pitch || 1) * choice.pitch));
       var got = false, info = { seg: { text: text, lang: lang, gender: seg.gender || "", speaker: seg.speaker || "" }, index: idx, owner: opts.owner, rate: rate };
@@ -154,6 +246,12 @@
     isSpeaking: function () { return speaking; },
     on: function (ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
     list: list, pick: pick, pickFor: pickFor, prefs: prefs, setPreferred: setPreferred,
+    recommended: recommended, info: info,
+    setPref: function (k, v) {
+      var p = prefs(); if (v === null || v === undefined || v === "") delete p[k]; else p[k] = v;
+      try { window.localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* sin almacenamiento */ }
+      emit("voices", {});
+    },
   };
   window.addEventListener("pagehide", function () { if (synth) synth.cancel(); });
 })();

@@ -28,6 +28,9 @@
     <button class="trx-open" type="button" data-trx-open aria-expanded="false" title="Traductor (Alt+T)">
       <span aria-hidden="true">🌐</span><span class="trx-open-text">Traductor</span>
     </button>
+    <button class="setx-open" type="button" data-setx-open aria-expanded="false" title="Ajustes: voces y velocidad" aria-label="Ajustes">
+      <span aria-hidden="true">⚙️</span>
+    </button>
     {% if user.is_authenticated %}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-nav-toggle>
       <span class="sr-only">Menú</span><span class="burger" aria-hidden="true"></span>
@@ -144,5 +147,7 @@
 <script src="{% static 'js/pwa.js' %}" defer></script>
 {% include "_translator.html" %}
 <script src="{% static 'js/translator.js' %}" defer></script>
+{% include "_settings.html" %}
+<script src="{% static 'js/settings.js' %}" defer></script>
 </body>
 </html>
