@@ -78,8 +78,39 @@ def _units(pkg) -> dict[str, str]:
             for lid, a in contract.iter_activities(pkg.data) if lid != "deferred"}
 
 
-def chapter_progress(pkg, attempts: list[dict]) -> dict:
-    """Avance de un capítulo a partir de los intentos (ordenados por fecha) de ese capítulo."""
+def vocab_words(pkg) -> dict[str, list[str]]:
+    """{id del recurso «wordlist»: [palabras]} del vocabulario del capítulo (las que se pronuncian para avanzar)."""
+    return {r["id"]: [w["form"] for w in r.get("words", []) if w.get("form")]
+            for r in pkg.data.get("resources", []) if r.get("type") == "wordlist"}
+
+
+def pron_context(user_ids) -> dict[int, dict]:
+    """{user_id: {"on": exige pronunciación, "threshold": nota mínima, "best": {capítulo: {palabra: mejor nota}}}}.
+
+    Quien estudia en modo sin micrófono no tiene la exigencia (no podría cumplirla)."""
+    from accounts.models import Profile
+    from .models import PronunciationScore
+    ids = list(user_ids)
+    out = {uid: {"on": True, "threshold": 80, "best": {}} for uid in ids}
+    for uid, thr, nomic in Profile.objects.filter(user_id__in=ids).values_list("user_id", "pron_threshold", "no_mic_mode"):
+        out[uid]["threshold"] = thr or 80
+        out[uid]["on"] = not nomic
+    for uid, ch, text, best in PronunciationScore.objects.filter(user_id__in=ids).values_list("user_id", "chapter_code", "text", "best"):
+        out[uid]["best"].setdefault(ch, {})[text] = best
+    return out
+
+
+def _pron_for(ctx: dict | None, code: str) -> dict | None:
+    if not ctx or not ctx.get("on"):
+        return None
+    return {"threshold": ctx["threshold"], "best": ctx["best"].get(code, {})}
+
+
+def chapter_progress(pkg, attempts: list[dict], pron: dict | None = None) -> dict:
+    """Avance de un capítulo a partir de los intentos (ordenados por fecha) de ese capítulo.
+
+    pron = {"threshold": n, "best": {palabra: mejor nota}}: cada palabra del vocabulario es una unidad más del
+    avance y cuenta solo si su mejor nota de pronunciación llega al mínimo. Sin pron (modo sin micrófono) no se exige."""
     units = _units(pkg)
     seen, first_closed = set(), []
     for a in attempts:
@@ -89,14 +120,22 @@ def chapter_progress(pkg, attempts: list[dict]) -> dict:
         seen.add(unit)
         if a["activity_type"] in grading.CLOSED_TYPES and a["status"] == grading.GRADED and a["score"] is not None:
             first_closed.append(a["score"])
-    prog = plan.day_progress(len(set(units.values())), len(seen), first_closed)
+    vocab = vocab_words(pkg) if pron else {}
+    n_words = sum(len(v) for v in vocab.values())
+    passed = {r: [w for w in ws if (pron["best"].get(w) or 0) >= pron["threshold"]] for r, ws in vocab.items()}
+    n_passed = sum(len(v) for v in passed.values())
+    prog = plan.day_progress(len(set(units.values())) + n_words, len(seen) + n_passed, first_closed)
+    prog["pron"] = {"total": n_words, "passed": n_passed, "threshold": pron["threshold"]} if pron else None
     blocks = []
     for lsn in pkg.data["lessons"]:
         lunits = {units[a["id"]] for a in lsn["activities"] if a["id"] in units}
         label, icon = BLOCK_LABELS.get(lsn["kind"], (lsn["kind"].capitalize(), "•"))
+        w_total = sum(len(vocab[r]) for r in lsn.get("resources", []) if r in vocab)
+        w_done = sum(len(passed[r]) for r in lsn.get("resources", []) if r in passed)
         blocks.append({"kind": lsn["kind"], "label": label, "icon": icon, "minutes": lsn.get("minutes", 0),
-                       "done": len(lunits & seen), "total": len(lunits), "lesson_id": lsn["id"],
-                       "lesson": lsn})
+                       "done": len(lunits & seen) + w_done, "total": len(lunits) + w_total, "lesson_id": lsn["id"],
+                       "lesson": lsn, "exercises": len(lunits),
+                       "words": {"done": w_done, "total": w_total, "threshold": pron["threshold"]} if w_total else None})
     prog["blocks"] = blocks
     return prog
 
@@ -116,7 +155,9 @@ def progress_all(user, packages: dict | None = None) -> dict[str, dict]:
     from .services import current_packages
     packages = packages if packages is not None else current_packages()
     by_chapter = _attempts_by_user_chapter([user.pk]).get(user.pk, {})
-    return {c: chapter_progress(packages[c], by_chapter.get(c, [])) for c in load_map()["order"] if c in packages}
+    pctx = pron_context([user.pk]).get(user.pk)
+    return {c: chapter_progress(packages[c], by_chapter.get(c, []), _pron_for(pctx, c))
+            for c in load_map()["order"] if c in packages}
 
 
 def overview_from_progress(progress: dict[str, dict], packages: dict, recommended: str | None = None) -> dict:

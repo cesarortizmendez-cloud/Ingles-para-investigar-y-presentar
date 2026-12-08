@@ -25,6 +25,14 @@
     <input id="setx-rate" type="range" min="0.7" max="1.3" step="0.05" value="1" data-setx-rate>
     <div class="setx-scale small muted"><span>Más lenta</span><span>Normal</span><span>Más rápida</span></div>
 
+    <h3><label for="setx-pron">Nota mínima de pronunciación: <span data-setx-pron-label>{{ user.profile.pron_threshold|default:80 }}</span></label></h3>
+    <p class="small muted">Una palabra del vocabulario suma a tu avance solo cuando tu mejor nota con 🎤 Pronunciar llega a este valor.
+      Más alto = más exigente.{% if user.profile.no_mic_mode %} Ahora estudias en modo «sin micrófono», así que no se exige.{% endif %}</p>
+    <input id="setx-pron" type="range" min="50" max="100" step="5" value="{{ user.profile.pron_threshold|default:80 }}"
+           data-setx-pron data-url="{% url 'pron_threshold' %}" data-csrf="{{ csrf_token }}">
+    <div class="setx-scale small muted"><span>50 · flexible</span><span>80 · recomendado</span><span>100 · perfecto</span></div>
+    <p class="small" data-setx-pron-msg aria-live="polite"></p>
+
     <h3>Acento preferido</h3>
     <div class="seg" role="radiogroup" aria-label="Acento">
       <button type="button" class="seg-btn" data-setx-accent="en-US" role="radio">🇺🇸 Estados Unidos</button>

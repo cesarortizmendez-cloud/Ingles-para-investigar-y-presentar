@@ -13,6 +13,8 @@
 <p class="small">{% if show_all %}Mostrando todas las variantes de especialidad. <a href="?">Ver solo la mía</a>{% else %}Se muestra la variante de tu especialidad. <a href="?variantes=todas">Ver otras variantes</a>{% endif %}</p>
 {% endif %}
 
+{% if pron_state %}{{ pron_state|json_script:"pron-state" }}
+<p class="pron-rule small">🎤 <strong>Pronunciación:</strong> {% if pron_state.on %}cada palabra del vocabulario suma a tu avance cuando tu mejor nota llega a <strong data-pron-thr>{{ pron_state.threshold }}</strong> (puedes cambiar esa nota mínima en ⚙️ Ajustes).{% else %}estás en modo «sin micrófono»: la pronunciación no se exige para avanzar.{% endif %}</p>{% endif %}
 {% for r in lesson_resources %}{% include "curriculum/_resource.html" with r=r %}{% endfor %}
 
 {% if data.language_focus.lexis and not is_diagnostic and not is_day %}

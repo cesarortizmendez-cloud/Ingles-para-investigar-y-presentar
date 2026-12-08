@@ -64,3 +64,24 @@ class ChapterProgress(models.Model):
 
     def __str__(self):
         return f"{self.user} · {self.chapter_code} · {self.last_state}"
+
+
+class PronunciationScore(models.Model):
+    """Mejor nota de pronunciación (0–100) de un alumno para una palabra del vocabulario de un capítulo.
+
+    La palabra cuenta para el avance del capítulo cuando su mejor nota llega al mínimo del alumno
+    (Profile.pron_threshold, que se ajusta en ⚙️ Ajustes)."""
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="pronunciation_scores")
+    chapter_code = models.CharField(max_length=10)
+    text = models.CharField(max_length=200)
+    best = models.PositiveSmallIntegerField(default=0)
+    attempts = models.PositiveIntegerField(default=0)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        unique_together = [("user", "chapter_code", "text")]
+        verbose_name = "nota de pronunciación"
+        verbose_name_plural = "notas de pronunciación"
+
+    def __str__(self):
+        return f"{self.user} · {self.chapter_code} · {self.text} · {self.best}"

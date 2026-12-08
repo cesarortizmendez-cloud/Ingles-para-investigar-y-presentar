@@ -10,4 +10,6 @@ urlpatterns = [
     path("capitulo/<str:code>/leccion/<str:lesson_id>/", views.lesson_view, name="lesson"),
     path("capitulo/<str:code>/diferido/", views.deferred_view, name="deferred"),
     path("diagnostico/", views.diagnostic_index, name="diagnostic"),
+    path("pronunciacion/nota/", views.pron_record, name="pron_record"),
+    path("pronunciacion/minimo/", views.pron_threshold, name="pron_threshold"),
 ]

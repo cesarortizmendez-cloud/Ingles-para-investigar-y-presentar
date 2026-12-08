@@ -285,6 +285,12 @@ def _complete(user, code, score=1.0):
             Attempt.objects.create(user=user, package=pkg, chapter_code=code, lesson_id=lsn["id"],
                                    activity_id=a["id"], activity_type=a["type"], status="corregido", score=score,
                                    correct=score >= 0.7, response={"text": "x"})
+    # vocabulario pronunciado con nota 100 (cuenta para el avance desde que la pronunciación es requisito)
+    from curriculum import course_map
+    from curriculum.models import PronunciationScore
+    for words in course_map.vocab_words(pkg).values():
+        for w in words:
+            PronunciationScore.objects.update_or_create(user=user, chapter_code=code, text=w, defaults={"best": 100})
     return pkg
 
 
@@ -413,6 +419,34 @@ class ChapterTests(TestCase):
         self.assertRedirects(self.client.get("/plan/base20/dia/3/"), reverse("chapter", args=["B03"]), fetch_redirect_response=False)
         self.assertEqual(self.client.get("/plan/").status_code, 302)
         self.assertEqual(self.client.get("/plan/dia/41/").status_code, 404)
+
+    def test_vocabulary_counts_only_with_good_pronunciation(self):
+        from curriculum import course_map
+        from curriculum.models import PronunciationScore
+        pkg = ContentPackage.objects.get(code="B01", is_current=True)
+        words = [w for ws in course_map.vocab_words(pkg).values() for w in ws]
+        self.assertTrue(words)
+        _complete(self.user, "B01")
+        PronunciationScore.objects.filter(user=self.user).delete()      # ejercicios hechos, vocabulario sin pronunciar
+        self.assertFalse(course_map.progress_all(self.user)["B01"]["done"])
+        url = reverse("pron_record")
+        r = self.client.post(url, {"chapter": "B01", "text": words[0], "score": "72"}).json()
+        self.assertTrue(r["ok"]); self.assertFalse(r["passed"]); self.assertEqual(r["threshold"], 80)
+        self.client.post(url, {"chapter": "B01", "text": words[0], "score": "60"})   # guarda la mejor, no la última
+        self.assertEqual(PronunciationScore.objects.get(user=self.user, text=words[0]).best, 72)
+        self.assertEqual(self.client.post(url, {"chapter": "B01", "text": "not a word", "score": "99"}).status_code, 400)
+        for w in words:
+            self.client.post(url, {"chapter": "B01", "text": w, "score": "85"})
+        self.assertTrue(course_map.progress_all(self.user)["B01"]["done"])
+        # si el alumno sube la exigencia a 90, esas palabras ya no bastan
+        self.assertEqual(self.client.post(reverse("pron_threshold"), {"value": "90"}).json()["threshold"], 90)
+        prog = course_map.progress_all(self.user)["B01"]
+        self.assertFalse(prog["done"]); self.assertEqual(prog["pron"]["passed"], 0)
+        # modo sin micrófono: no se exige
+        prof = self.user.profile; prof.no_mic_mode = True; prof.save()
+        self.assertTrue(course_map.progress_all(self.user)["B01"]["done"])
+        page = self.client.get(reverse("lesson", args=["B01", "B01.1"]))
+        self.assertContains(page, "pron-state")
 
     def test_progress_and_score(self):
         from curriculum import course_map

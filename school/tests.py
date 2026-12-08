@@ -25,6 +25,12 @@ def complete(user, code, score=1.0):
             Attempt.objects.create(user=user, package=pkg, chapter_code=code, lesson_id=lsn["id"], activity_id=a["id"],
                                    activity_type=a["type"], status="corregido", score=score, correct=True,
                                    response={"text": "x"})
+    # vocabulario pronunciado con nota 100 (cuenta para el avance desde que la pronunciación es requisito)
+    from curriculum import course_map
+    from curriculum.models import PronunciationScore
+    for words in course_map.vocab_words(pkg).values():
+        for w in words:
+            PronunciationScore.objects.update_or_create(user=user, chapter_code=code, text=w, defaults={"best": 100})
 
 
 @override_settings(**STATIC)

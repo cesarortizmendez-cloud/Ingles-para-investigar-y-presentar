@@ -967,3 +967,9 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
 .rv-copy-msg { margin: 6px 0 0 !important; min-height: 1.1em; color: #A36A00; font-weight: 600; }
 .rv-copy p.small { margin: 4px 0 0; }
 .rv-copy-msg.ok { color: var(--green); }
+
+/* ---------- Pronunciación que cuenta para el avance ---------- */
+.pron-status { display: inline-block; margin-left: 6px; padding: 2px 10px; border-radius: 999px; font-weight: 600; }
+.pron-status.ok { background: var(--green-soft); color: var(--green); }
+.pron-status.todo { background: #FFF4DB; color: #8A5A00; }
+.pron-rule { background: #EEF3FB; border: 1px solid #D5E1F3; border-radius: 12px; padding: 8px 12px; }

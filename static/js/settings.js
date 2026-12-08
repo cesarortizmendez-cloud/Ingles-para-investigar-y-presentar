@@ -172,6 +172,25 @@
     var g = prefs().main || "m", r = V.pickFor("en-US", g);
     if (r && r.voice) test(g, r.voice);
   });
+  // Nota mínima de pronunciación (se guarda en el servidor: decide qué palabras cuentan para el avance)
+  var pron = box.querySelector("[data-setx-pron]");
+  if (pron) {
+    var plabel = box.querySelector("[data-setx-pron-label]"), pmsg = box.querySelector("[data-setx-pron-msg]");
+    pron.addEventListener("input", function () { plabel.textContent = pron.value; });
+    pron.addEventListener("change", function () {
+      var body = new FormData(); body.append("value", pron.value);
+      pmsg.textContent = "Guardando…";
+      fetch(pron.dataset.url, { method: "POST", body: body, credentials: "same-origin", headers: { "X-CSRFToken": pron.dataset.csrf } })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (!d.ok) throw new Error();
+          pmsg.textContent = "✓ Guardado: desde ahora cuentan las palabras con " + d.threshold + " o más.";
+          document.querySelectorAll("[data-pron-thr]").forEach(function (el) { el.textContent = d.threshold; });
+        })
+        .catch(function () { pmsg.textContent = "No se pudo guardar. Revisa tu conexión."; });
+    });
+  }
+
   box.querySelector("[data-setx-reset]").addEventListener("click", function () {
     ["main", "en_m", "en_f", "rate", "accent", "en"].forEach(function (k) { V.setPref(k, null); });
     showAll = { m: false, f: false };

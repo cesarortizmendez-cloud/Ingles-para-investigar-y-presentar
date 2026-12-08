@@ -206,6 +206,50 @@
   var Recognition = root.SpeechRecognition || root.webkitSpeechRecognition;
   var active = null;
 
+  // ---- Palabras del vocabulario que cuentan para el avance (nota ≥ mínimo del alumno, en ⚙️ Ajustes)
+  var PRON = null;
+  try { var st = document.getElementById("pron-state"); if (st) PRON = JSON.parse(st.textContent); } catch (e) { PRON = null; }
+  function csrfToken() {
+    var m = document.cookie.match(/(?:^|; )csrftoken=([^;]+)/);
+    if (m) return decodeURIComponent(m[1]);
+    var i = document.querySelector('input[name="csrfmiddlewaretoken"]');
+    return i ? i.value : "";
+  }
+  function pronStatus(box) {
+    var el = box.querySelector("[data-pron-status]");
+    if (!el || !PRON) return;
+    var best = PRON.best[box.dataset.text];
+    el.hidden = false;
+    if (!PRON.on) { el.className = "pron-status small"; el.textContent = "Modo sin micrófono: no se exige."; return; }
+    if (best != null && best >= PRON.threshold) {
+      el.className = "pron-status small ok";
+      el.textContent = "✓ Cuenta para tu avance (mejor " + best + ")";
+    } else {
+      el.className = "pron-status small todo";
+      el.textContent = best != null ? "Tu mejor: " + best + " · necesitas " + PRON.threshold + " para que cuente"
+                                    : "Pronúnciala con " + PRON.threshold + " o más para que cuente";
+    }
+  }
+  function sendScore(box, score) {
+    if (!PRON || !box.dataset.chapter) return;
+    var prev = PRON.best[box.dataset.text];
+    if (prev == null || score > prev) PRON.best[box.dataset.text] = score;
+    pronStatus(box);
+    var body = new FormData();
+    body.append("chapter", box.dataset.chapter); body.append("text", box.dataset.text); body.append("score", String(score));
+    fetch(PRON.url, { method: "POST", body: body, credentials: "same-origin", headers: { "X-CSRFToken": csrfToken() } })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) return;
+        PRON.best[box.dataset.text] = d.best; PRON.threshold = d.threshold; pronStatus(box);
+        if (d.required && score >= d.threshold && (prev == null || prev < d.threshold)) {
+          var el = box.querySelector("[data-pron-status]");
+          if (el) el.textContent = "✓ ¡Sumó a tu avance! (" + d.best + ")";
+        }
+      })
+      .catch(function () { /* sin conexión: se intentará la próxima vez */ });
+  }
+
   function bestKey(text) { return "pron-best:" + text; }
   function getBest(text) { try { return parseInt(localStorage.getItem(bestKey(text)), 10) || null; } catch (e) { return null; } }
   function setBest(text, s) { try { localStorage.setItem(bestKey(text), String(s)); } catch (e) { /* sin almacenamiento */ } }
@@ -316,7 +360,7 @@
       box.classList.remove("listening");
       label.textContent = "Pronunciar";
       if (active && active.rec === rec) active = null;
-      if (alternatives.length) render(box, bestOf(text, alternatives));
+      if (alternatives.length) { var res = bestOf(text, alternatives); render(box, res); sendScore(box, res.score); }
       else if (!gotResult) message(box, "No te escuché. Toca 🎤 y habla cerca del micrófono.");
     };
     try { rec.start(); } catch (err) { stopActive(); message(box, "No se pudo iniciar el micrófono. Inténtalo otra vez."); }
@@ -334,6 +378,7 @@
         if (tag) { tag.textContent = "Mejor: " + prev; tag.hidden = false; }
       }
       btn.addEventListener("click", function () { listen(box); });
+      if (box.dataset.chapter) pronStatus(box);
     });
   }
 

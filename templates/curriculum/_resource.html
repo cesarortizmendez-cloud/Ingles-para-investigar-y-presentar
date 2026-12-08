@@ -19,7 +19,7 @@
             <strong lang="en" class="word-form">{{ w.form }}</strong>
             {% include "activities/_tts.html" with text=w.form label="" %}
           </div>
-          {% include "activities/_speak.html" with text=w.form %}
+          {% include "activities/_speak.html" with text=w.form chapter=pron_state.chapter %}
           <div class="word-es">{{ w.meaning_es }}</div>
           <p lang="en" class="word-ex">{{ w.example }}</p>
           <div class="word-tools">

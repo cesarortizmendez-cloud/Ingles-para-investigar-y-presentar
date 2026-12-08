@@ -2,6 +2,7 @@ from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.http import Http404
 from django.shortcuts import redirect, render
+from django.views.decorators.http import require_POST
 from django.urls import reverse
 
 from activities.models import Attempt
@@ -45,7 +46,7 @@ def chapter_detail(request, code: str):
     attempts = list(Attempt.objects.filter(user=request.user, chapter_code=code)
                     .exclude(source__in=["diagnostico", "diferido"]).order_by("created_at")
                     .values("activity_id", "status", "score", "activity_type"))
-    prog = course_map.chapter_progress(pkg, attempts)
+    prog = course_map.chapter_progress(pkg, attempts, course_map._pron_for(course_map.pron_context([request.user.pk])[request.user.pk], code))
     blocks = prog["blocks"]
     next_block = next((b for b in blocks if b["done"] < b["total"]), blocks[0])
     order = course_map.load_map()["order"]
@@ -94,7 +95,15 @@ def lesson_view(request, code: str, lesson_id: str):
     lessons = pkg.data["lessons"]
     idx = next(i for i, x in enumerate(lessons) if x["id"] == lesson_id)
     has_variants = any(a.get("variant_group") for a in lsn["activities"])
+    pron_state = None
+    if pkg.kind in ("chapter", "day") and course_map.vocab_words(pkg):
+        from .models import PronunciationScore
+        pron_state = {"chapter": code, "threshold": profile.pron_threshold, "on": not profile.no_mic_mode,
+                      "url": reverse("pron_record"),
+                      "best": dict(PronunciationScore.objects.filter(user=request.user, chapter_code=code)
+                                   .values_list("text", "best"))}
     return render(request, "curriculum/lesson.html", {
+        "pron_state": pron_state,
         "pkg": pkg, "data": pkg.data, "lesson": lsn, "activities": vms,
         "lesson_resources": [resources[r] for r in lsn.get("resources", []) if r in resources],
         "prev": lessons[idx - 1] if idx > 0 else None,
@@ -141,3 +150,47 @@ def diagnostic_index(request):
             .values("activity_id").distinct().count()
         rows.append({"lesson": lsn, "done": done, "total": len(ids)})
     return render(request, "curriculum/diagnostic_index.html", {"pkg": pkg, "rows": rows})
+
+
+@login_required
+@require_POST
+def pron_record(request):
+    """Guarda la mejor nota de pronunciación de una palabra del vocabulario (la manda static/js/pronounce.js)."""
+    from django.http import JsonResponse
+    from accounts.models import get_profile
+    from .models import PronunciationScore
+    code = request.POST.get("chapter", "")
+    text = request.POST.get("text", "").strip()
+    try:
+        score = max(0, min(100, int(float(request.POST.get("score", "0")))))
+    except ValueError:
+        return JsonResponse({"ok": False}, status=400)
+    pkg = current_packages().get(code)
+    if not pkg or text not in {w for ws in course_map.vocab_words(pkg).values() for w in ws}:
+        return JsonResponse({"ok": False, "message": "Esta palabra no es del vocabulario del capítulo."}, status=400)
+    obj, _ = PronunciationScore.objects.get_or_create(user=request.user, chapter_code=code, text=text)
+    obj.attempts += 1
+    if score > obj.best:
+        obj.best = score
+    obj.save()
+    profile = get_profile(request.user)
+    thr = profile.pron_threshold
+    return JsonResponse({"ok": True, "best": obj.best, "threshold": thr, "passed": obj.best >= thr,
+                         "required": not profile.no_mic_mode})
+
+
+@login_required
+@require_POST
+def pron_threshold(request):
+    """Cambia la nota mínima de pronunciación del alumno (⚙️ Ajustes)."""
+    from django.http import JsonResponse
+    from accounts.models import get_profile
+    try:
+        value = int(request.POST.get("value", ""))
+    except ValueError:
+        return JsonResponse({"ok": False}, status=400)
+    value = max(50, min(100, round(value / 5) * 5))
+    profile = get_profile(request.user)
+    profile.pron_threshold = value
+    profile.save(update_fields=["pron_threshold", "updated_at"])
+    return JsonResponse({"ok": True, "threshold": value})

@@ -48,6 +48,7 @@ def rows(users) -> list[dict]:
     ids = [u.pk for u in users]
     packages = current_packages()
     attempts = course_map._attempts_by_user_chapter(ids)
+    pron = course_map.pron_context(ids)
     tests = {}
     for r in LevelResult.objects.filter(user_id__in=ids).order_by("-created_at"):
         tests.setdefault(r.user_id, r)
@@ -59,7 +60,7 @@ def rows(users) -> list[dict]:
     out = []
     for u in users:
         by_ch = attempts.get(u.pk, {})
-        progress = {c: course_map.chapter_progress(packages[c], by_ch.get(c, []))
+        progress = {c: course_map.chapter_progress(packages[c], by_ch.get(c, []), course_map._pron_for(pron.get(u.pk), c))
                     for c in course_map.load_map()["order"] if c in packages}
         test = tests.get(u.pk)
         ov = course_map.overview_from_progress(progress, packages, _recommended(test))

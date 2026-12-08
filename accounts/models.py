@@ -43,6 +43,9 @@ class Profile(models.Model):
                                   help_text="Día 1 del plan base (preparatorio). Puede hacerse antes o en paralelo al de 40 días.")
     daily_minutes = models.PositiveIntegerField("Minutos diarios para el plan", default=120)
     keep_recordings_days = models.PositiveIntegerField("Conservar grabaciones (días; 0 = hasta que las elimine)", default=0)
+    pron_threshold = models.PositiveSmallIntegerField(
+        "Nota mínima de pronunciación (%)", default=80,
+        help_text="Una palabra del vocabulario cuenta para el avance solo si su mejor nota de pronunciación llega a este valor.")
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 

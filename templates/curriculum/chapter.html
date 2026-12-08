@@ -39,7 +39,7 @@
   <li class="step{% if b.done == b.total %} full{% elif b.done %} part{% endif %}{% if b.lesson_id == next_block.lesson_id and not progress.done %} next{% endif %}">
     <a href="{% url 'lesson' data.id b.lesson_id %}">
       <span class="step-n">{{ forloop.counter }}</span><span class="step-icon">{{ b.icon }}</span>
-      <span class="step-body"><strong>{{ b.label }}</strong><span class="muted small">{% if b.minutes %}{{ b.minutes }} min · {% endif %}{{ b.lesson.title }} · {{ b.total }} ejercicio{{ b.total|pluralize }}</span>
+      <span class="step-body"><strong>{{ b.label }}</strong><span class="muted small">{% if b.minutes %}{{ b.minutes }} min · {% endif %}{{ b.lesson.title }} · {{ b.exercises }} ejercicio{{ b.exercises|pluralize }}{% if b.words %} + {{ b.words.total }} palabras para pronunciar ({{ b.words.done }} con nota ≥ {{ b.words.threshold }}){% endif %}</span>
         <span class="mini-progress"><span style="width: {% widthratio b.done b.total 100 %}%"></span></span></span>
       <span class="step-state">{% if b.done == b.total %}✓{% else %}{{ b.done }}/{{ b.total }}{% endif %}</span>
     </a>
