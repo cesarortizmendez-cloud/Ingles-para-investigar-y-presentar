@@ -3,7 +3,7 @@
 {% block content %}
 <h1>Panel: avance de alumnos</h1>
 <p class="muted">Filtra por curso, RUT o nombre. El avance son los capítulos aprobados (80 % de ejercicios y 70 % de aciertos); el puntaje es el promedio de aciertos en el primer intento; el nivel MCER y el puntaje 10–990 vienen de la última prueba de nivel.</p>
-<p><a class="button ghost" href="{% url 'panel_courses' %}">Cursos y códigos</a> <a class="button ghost" href="{% url 'panel_export' %}?{{ query }}">Descargar Excel (CSV)</a> <a class="button ghost" href="{% url 'admin:index' %}">Administración</a></p>
+<p><a class="button ghost" href="{% url 'panel_courses' %}">Cursos y códigos</a> <a class="button ghost" href="{% url 'panel_videos' %}">Revisar videos</a> <a class="button ghost" href="{% url 'panel_export' %}?{{ query }}">Descargar Excel (CSV)</a> <a class="button ghost" href="{% url 'admin:index' %}">Administración</a></p>
 
 <form method="get" class="filters">
   <label>Curso

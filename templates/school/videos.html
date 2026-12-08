@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% block title %}Revisar videos · Panel{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{% url 'panel' %}">Panel</a> › Revisar videos</p>
+<h1>Revisar videos de las canciones</h1>
+<p class="muted">Algunos sellos discográficos no permiten ver sus videos dentro de otras páginas. Esta revisión prueba los {{ rows|length }} videos en tu navegador (sin sonido) y te dice cuáles se ven dentro de la app y cuáles solo en YouTube. Tarda unos 2 a 3 minutos.</p>
+<p><button type="button" class="button green" id="vc-start">Comenzar la revisión</button>
+  <button type="button" class="button ghost" id="vc-copy" hidden>Copiar la lista de bloqueados</button>
+  <span class="small" id="vc-summary" aria-live="polite"></span></p>
+<textarea id="vc-out" class="copy-field" rows="6" readonly hidden style="width:100%"></textarea>
+
+<div class="table-wrap"><table class="table">
+  <thead><tr><th>Cap.</th><th>Canción</th><th>Video</th><th>Resultado</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+    <tr data-vc data-id="{{ r.id }}" data-line="{{ r.code }}|{{ r.title }}|{{ r.artist }}|{{ r.id }}">
+      <td>{{ r.n }}</td>
+      <td><strong lang="en">{{ r.title }}</strong><br><span class="small muted">{{ r.artist }}</span></td>
+      <td class="small"><a href="{{ r.watch }}" target="_blank" rel="noopener" class="mono">{{ r.id }}</a></td>
+      <td class="small" data-vc-state><span class="vc-wait">sin revisar</span></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+<div class="vc-stage" id="vc-stage" aria-hidden="true"></div>
+
+<script>
+(function () {
+  "use strict";
+  var rows = Array.prototype.slice.call(document.querySelectorAll("[data-vc]"));
+  var stage = document.getElementById("vc-stage");
+  var startBtn = document.getElementById("vc-start"), copyBtn = document.getElementById("vc-copy");
+  var out = document.getElementById("vc-out"), summary = document.getElementById("vc-summary");
+  var NAMES = { 2: "ID inválido", 100: "no existe o es privado", 101: "no permite incrustar", 150: "no permite incrustar", 153: "falta la dirección del sitio" };
+
+  function loadApi() {
+    return new Promise(function (resolve, reject) {
+      if (window.YT && window.YT.Player) return resolve(window.YT);
+      window.onYouTubeIframeAPIReady = function () { resolve(window.YT); };
+      var s = document.createElement("script");
+      s.src = "https://www.youtube.com/iframe_api";
+      s.onerror = reject;
+      document.head.appendChild(s);
+      setTimeout(reject, 15000);
+    });
+  }
+
+  function set(row, cls, text) {
+    row.dataset.result = cls;
+    row.querySelector("[data-vc-state]").innerHTML = '<span class="' + cls + '"></span>';
+    row.querySelector("[data-vc-state] span").textContent = text;
+  }
+
+  function test(YT, row) {
+    return new Promise(function (done) {
+      var holder = document.createElement("div");
+      stage.appendChild(holder);
+      var finished = false, player;
+      function finish(cls, text) {
+        if (finished) return;
+        finished = true;
+        set(row, cls, text);
+        setTimeout(function () { try { player.destroy(); } catch (e) { /* nada */ } holder.remove(); done(); }, 50);
+      }
+      set(row, "vc-wait", "probando…");
+      player = new YT.Player(holder, {
+        host: "https://www.youtube-nocookie.com", videoId: row.dataset.id, width: 320, height: 180,
+        playerVars: { autoplay: 1, mute: 1, rel: 0, playsinline: 1, origin: location.origin },
+        events: {
+          onReady: function (e) { try { e.target.mute(); e.target.playVideo(); } catch (err) { /* nada */ } },
+          onStateChange: function (e) { if (e.data === 1) finish("vc-ok", "✓ se ve en la app"); },
+          onError: function (e) {
+            if (e.data === 5) return;
+            row.dataset.code = e.data;
+            finish("vc-bad", "✗ " + (NAMES[e.data] || "error") + " (" + e.data + ")");
+          }
+        }
+      });
+      setTimeout(function () { finish("vc-wait", "sin respuesta (revísalo a mano)"); }, 15000);
+    });
+  }
+
+  startBtn.addEventListener("click", function () {
+    startBtn.disabled = true;
+    summary.textContent = "Cargando el reproductor de YouTube…";
+    loadApi().then(function (YT) {
+      var queue = rows.slice(), active = 0, total = rows.length, doneCount = 0;
+      return new Promise(function (resolve) {
+        function next() {
+          if (!queue.length && !active) return resolve();
+          while (active < 3 && queue.length) {
+            var row = queue.shift();
+            active += 1;
+            test(YT, row).then(function () {
+              active -= 1;
+              doneCount += 1;
+              summary.textContent = "Revisados " + doneCount + " de " + total + "…";
+              next();
+            });
+          }
+        }
+        next();
+      });
+    }).then(function () {
+      var ok = rows.filter(function (r) { return r.dataset.result === "vc-ok"; }).length;
+      var bad = rows.filter(function (r) { return r.dataset.result !== "vc-ok"; });
+      summary.textContent = "Listo: " + ok + " se ven en la app · " + bad.length + " bloqueados o sin respuesta.";
+      out.value = bad.map(function (r) { return r.dataset.line + "|" + (r.dataset.code || "sin respuesta"); }).join("\n");
+      out.hidden = copyBtn.hidden = bad.length === 0;
+      startBtn.disabled = false;
+      startBtn.textContent = "Revisar de nuevo";
+    }).catch(function () {
+      summary.textContent = "No se pudo cargar el reproductor de YouTube. Revisa la conexión e inténtalo otra vez.";
+      startBtn.disabled = false;
+    });
+  });
+
+  copyBtn.addEventListener("click", function () {
+    out.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { /* nada */ }
+    if (navigator.clipboard) navigator.clipboard.writeText(out.value).then(function () { copyBtn.textContent = "✓ Copiada"; });
+    else if (ok) copyBtn.textContent = "✓ Copiada";
+  });
+})();
+</script>
+{% endblock %}

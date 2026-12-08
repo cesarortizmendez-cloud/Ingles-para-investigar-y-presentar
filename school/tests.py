@@ -179,3 +179,19 @@ class SchoolTests(TestCase):
         self.assertContains(r, "Taller docentes")
         self.assertContains(r, "/cuenta/registro/?curso=")
         self.assertTrue(re.search(r"Inglés 1° medio A", r.content.decode()))
+
+
+class VideoCheckPanelTests(TestCase):
+    def test_staff_only_and_lists_all_videos(self):
+        from django.contrib.auth import get_user_model
+        U = get_user_model()
+        U.objects.create_user("alumno9", password="clave-segura-999")
+        U.objects.create_user("profe9", password="clave-segura-999", is_staff=True)
+        self.client.login(username="alumno9", password="clave-segura-999")
+        self.assertNotEqual(self.client.get(reverse("panel_videos")).status_code, 200)
+        self.client.login(username="profe9", password="clave-segura-999")
+        r = self.client.get(reverse("panel_videos"))
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(r.content.decode().count("data-vc "), 109)
+        self.assertContains(r, 'data-id="BDfRcL1ytzc"')
+        self.assertContains(r, "Comenzar la revisión")

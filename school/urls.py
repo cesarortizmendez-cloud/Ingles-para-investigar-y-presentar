@@ -13,5 +13,6 @@ urlpatterns = [
     path("panel/alumno/<int:user_id>/", views.panel_student, name="panel_student"),
     path("panel/alumno/<int:user_id>/curso/", views.panel_student_course, name="panel_student_course"),
     path("panel/cursos/", views.panel_courses, name="panel_courses"),
+    path("panel/videos/", views.panel_videos, name="panel_videos"),
     path("panel/cursos/<int:pk>/inscripciones/", views.course_toggle, name="course_toggle"),
 ]

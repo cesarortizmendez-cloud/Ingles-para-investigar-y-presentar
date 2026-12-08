@@ -735,7 +735,15 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
 .song-cloze input { font: inherit; padding: 2px 6px; margin: 0 3px; border: 1px solid var(--line); border-radius: 6px; min-width: 4ch; }
 .song-cloze input.ok { border-color: var(--green); background: var(--green-soft); }
 .song-cloze input.bad { border-color: var(--bad); background: #FDECEA; }
-.yt-facade.is-blocked { background: linear-gradient(135deg, var(--navy), var(--blue)); display: grid; place-items: center; text-align: center; }
-.yt-blocked { color: #fff; padding: 18px 22px; max-width: 460px; }
+.yt-facade.is-blocked { background: var(--navy); }
+.yt-blocked { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: #fff;
+  background-size: cover; background-position: center; padding: 16px 22px; }
+.yt-blocked > div { max-width: 470px; }
 .yt-blocked p { margin: 0 0 10px; }
-.yt-blocked .button { background: #E62117; color: #fff; }
+.yt-blocked-title { font-size: 1.2rem; font-weight: 700; }
+.yt-blocked .yt-open { background: #E62117; color: #fff; font-size: 1.05rem; padding: 10px 22px; }
+.yt-blocked .yt-open:hover { background: #C41A12; }
+.yt-code { font-size: .72rem; opacity: .7; margin-top: 12px !important; }
+/* Panel: revisión de videos */
+.vc-stage { position: fixed; left: -10000px; top: 0; width: 320px; height: 180px; }
+.vc-ok { color: var(--green); font-weight: 600; } .vc-bad { color: var(--bad); font-weight: 600; } .vc-wait { color: var(--muted); }

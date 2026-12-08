@@ -218,3 +218,19 @@ def course_toggle(request, pk):
     course.save(update_fields=["active"])
     messages.success(request, f"«{course.name}»: {'acepta' if course.active else 'ya no acepta'} inscripciones.")
     return redirect("panel_courses")
+
+
+@staff_member_required
+def panel_videos(request):
+    """Revisa en el navegador del profesor cuáles videos de canciones permiten verse dentro de la app."""
+    from curriculum import course_map, songs
+    from curriculum.services import current_packages
+    packages = current_packages()
+    rows = []
+    for code in course_map.load_map()["order"]:
+        for s in songs.for_chapter(code):
+            if s["kind"] == "clasico":
+                rows.append({"code": code, "n": course_map.number(code), "title": s["title"], "artist": s["artist"],
+                             "id": s["youtube"], "watch": s["watch_url"],
+                             "chapter": packages[code].title if code in packages else code})
+    return render(request, "school/videos.html", {"rows": rows})
