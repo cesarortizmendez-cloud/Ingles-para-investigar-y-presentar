@@ -11,6 +11,7 @@ from curriculum.services import chapter_status, find_activity
 from learning_core import grading
 
 from .forms import parse_duration, parse_helps, parse_response
+from .models import Attempt
 from .services import submit
 
 
@@ -41,6 +42,21 @@ def submit_view(request, package_id: int, activity_id: str):
         response=parse_response(activity, request.POST), helps=parse_helps(request.POST),
         duration_ms=parse_duration(request.POST), source=source,
     )
+    if request.headers.get("X-Requested-With") == "fetch":
+        # Respuesta inmediata para ejercicios de completar (static/js/cloze.js): marca cada espacio sin recargar.
+        from django.http import JsonResponse
+        from django.template.defaultfilters import floatformat
+        if attempt is None:
+            return JsonResponse({"ok": False, "message": " ".join(result.feedback) or "Completa al menos un espacio."})
+        prev = Attempt.objects.filter(user=request.user, activity_id=activity_id).order_by("created_at")
+        first = prev.first()
+        return JsonResponse({
+            "ok": True, "correct": bool(attempt.correct), "score": attempt.score,
+            "gaps": (attempt.details or {}).get("gaps", {}), "feedback": list(attempt.feedback or []),
+            "attempt": attempt.attempt_number, "tries": prev.count(),
+            "first_score": first.score if first else None,
+            "first_pct": (floatformat((first.score or 0) * 100, 0) + " %") if first and first.score is not None else "",
+        })
     nxt = safe_next(request, fallback)
     if attempt is None:
         messages.warning(request, " ".join(result.feedback) or "Respuesta incompleta.")

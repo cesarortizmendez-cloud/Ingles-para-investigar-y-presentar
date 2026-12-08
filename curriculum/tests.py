@@ -420,6 +420,25 @@ class ChapterTests(TestCase):
         self.assertEqual(self.client.get("/plan/").status_code, 302)
         self.assertEqual(self.client.get("/plan/dia/41/").status_code, 404)
 
+    def test_cloze_answers_in_place_with_unlimited_attempts(self):
+        pkg = ContentPackage.objects.get(code="B01", is_current=True)
+        act = next(a for l in pkg.data["lessons"] for a in l["activities"] if a["type"] == "cloze")
+        keys = list(act["gaps"])
+        good = {f"gap_{k}": act["gaps"][k]["accept"][0] for k in keys}
+        half = dict(good); half[f"gap_{keys[0]}"] = "wrongword"
+        url = reverse("activity_submit", args=[pkg.pk, act["id"]])
+        d = self.client.post(url, half, HTTP_X_REQUESTED_WITH="fetch").json()
+        self.assertTrue(d["ok"]); self.assertFalse(d["correct"])
+        self.assertIs(d["gaps"][keys[0]], False); self.assertIs(d["gaps"][keys[1]], True)
+        self.assertIn("escribiste «wrongword»", d["feedback"][0])
+        d = self.client.post(url, good, HTTP_X_REQUESTED_WITH="fetch").json()
+        self.assertTrue(d["correct"]); self.assertEqual(d["tries"], 2)
+        self.assertLess(d["first_score"], 1)                   # el puntaje que cuenta es el del primer intento
+        page = self.client.get(reverse("lesson", args=["B01", "B01.1"]))
+        self.assertContains(page, "Ejercicio completado")
+        self.assertContains(page, "gap-ok")
+        self.assertNotContains(page, "(1)")
+
     def test_vocabulary_counts_only_with_good_pronunciation(self):
         from curriculum import course_map
         from curriculum.models import PronunciationScore

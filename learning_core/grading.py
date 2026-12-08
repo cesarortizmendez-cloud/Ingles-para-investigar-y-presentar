@@ -150,12 +150,9 @@ def _grade_cloze(activity: dict, response: dict) -> GradeResult:
             right += 1
             continue
         near = _near_feedback(spec, value)
-        if near:
-            feedback.append(f"Espacio {key}: {near}")
-        elif spec.get("hint"):
-            feedback.append(f"Espacio {key}: {spec['hint']}")
-        else:
-            feedback.append(f"Espacio {key}: revisa esta forma en su contexto.")
+        said = f"escribiste «{value.strip()}»" if value.strip() else "quedó vacío"
+        why = near or spec.get("hint") or "revisa esta forma en su contexto."
+        feedback.append(f"Espacio {key}: {said}. {why[0].upper() + why[1:]}")
     score = right / len(gaps)
     return GradeResult(
         GRADED, score=round(score, 4), correct=right == len(gaps), feedback=feedback,

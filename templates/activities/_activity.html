@@ -1,6 +1,6 @@
 {% load course_tags %}
 {% with a=vm.act latest=vm.latest %}
-<article class="activity activity-{{ a.type }} role-{{ a.role|default:'practice' }}" id="act-{{ a.id }}">
+<article class="activity activity-{{ a.type }} role-{{ a.role|default:'practice' }}{% if a.type == 'cloze' and vm.cloze_done %} is-complete{% endif %}" id="act-{{ a.id }}">
   <header class="activity-head">
     <span class="tag mono">{{ a.id }}</span>
     {% if a.role == "check" %}<span class="tag tag-check">Comprobación · cuenta el primer intento</span>{% endif %}
@@ -46,7 +46,11 @@
       {% if a.justify %}<label class="block">Justificación breve<textarea name="justification" rows="2" required></textarea></label>{% endif %}
 
     {% elif a.type == "cloze" %}
-      <p class="cloze" lang="en">{% for s in vm.segments %}{% if s.gap %}<label class="gap"><span class="sr-only">Espacio {{ s.gap }}</span><input type="text" name="gap_{{ s.gap }}" size="12" autocomplete="off" autocapitalize="off" spellcheck="false"><sup>{{ s.gap }}</sup></label>{% else %}{{ s.text }}{% endif %}{% endfor %}</p>
+      <p class="cloze{% if vm.cloze_done %} cloze-done{% endif %}" lang="en" data-cloze-gaps>{% for s in vm.segments %}{% if s.gap %}<label class="gap{% if s.state %} gap-{{ s.state }}{% endif %}" data-gap="{{ s.gap }}"><span class="gap-n" aria-hidden="true">{{ s.gap }}</span><span class="sr-only">Espacio {{ s.gap }}</span><input type="text" name="gap_{{ s.gap }}" value="{{ s.value }}" style="width: calc({{ s.width }}ch + 2.4em)" autocomplete="off" autocapitalize="off" spellcheck="false"{% if s.state == "ok" %} readonly{% endif %}><span class="gap-mark" aria-hidden="true"></span></label>{% else %}{{ s.text }}{% endif %}{% endfor %}</p>
+      <div class="cloze-done-box" data-cloze-done{% if not vm.cloze_done %} hidden{% endif %}>
+        <strong>✓ Ejercicio completado</strong> · puntaje del primer intento: <strong data-cloze-first>{% if vm.first_score is not None %}{{ vm.first_score|pct }}{% endif %}</strong>
+        · <span data-cloze-tries>{{ vm.n_attempts }}</span> intento{{ vm.n_attempts|pluralize }}
+      </div>
 
     {% elif a.type == "ordering" %}
       <p class="small muted">Asigna una posición (1, 2, 3…) a cada elemento.</p>
@@ -84,7 +88,7 @@
       {% include "activities/_recorder.html" with vm=vm a=a %}
     {% endif %}
 
-    <button type="submit">Enviar</button>
+    <button type="submit"{% if a.type == "cloze" and vm.cloze_done %} hidden{% endif %}>{% if a.type == "cloze" %}Comprobar{% else %}Enviar{% endif %}</button>
   </form>
 
   {% if a.type == "listening" %}
@@ -98,7 +102,11 @@
 
   {% if latest %}
   <section class="result status-{{ latest.status }}" aria-live="polite">
+    {% if a.type == "cloze" %}
+    <h4>{% if latest.correct %}¡Todo correcto! (intento n.º {{ latest.attempt_number }}){% else %}Comentarios del intento n.º {{ latest.attempt_number }}{% endif %}</h4>
+    {% else %}
     <h4>Último intento (n.º {{ latest.attempt_number }}){% if latest.status == "corregido" and latest.score is not None %} · {{ latest.score|pct }}{% if latest.correct %} ✓{% endif %}{% endif %}</h4>
+    {% endif %}
     {% if latest.status == "pendiente_rubrica" %}
       <p>Pendiente de evaluación con la rúbrica «{{ vm.rubric_title }}». <a class="button small" href="{% url 'rubric_form' latest.pk %}">Evaluar con rúbrica</a></p>
       {% if vm.latest_rubric %}<p>Rúbrica: <strong>{{ vm.latest_rubric.total|floatformat:0 }}/100</strong> · {{ vm.latest_rubric.get_rater_kind_display }} · {% if vm.latest_rubric.passed %}cumple la regla de tarea{% else %}aún no cumple{% endif %}</p>{% endif %}

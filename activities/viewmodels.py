@@ -16,6 +16,30 @@ def _shuffled(items: list[dict], seed: str, answer: list[str] | None = None) -> 
     return out
 
 
+def _cloze_view(activity: dict, attempts, latest) -> dict:
+    """Espacios con su número (uno solo, dentro de la casilla), ancho según la respuesta y el estado del último
+    intento: los correctos quedan fijos con ✓, los errores conservan lo escrito y llevan ✗. Intentos ilimitados."""
+    import re
+    gaps = activity["gaps"]
+    given = (latest.response or {}).get("gaps", {}) if latest else {}
+    status = ((latest.details or {}).get("gaps", {}) if latest else {})
+    segs = []
+    for s in cloze_segments(activity["text"]):
+        if "gap" in s:
+            k = s["gap"]
+            longest = max([len(a) for a in gaps.get(k, {}).get("accept", [])] or [6])
+            ok = status.get(k)
+            segs.append({"gap": k, "width": max(4, longest + 1), "value": given.get(k, "") if latest else "",
+                         "state": "ok" if ok is True else ("bad" if ok is False else "")})
+        else:
+            text = re.sub(r"\(\d+\)\s*", "", s["text"])     # el número va solo dentro de la casilla
+            if text:
+                segs.append({"text": text})
+    first = attempts.order_by("created_at").first()
+    return {"segments": segs, "cloze_done": bool(latest and latest.correct),
+            "first_score": first.score if first else None}
+
+
 def build(*, activity: dict, package, user, lesson_id: str, resources: dict, profile, next_url: str,
           source: str = "leccion") -> dict:
     attempts = Attempt.objects.filter(user=user, activity_id=activity["id"]).order_by("-created_at")
@@ -34,7 +58,7 @@ def build(*, activity: dict, package, user, lesson_id: str, resources: dict, pro
     }
     kind = activity["type"]
     if kind == "cloze":
-        vm["segments"] = cloze_segments(activity["text"])
+        vm.update(_cloze_view(activity, attempts, latest))
     elif kind == "ordering":
         vm["items"] = _shuffled(activity["items"], activity["id"], activity["answer"])
         vm["positions"] = list(range(1, len(activity["items"]) + 1))

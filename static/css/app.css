@@ -989,3 +989,29 @@ a.level-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); col
 .wordlist.pron-tracked .word-card.is-done .word-form { color: var(--green); }
 .word-card.is-next { box-shadow: 0 0 0 3px var(--blue), var(--shadow); }
 @media (max-width: 600px) { .wl-line .button { width: 100%; } }
+
+/* ---------- Completar (cloze): un número por casilla, ancho justo, ✓ / ✗ en la esquina ---------- */
+.cloze { line-height: 2.9; }
+.cloze .gap { position: relative; display: inline-block; margin: 0 3px; vertical-align: baseline; }
+.cloze .gap input { width: auto; min-width: 5ch; max-width: 100%; padding: 4px 22px 4px 26px; border: 1.5px solid #BFCBE0; border-radius: 9px;
+  font: inherit; font-size: 1rem; background: #fff; transition: border-color .2s, background .2s; }
+.cloze .gap input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(30,79,163,.15); }
+.cloze .gap-n { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); min-width: 16px; height: 16px; padding: 0 3px;
+  border-radius: 5px; background: #E3EAF5; color: var(--navy); font-size: .68rem; font-weight: 800; line-height: 16px; text-align: center; pointer-events: none; }
+.cloze .gap sup { display: none; }
+.cloze .gap-mark { position: absolute; top: -7px; right: -7px; width: 18px; height: 18px; border-radius: 50%; font-size: .7rem; font-weight: 900;
+  line-height: 18px; text-align: center; color: #fff; display: none; pointer-events: none; }
+.cloze .gap-ok input { border-color: var(--green-bright); background: #EEF9F2; color: var(--green); font-weight: 600; }
+.cloze .gap-ok .gap-n { background: var(--green-bright); color: #fff; }
+.cloze .gap-ok .gap-mark { display: block; background: var(--green-bright); }
+.cloze .gap-ok .gap-mark::before { content: "✓"; }
+.cloze .gap-bad input { border-color: var(--bad); background: #FFF6F5; }
+.cloze .gap-bad .gap-n { background: var(--bad); color: #fff; }
+.cloze .gap-bad .gap-mark { display: block; background: var(--bad); }
+.cloze .gap-bad .gap-mark::before { content: "✕"; }
+.activity.is-complete { border-left-color: var(--green-bright); background: linear-gradient(90deg, #F1FBF5, #fff 60%); }
+.cloze-done-box { margin: 4px 0 12px; padding: 10px 14px; border-radius: 12px; background: var(--green-soft); color: var(--green); border: 1px solid #9FD9BF; }
+.cloze-done-box[hidden] { display: none; }
+.cloze-result.status-ok h4 { color: var(--green); } .cloze-result.status-bad h4 { color: var(--bad); }
+.cloze .gap input { line-height: 1.3; height: auto; padding-top: 3px; padding-bottom: 3px; }
+.cloze { line-height: 2.4; }
