@@ -441,6 +441,21 @@ class ChapterTests(TestCase):
         self.assertContains(page, "percentage points")
         self.assertContains(page, "guide-part")
 
+    def test_writing_is_reviewed_in_place_without_word_limit(self):
+        pkg = ContentPackage.objects.get(code="B01", is_current=True)
+        url = reverse("activity_submit", args=[pkg.pk, "B01.2.a5"])
+        d = self.client.post(url, {"text": "hello. Mi name is Eva and i have 30 years"}, HTTP_X_REQUESTED_WITH="fetch").json()
+        self.assertTrue(d["ok"]); self.assertFalse(d["correct"])
+        for txt in ("Requisitos de la tarea", "wr-mark", "I am 30 years old", "español", "mayúscula"):
+            self.assertIn(txt, d["review_html"])
+        d = self.client.post(url, {"text": "Hello. My name is Eva. I am from Chile."}, HTTP_X_REQUESTED_WITH="fetch").json()
+        self.assertTrue(d["correct"]); self.assertEqual(d["score"], 1.0); self.assertEqual(d["tries"], 2)
+        self.assertIn("No se detectaron errores", d["review_html"])
+        page = self.client.get(reverse("lesson", args=["B01", "B01.2"]))
+        self.assertContains(page, "Cumple todos los requisitos")
+        self.assertContains(page, "Hello. My name is Eva. I am from Chile.</textarea>")
+        self.assertNotContains(page, "meta 10")
+
     def test_cloze_answers_in_place_with_unlimited_attempts(self):
         pkg = ContentPackage.objects.get(code="B01", is_current=True)
         act = next(a for l in pkg.data["lessons"] for a in l["activities"] if a["type"] == "cloze")

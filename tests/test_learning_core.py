@@ -158,11 +158,39 @@ def test_dictation():
 def test_open_text_feedback_is_capped_and_labeled():
     a = activity(C11, "C11.4.a2")
     r = grading.grade(a, {"text": "The new procedure caused an increase and this proves everything about the lines."})
-    assert r.status == grading.GRADED  # práctica sin rúbrica
+    assert r.status == grading.GRADED  # práctica sin rúbrica: puntaje = requisitos cumplidos
     assert len(r.feedback) <= grading.MAX_FEEDBACK
-    assert grading.SIMULATED_NOTICE in r.notices
+    assert grading.WRITING_NOTICE in r.notices
+    assert r.correct is False and r.score < 1
     good = grading.grade(a, {"text": "The revised procedure was associated with 15% higher output, but the lines were not randomly assigned."})
-    assert good.feedback == []
+    assert good.correct is True and good.score == 1
+    assert good.details["writing"]["issues"] == []
+
+
+def test_open_text_has_no_word_limit_and_reviews_grammar_and_spelling():
+    a = {"id": "x", "type": "open_text", "prompt": "Escribe tres oraciones: saluda, di tu nombre y de dónde eres.",
+         "min_words": 40, "checks": [{"id": "estructura", "any_of": ["my name is", "i am", "i'm"], "feedback": "Usa la estructura."}]}
+    ok = grading.grade(a, {"text": "Hello. My name is Ana. I am from Chile."})       # 9 palabras: no se exige un mínimo
+    assert ok.correct is True and ok.score == 1
+    bad = grading.grade(a, {"text": "hello. Mi name is Ana and i have 30 years. She work in a bank, I am enginner"})
+    rev = bad.details["writing"]
+    kinds = {(i["kind"], i["text"]) for i in rev["issues"]}
+    assert ("gramática", "i have 30 years") in kinds and ("gramática", "She work") in kinds
+    assert ("ortografía", "enginner") in kinds and ("vocabulario", "Mi") in kinds and ("mayúsculas", "hello") in kinds
+    assert next(i for i in rev["issues"] if i["text"] == "enginner")["fix"].startswith("engineer")
+    assert bad.correct is False and 0 < bad.score < 1
+    assert [q["ok"] for q in rev["requirements"]] == [True, True, False]   # 3 oraciones · estructura · sin errores
+
+
+def test_writing_review_has_no_false_alarms_on_correct_english():
+    from learning_core import writing
+    text = ("Good morning, everyone. My name is Carla and I work as a lecturer at the University of Santiago. "
+            "Last year we collected data from 40 companies. Our results suggest that training may reduce errors. "
+            "However, the sample was small. If we had more funding, we would hire a technician. "
+            "I have worked here since 2015. Where do you live? What does she do? Who called you? "
+            "Dr. Rojas arrived at 3 p.m. and the meeting was held online. Smith et al. (2023) found that noise reduced "
+            "concentration. The costs fell by 2.5 percentage points from May to October. I work as a software engineer.")
+    assert writing.review(text)["issues"] == []
 
 
 def test_oral_without_mic_is_pending_not_passed():

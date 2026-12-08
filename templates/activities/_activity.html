@@ -78,8 +78,11 @@
       {% endfor %}
 
     {% elif a.type == "open_text" %}
-      <textarea name="text" rows="7" class="wide" lang="en" data-words data-min="{{ a.min_words|default:'' }}" data-max="{{ a.max_words|default:'' }}" required aria-label="Texto"></textarea>
-      <p class="small muted" data-word-count>0 palabras{% if a.min_words %} · meta {{ a.min_words }}–{{ a.max_words }}{% endif %}</p>
+      <textarea name="text" rows="7" class="wide answer-input wr-input" lang="en" data-words required aria-label="Texto"
+        spellcheck="false"{% if vm.done %} readonly{% endif %}>{{ vm.last_text }}</textarea>
+      <p class="small muted" data-word-count>0 palabras</p>
+      {% if not vm.done %}<p class="small muted wr-howto">Escribe sin límite de palabras. Al comprobar se revisan la gramática, la ortografía,
+        la puntuación y los requisitos de la tarea; ganas el puntaje cuando cumples todos los requisitos.</p>{% endif %}
 
     {% elif a.type == "oral" %}
       {% include "activities/_recorder.html" with vm=vm a=a %}
@@ -106,7 +109,7 @@
   {% if latest %}
   <section class="result status-{{ latest.status }}" aria-live="polite">
     {% if vm.instant %}
-    <h4>{% if latest.correct %}¡Correcto! (intento n.º {{ latest.attempt_number }}){% else %}✗ Aún no · comentarios del intento n.º {{ latest.attempt_number }}{% endif %}</h4>
+    <h4>{% if latest.correct %}{% if a.type == "open_text" %}¡Cumple todos los requisitos!{% else %}¡Correcto!{% endif %} (intento n.º {{ latest.attempt_number }}){% else %}✗ Aún no · comentarios del intento n.º {{ latest.attempt_number }}{% endif %}</h4>
     {% else %}
     <h4>Último intento (n.º {{ latest.attempt_number }}){% if latest.status == "corregido" and latest.score is not None %} · {{ latest.score|pct }}{% if latest.correct %} ✓{% endif %}{% endif %}</h4>
     {% endif %}
@@ -116,7 +119,9 @@
     {% elif latest.status == "pendiente_evidencia" %}
       <p>Habilidad oral pendiente de evidencia (modo sin micrófono). No se considera aprobada.</p>
     {% endif %}
-    {% if latest.feedback %}<ul class="feedback">{% for f in latest.feedback %}<li>{{ f }}</li>{% endfor %}</ul>{% endif %}
+    {% if a.type == "open_text" and vm.writing %}
+      {% include "activities/_writing_review.html" with w=vm.writing %}
+    {% elif latest.feedback %}<ul class="feedback">{% for f in latest.feedback %}<li>{{ f }}</li>{% endfor %}</ul>{% endif %}
     {% for n in latest.notices %}<p class="notice small">{{ n }}</p>{% endfor %}
     {% if latest.helps %}<p class="muted small">Ayudas registradas: {{ latest.helps|join:", " }}. Acertar con ayuda no es la misma evidencia que sin ella.</p>{% endif %}
     {% if a.role == "check" or a.role == "deferred" %}<p class="muted small">En comprobación cuenta solo el primer intento; los siguientes son práctica.</p>{% endif %}

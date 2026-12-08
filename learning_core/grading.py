@@ -37,6 +37,8 @@ TRANSCRIPT_ONLY_NOTICE = (
 CLOSED_TYPES = {"choice", "cloze", "ordering", "numeric", "short_text", "listening", "dictation"}
 OPEN_TYPES = {"open_text", "oral"}
 ALL_TYPES = CLOSED_TYPES | OPEN_TYPES
+# Ejercicios con puntaje automático (cuentan para el puntaje del capítulo): los cerrados y la escritura libre
+SCORED_TYPES = CLOSED_TYPES | {"open_text"}
 
 # Estados de un intento
 GRADED = "corregido"
@@ -295,24 +297,36 @@ def run_checks(checks: list[dict], text: str) -> tuple[list[str], list[str]]:
     return passed, messages
 
 
+WRITING_NOTICE = (
+    "Revisión automática por reglas (gramática, ortografía, puntuación y requisitos de la tarea). No es IA: "
+    "puede no detectar todos los errores ni juzgar si tus ideas tienen sentido. Si crees que algo está mal "
+    "marcado, consúltalo con tu profesor."
+)
+
+
 def _grade_open_text(activity: dict, response: dict) -> GradeResult:
+    """Escritura libre: sin límite de palabras. Se revisa gramática, ortografía y puntuación (learning_core.writing)
+    y se comprueban los requisitos de la tarea. El puntaje es la proporción de requisitos cumplidos; uno de ellos es
+    no tener errores claros. Las tareas con rúbrica reciben la misma revisión, pero su nota la da la rúbrica."""
+    from . import writing
+
     text = response.get("text") or ""
     n = word_count(text)
     if n == 0:
         return GradeResult(INCOMPLETE, feedback=["Escribe tu texto antes de enviarlo."])
-    feedback = []
-    lo, hi = activity.get("min_words"), activity.get("max_words")
-    if lo and n < lo:
-        feedback.append(f"Tu texto tiene {n} palabras; la tarea pide al menos {lo}.")
-    if hi and n > hi:
-        feedback.append(f"Tu texto tiene {n} palabras; la tarea pide como máximo {hi}. Prioriza lo esencial.")
-    passed, messages = run_checks(activity.get("checks"), text)
-    feedback.extend(messages)
-    status = PENDING_RUBRIC if activity.get("rubric") else GRADED
-    return GradeResult(
-        status, feedback=feedback, details={"word_count": n, "checks_passed": passed},
-        notices=[SIMULATED_NOTICE],
-    )
+    rev = writing.review(text, activity)
+    passed, _ = run_checks(activity.get("checks"), text)
+    met = sum(1 for q in rev["requirements"] if q["ok"])
+    feedback = [f"Requisitos cumplidos: {met} de {len(rev['requirements'])}."]
+    if rev["errors"]:
+        feedback.append(f"Errores por corregir: {rev['errors']}" + (f" · avisos: {rev['warnings']}" if rev["warnings"] else "") + ".")
+    elif rev["warnings"]:
+        feedback.append(f"Sin errores claros · {rev['warnings']} aviso{'s' if rev['warnings'] != 1 else ''} para revisar.")
+    details = {"word_count": n, "checks_passed": passed, "writing": rev}
+    if activity.get("rubric"):
+        return GradeResult(PENDING_RUBRIC, feedback=feedback, details=details, notices=[WRITING_NOTICE])
+    return GradeResult(GRADED, score=rev["score"], correct=rev["correct"], feedback=feedback, details=details,
+                       notices=[WRITING_NOTICE])
 
 
 def _grade_oral(activity: dict, response: dict) -> GradeResult:

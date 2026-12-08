@@ -2,7 +2,7 @@
  "version": "1.0.0",
  "title": "Vozly",
  "subtitle": "Desde cero hasta el nivel avanzado C1, paso a paso.",
- "rule": "Un capítulo queda aprobado cuando respondes al menos el 80 % de sus ejercicios y aciertas al menos el 70 % de los ejercicios con respuesta cerrada (primer intento).",
+ "rule": "Un capítulo queda aprobado cuando respondes al menos el 80 % de sus ejercicios y aciertas al menos el 70 % de los ejercicios con puntaje (primer intento).",
  "levels": [
   {
    "code": "A1",

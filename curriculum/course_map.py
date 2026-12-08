@@ -2,7 +2,7 @@
 
 Un capítulo es cualquier paquete de contenido (los antiguos días B01…B20 y D01…D40, y los capítulos C01, C11).
 Regla única de aprobación (learning_core.plan.day_progress): al menos el 80 % de los ejercicios respondidos y
-al menos el 70 % de aciertos en el primer intento de los ejercicios con respuesta cerrada.
+al menos el 70 % de aciertos en el primer intento de los ejercicios con puntaje automático (cerrados y escritura).
 """
 from __future__ import annotations
 
@@ -118,7 +118,7 @@ def chapter_progress(pkg, attempts: list[dict], pron: dict | None = None) -> dic
         if unit is None or unit in seen:
             continue
         seen.add(unit)
-        if a["activity_type"] in grading.CLOSED_TYPES and a["status"] == grading.GRADED and a["score"] is not None:
+        if a["activity_type"] in grading.SCORED_TYPES and a["status"] == grading.GRADED and a["score"] is not None:
             first_closed.append(a["score"])
     vocab = vocab_words(pkg) if pron else {}
     n_words = sum(len(v) for v in vocab.values())

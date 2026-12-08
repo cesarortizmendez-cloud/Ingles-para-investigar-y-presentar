@@ -50,8 +50,13 @@ def submit_view(request, package_id: int, activity_id: str):
             return JsonResponse({"ok": False, "message": " ".join(result.feedback) or "Completa al menos un espacio."})
         prev = Attempt.objects.filter(user=request.user, activity_id=activity_id).order_by("created_at")
         first = prev.first()
+        review_html = ""
+        if activity["type"] == "open_text":
+            from django.template.loader import render_to_string
+            from .viewmodels import writing_view
+            review_html = render_to_string("activities/_writing_review.html", {"w": writing_view(attempt)})
         return JsonResponse({
-            "ok": True, "correct": bool(attempt.correct), "score": attempt.score,
+            "ok": True, "correct": bool(attempt.correct), "score": attempt.score, "review_html": review_html,
             "gaps": (attempt.details or {}).get("gaps", {}), "feedback": list(attempt.feedback or []),
             "attempt": attempt.attempt_number, "tries": prev.count(),
             "first_score": first.score if first else None,

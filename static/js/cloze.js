@@ -1,4 +1,4 @@
-/* Ejercicios con respuesta cerrada (completar, escribir en inglés, dictado, alternativas, números):
+/* Ejercicios con respuesta cerrada (completar, escribir en inglés, dictado, alternativas, números) y escritura libre:
    se responden sin recargar la página.
    - Cada espacio correcto queda fijo con ✓ verde; los errores conservan lo escrito y llevan ✗ roja en la esquina.
    - Intentos ilimitados: se corrige lo marcado con ✗ y se vuelve a comprobar.
@@ -59,7 +59,12 @@
         : type === "cloze" ? wrong + (wrong === 1 ? " espacio por corregir" : " espacios por corregir") + " · intento n.º " + data.attempt
         : "✗ Aún no · intento n.º " + data.attempt;
       box.appendChild(h);
-      if (data.feedback && data.feedback.length) {
+      if (type === "open_text") {
+        if (data.correct) h.textContent = "¡Cumple todos los requisitos! (intento n.º " + data.attempt + ")";
+        var wrap = document.createElement("div");
+        wrap.innerHTML = data.review_html || "";              // HTML generado y escapado por el servidor
+        box.appendChild(wrap);
+      } else if (data.feedback && data.feedback.length) {
         var ul = document.createElement("ul");
         ul.className = "feedback";
         data.feedback.forEach(function (f) { var li = document.createElement("li"); li.textContent = f; ul.appendChild(li); });
@@ -80,6 +85,7 @@
       if (data.correct) {
         art.classList.add("is-complete");
         form.querySelectorAll(".answer-input, .num input").forEach(function (i) { i.readOnly = true; });
+        var how = form.querySelector(".wr-howto"); if (how) how.hidden = true;
         form.querySelectorAll(".opt input").forEach(function (i) { i.disabled = true; });
         gapsBox.classList.add("cloze-done");
         gapsBox.querySelectorAll("input").forEach(function (i) { i.readOnly = true; });
@@ -93,7 +99,8 @@
         box.scrollIntoView({ behavior: "smooth", block: "nearest" });
       } else {
         var firstBad = gapsBox.querySelector(".gap-bad input") || form.querySelector(".answer-input");
-        if (firstBad) { firstBad.focus(); if (firstBad.select) firstBad.select(); }
+        if (type === "open_text") { box.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+        else if (firstBad) { firstBad.focus(); if (firstBad.select) firstBad.select(); }
       }
       var tag = art.querySelector(".activity-head .muted.small");
       if (tag) tag.textContent = data.tries + " intento" + (data.tries === 1 ? "" : "s");

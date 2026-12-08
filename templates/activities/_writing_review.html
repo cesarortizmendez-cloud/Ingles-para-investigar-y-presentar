@@ -1,0 +1,43 @@
+{# Revisión de un texto escrito (learning_core.writing). Variable: w = activities.viewmodels.writing_view(intento) #}
+{% if w %}
+<div class="wr" data-writing-review>
+  <div class="wr-summary">
+    <span class="wr-pill {% if w.met == w.total %}ok{% else %}bad{% endif %}">Requisitos {{ w.met }}/{{ w.total }}</span>
+    <span class="wr-pill {% if w.errors %}bad{% else %}ok{% endif %}">{{ w.errors }} error{{ w.errors|pluralize:"es" }}</span>
+    {% if w.warnings %}<span class="wr-pill warn">{{ w.warnings }} aviso{{ w.warnings|pluralize }}</span>{% endif %}
+    <span class="wr-pill muted">{{ w.rev.stats.words }} palabras · {{ w.rev.stats.sentences }} oraci{{ w.rev.stats.sentences|pluralize:"ón,ones" }}</span>
+  </div>
+
+  <h5>Requisitos de la tarea</h5>
+  <ul class="wr-reqs">
+    {% for q in w.rev.requirements %}
+    <li class="{% if q.ok %}ok{% else %}bad{% endif %}"><span class="wr-ico" aria-hidden="true">{% if q.ok %}✓{% else %}✗{% endif %}</span>
+      <span><strong>{{ q.label }}</strong><span class="wr-detail">{{ q.detail }}</span></span></li>
+    {% endfor %}
+  </ul>
+
+  {% if w.issues %}
+  <h5>Tu texto, con las observaciones marcadas</h5>
+  <p class="wr-text" lang="en">{{ w.marked }}</p>
+  <p class="small muted"><span class="wr-key wr-error">rojo</span> = error que hay que corregir ·
+    <span class="wr-key wr-aviso">ámbar</span> = aviso: revísalo (no baja el puntaje).</p>
+
+  {% for kind, items in w.groups %}
+  <h5 class="wr-kind">{{ kind|capfirst }} <span class="muted small">({{ items|length }})</span></h5>
+  <ol class="wr-list">
+    {% for i in items %}
+    <li class="wr-{{ i.level }}" value="{{ i.n }}">
+      <div class="wr-line"><span class="wr-bad" lang="en">{{ i.text }}</span>{% if i.fix %} <span class="wr-arrow" aria-hidden="true">→</span>
+        <span class="wr-fix" lang="en">{{ i.fix }}</span>{% endif %}
+        {% if i.level == "aviso" %}<span class="wr-tag">aviso</span>{% endif %}</div>
+      <div class="wr-why">{{ i.why_html }}</div>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endfor %}
+  {% else %}
+  <p class="wr-clean">✓ No se detectaron errores de gramática, ortografía ni puntuación.</p>
+  {% endif %}
+  {% if w.met != w.total %}<p class="small muted">Corrige tu texto en el cuadro de arriba y vuelve a comprobar: puedes intentarlo las veces que quieras.</p>{% endif %}
+</div>
+{% endif %}

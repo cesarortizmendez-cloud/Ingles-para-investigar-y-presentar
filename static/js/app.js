@@ -304,7 +304,7 @@
     var min = ta.dataset.min, max = ta.dataset.max;
     function update() {
       var n = (ta.value.match(/[A-Za-zÀ-ÿ0-9]+(?:['\-.,][A-Za-zÀ-ÿ0-9]+)*/g) || []).length;
-      if (out) out.textContent = n + " palabra" + (n === 1 ? "" : "s") + (min ? " · meta " + min + "–" + max : "");
+      if (out) out.textContent = n + " palabra" + (n === 1 ? "" : "s");
     }
     ta.addEventListener("input", update);
     update();
