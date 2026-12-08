@@ -1,4 +1,5 @@
-/* Ejercicios de completar (cloze): se responden sin recargar la página.
+/* Ejercicios con respuesta cerrada (completar, escribir en inglés, dictado, alternativas, números):
+   se responden sin recargar la página.
    - Cada espacio correcto queda fijo con ✓ verde; los errores conservan lo escrito y llevan ✗ roja en la esquina.
    - Intentos ilimitados: se corrige lo marcado con ✗ y se vuelve a comprobar.
    - Al acertar todo, el ejercicio queda en verde con el puntaje del primer intento (el que cuenta para el avance).
@@ -9,11 +10,20 @@
     var i = form.querySelector('input[name="csrfmiddlewaretoken"]');
     return i ? i.value : "";
   }
-  document.querySelectorAll('form.activity-form[data-type="cloze"]').forEach(function (form) {
+  document.querySelectorAll("article.activity[data-instant] form.activity-form").forEach(function (form) {
     if (form.closest("[data-rv]")) return;                    // el repaso tiene su propio flujo
     var art = form.closest("article.activity");
-    var gapsBox = form.querySelector("[data-cloze-gaps]");
-    if (!art || !gapsBox) return;
+    var gapsBox = form.querySelector("[data-cloze-gaps]") || document.createElement("div");
+    var type = form.dataset.type;
+    if (!art) return;
+    // al cambiar la respuesta se quita la marca roja
+    form.querySelectorAll(".answer-input, .num input, .opt input").forEach(function (inp) {
+      inp.addEventListener("input", function () { art.classList.remove("is-wrong"); });
+      inp.addEventListener("change", function () {
+        art.classList.remove("is-wrong");
+        form.querySelectorAll(".opt").forEach(function (o) { o.classList.remove("opt-bad"); });
+      });
+    });
     var btn = form.querySelector('button[type="submit"]');
 
     // Al corregir un espacio con ✗ se quita la marca para indicar que cambió
@@ -45,8 +55,9 @@
       box.replaceChildren();
       var h = document.createElement("h4");
       var wrong = Object.keys(data.gaps || {}).filter(function (k) { return data.gaps[k] !== true; }).length;
-      h.textContent = data.correct ? "¡Todo correcto! (intento n.º " + data.attempt + ")"
-        : wrong + (wrong === 1 ? " espacio por corregir" : " espacios por corregir") + " · intento n.º " + data.attempt;
+      h.textContent = data.correct ? "¡Correcto! (intento n.º " + data.attempt + ")"
+        : type === "cloze" ? wrong + (wrong === 1 ? " espacio por corregir" : " espacios por corregir") + " · intento n.º " + data.attempt
+        : "✗ Aún no · intento n.º " + data.attempt;
       box.appendChild(h);
       if (data.feedback && data.feedback.length) {
         var ul = document.createElement("ul");
@@ -55,24 +66,34 @@
         box.appendChild(ul);
         var p = document.createElement("p");
         p.className = "small muted";
-        p.textContent = "Corrige los espacios con ✗ y vuelve a comprobar: los que tienen ✓ quedan guardados.";
+        p.textContent = data.correct ? "" : type === "cloze"
+          ? "Corrige los espacios con ✗ y vuelve a comprobar: los que tienen ✓ quedan guardados."
+          : "Corrige tu respuesta y vuelve a comprobar: puedes intentarlo las veces que quieras.";
         box.appendChild(p);
+      }
+      art.classList.toggle("is-wrong", !data.correct);
+      if (type === "choice") {
+        var picked = form.querySelector('.opt input:checked');
+        form.querySelectorAll(".opt").forEach(function (o) { o.classList.remove("opt-ok", "opt-bad"); });
+        if (picked) picked.closest(".opt").classList.add(data.correct ? "opt-ok" : "opt-bad");
       }
       if (data.correct) {
         art.classList.add("is-complete");
+        form.querySelectorAll(".answer-input, .num input").forEach(function (i) { i.readOnly = true; });
+        form.querySelectorAll(".opt input").forEach(function (i) { i.disabled = true; });
         gapsBox.classList.add("cloze-done");
         gapsBox.querySelectorAll("input").forEach(function (i) { i.readOnly = true; });
         var done = art.querySelector("[data-cloze-done]");
         if (done) {
           done.querySelector("[data-cloze-first]").textContent = data.first_pct;
-          done.querySelector("[data-cloze-tries]").textContent = data.tries;
+          done.querySelector("[data-cloze-tries]").textContent = data.tries + " intento" + (data.tries === 1 ? "" : "s");
           done.hidden = false;
         }
         btn.hidden = true;
         box.scrollIntoView({ behavior: "smooth", block: "nearest" });
       } else {
-        var firstBad = gapsBox.querySelector(".gap-bad input");
-        if (firstBad) firstBad.focus();
+        var firstBad = gapsBox.querySelector(".gap-bad input") || form.querySelector(".answer-input");
+        if (firstBad) { firstBad.focus(); if (firstBad.select) firstBad.select(); }
       }
       var tag = art.querySelector(".activity-head .muted.small");
       if (tag) tag.textContent = data.tries + " intento" + (data.tries === 1 ? "" : "s");

@@ -16,6 +16,10 @@ def _shuffled(items: list[dict], seed: str, answer: list[str] | None = None) -> 
     return out
 
 
+# Ejercicios que se corrigen al instante sin recargar (static/js/cloze.js): verde si están completos.
+INSTANT_TYPES = ("cloze", "short_text", "dictation", "choice", "numeric")
+
+
 def _cloze_view(activity: dict, attempts, latest) -> dict:
     """Espacios con su número (uno solo, dentro de la casilla), ancho según la respuesta y el estado del último
     intento: los correctos quedan fijos con ✓, los errores conservan lo escrito y llevan ✗. Intentos ilimitados."""
@@ -57,8 +61,19 @@ def build(*, activity: dict, package, user, lesson_id: str, resources: dict, pro
         "no_mic": profile.no_mic_mode,
     }
     kind = activity["type"]
+    if kind in INSTANT_TYPES:
+        # Estado a la vista: completo (verde, con el puntaje del primer intento) o último error marcado en rojo.
+        first = attempts.order_by("created_at").first()
+        resp = (latest.response or {}) if latest else {}
+        vm.update({"instant": True, "done": bool(latest and latest.correct),
+                   "wrong": bool(latest and latest.status == "corregido" and not latest.correct),
+                   "first_score": first.score if first else None,
+                   "last_text": resp.get("text", "") if kind in ("short_text", "dictation") else "",
+                   "last_option": resp.get("option", "") if kind == "choice" else "",
+                   "last_fields": resp.get("fields", {}) if kind == "numeric" else {}})
     if kind == "cloze":
         vm.update(_cloze_view(activity, attempts, latest))
+        vm["done"] = vm["cloze_done"]
     elif kind == "ordering":
         vm["items"] = _shuffled(activity["items"], activity["id"], activity["answer"])
         vm["positions"] = list(range(1, len(activity["items"]) + 1))

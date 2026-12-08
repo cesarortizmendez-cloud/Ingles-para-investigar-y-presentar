@@ -58,3 +58,12 @@ def with_blank(text):
     from django.utils.safestring import mark_safe
     html = str(linebreaksbr(escape(text or ""), autoescape=False))
     return mark_safe(html.replace("____", '<span class="blank" aria-label="espacio en blanco">______</span>'))
+
+
+@register.filter
+def get_item(mapping, key):
+    """{{ d|get_item:k }} → d[k] (o vacío si no existe)."""
+    try:
+        return mapping.get(key, "")
+    except AttributeError:
+        return ""

@@ -435,7 +435,7 @@ class ChapterTests(TestCase):
         self.assertTrue(d["correct"]); self.assertEqual(d["tries"], 2)
         self.assertLess(d["first_score"], 1)                   # el puntaje que cuenta es el del primer intento
         page = self.client.get(reverse("lesson", args=["B01", "B01.1"]))
-        self.assertContains(page, "Ejercicio completado")
+        self.assertContains(page, "ejercicio completado")
         self.assertContains(page, "gap-ok")
         self.assertNotContains(page, "(1)")
 

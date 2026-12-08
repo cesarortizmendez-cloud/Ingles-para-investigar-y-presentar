@@ -9,7 +9,7 @@ from django.shortcuts import render
 from django.templatetags.static import static
 from django.views.decorators.cache import cache_control
 
-APP_VERSION = "v28"
+APP_VERSION = "v29"
 
 
 @cache_control(max_age=3600, public=True)
